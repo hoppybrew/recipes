@@ -27,6 +27,8 @@ from recipelib import Refused  # noqa: E402
 
 BEER = json.loads((ROOT / "recipes" / "backyard-pale-ale.json").read_text(encoding="utf-8"))
 CIDER = json.loads((ROOT / "recipes" / "orchard-gate-medium-cider.json").read_text(encoding="utf-8"))
+BASES = {recipe["slug"]: recipe for recipe in (BEER, CIDER)}
+SAMPLES = json.loads((ROOT / "tests" / "samples.json").read_text(encoding="utf-8"))
 SCHEMA = recipelib.load_schema()
 
 
@@ -76,68 +78,18 @@ class TheFormat(unittest.TestCase):
         with self.assertRaises(ValueError):
             recipelib.check_schema({}, {"type": "object", "patternProperties": {}})
 
-    def test_refused(self):
-        hostile = {
-            "html": beer(description="Nice <script>alert(1)</script>"),
-            "html in an ingredient": beer(hops=[{**BEER["hops"][0], "name": "<img src=x onerror=alert(1)>"}]),
-            "a script address": beer(notes="javascript:alert(1)"),
-            "a data address": beer(notes="data:text/html;base64,PHNjcmlwdD4="),
-            "a link": beer(description="See https://example.com/buy"),
-            "a www link": beer(description="See www.example.com"),
-            "a path in the slug": beer(slug="../../.github/workflows/evil"),
-            "a slash in the slug": beer(slug="a/b"),
-            "a dot in the slug": beer(slug="recipe.json"),
-            "a line break after the slug": beer(slug="backyard-pale-ale\n"),
-            "capitals in the slug": beer(slug="Backyard"),
-            "shell signs in the slug": beer(slug="$(touch x)"),
-            "another licence": beer(licence="All rights reserved"),
-            "a non-commercial licence": beer(licence="CC-BY-NC-4.0"),
-            "a licence in lower case": beer(licence="cc-by-4.0"),
-            "an unknown key": beer(price=3),
-            "an unknown key in a hop": beer(hops=[{**BEER["hops"][0], "supplier": "x"}]),
-            "another version": beer(format_version=2),
-            "true for a number": beer(batch_size_l=True),
-            "text for a number": beer(batch_size_l="20"),
-            "a negative amount": beer(batch_size_l=-20),
-            "no yeast": beer(yeasts=[]),
-            "no fermentables": beer(fermentables=[]),
-            "a control character": beer(name="Bell\u0007"),
-            "a line break in a name": beer(name="Two\nlines"),
-            "text turned around": beer(name="Pale \u202eelA"),
-            "an invisible character": beer(name="Pale\u200b Ale"),
-            "a long name": beer(name="x" * 81),
-            "a space at the end": beer(name="Pale Ale "),
-            "a date that is none": beer(date_added="2026-02-31"),
-            "a date in the future": beer(date_added="2031-01-01"),
-            "juice in a beer": beer(fermentables=[{"name": "Apple", "type": "Juice", "amount_l": 20, "potential_sg": 1.05}]),
-            "two amounts": beer(miscs=[{"name": "x", "type": "Other", "amount_g": 1, "amount_ml": 1}]),
-            "no amount": beer(miscs=[{"name": "x", "type": "Other"}]),
-            "minutes for a dry hop": beer(hops=[{"name": "x", "amount_g": 1, "use": "Dry Hop", "time_min": 5}]),
-            "an ABV out of nowhere": beer(calculated={**BEER["calculated"], "abv_percent": 12}),
-            "an OG out of nowhere": beer(calculated={"og": 1.12, "fg": 1.012, "abv_percent": 14.18}),
-            "a kilogram of hops": beer(hops=[{"name": "x", "amount_g": 5000, "use": "Boil"}]),
-            "a script in the source's address": beer(based_on={"name": "a", "author": "b", "licence": "CC-BY-4.0", "url": "javascript:alert(1)"}),
-            "an insecure source address": beer(based_on={"name": "a", "author": "b", "licence": "CC-BY-4.0", "url": "http://example.com/"}),
-            "a list for the recipe's name": beer(name=["x"]),
-            "null": beer(style=None),
-            "hops in a cider": {**copy.deepcopy(CIDER), "hops": BEER["hops"]},
-            "a cider without juice": {**copy.deepcopy(CIDER), "fermentables": [{"name": "Sugar", "type": "Sugar", "amount_kg": 2, "yield_percent": 100}]},
-        }
-        for what, recipe in hostile.items():
-            with self.subTest(what):
-                self.assertTrue(problems(recipe))
+    def test_the_samples(self):
+        """tests/samples.json: a recipe, a change to it, and whether it is taken.
 
-    def test_allowed(self):
-        for what, recipe in {
-            "line breaks in the notes": beer(notes="One.\nTwo."),
-            "letters of every language": beer(name="Čerstvé pivo · Übersee 黒"),
-            "a colon after data": beer(notes="Fermentation data: see the table."),
-            "a source": beer(based_on={"name": "a", "author": "b", "licence": "CC-BY-4.0", "url": "https://example.com/#a"}),
-            "a cider stopped sweet": {**copy.deepcopy(CIDER), "targets": {"fg": 1.012},
-                                      "calculated": {**CIDER["calculated"], "abv_percent": round((CIDER["calculated"]["og"] - 1.012) * 131.25, 2)}},
-        }.items():
-            with self.subTest(what):
-                self.assertEqual(problems(recipe), [])
+        HoppyBrew's own tests read a copy of the same file, so that the app and
+        this repository agree about what a recipe is.
+        """
+        for sample in SAMPLES:
+            with self.subTest(sample["what"]):
+                recipe = {**copy.deepcopy(BASES[sample["base"]]), **sample["change"]}
+                fits = not recipelib.check_schema(recipe, SCHEMA)
+                self.assertEqual(fits, sample["fits_schema"])
+                self.assertEqual(not problems(recipe), sample["accepted"])
 
     def test_a_message_never_repeats_what_the_file_says(self):
         marker = "ZZMARKERZZ"

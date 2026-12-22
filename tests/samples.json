@@ -1,0 +1,568 @@
+[
+ {
+  "what": "line breaks in the notes",
+  "base": "backyard-pale-ale",
+  "change": {
+   "notes": "One.\nTwo."
+  },
+  "fits_schema": true,
+  "accepted": true
+ },
+ {
+  "what": "letters of every language",
+  "base": "backyard-pale-ale",
+  "change": {
+   "name": "\u010cerstv\u00e9 pivo \u00b7 \u00dcbersee \u9ed2"
+  },
+  "fits_schema": true,
+  "accepted": true
+ },
+ {
+  "what": "a colon after data",
+  "base": "backyard-pale-ale",
+  "change": {
+   "notes": "Fermentation data: see the table."
+  },
+  "fits_schema": true,
+  "accepted": true
+ },
+ {
+  "what": "a source",
+  "base": "backyard-pale-ale",
+  "change": {
+   "based_on": {
+    "name": "a",
+    "author": "b",
+    "licence": "CC-BY-4.0",
+    "url": "https://example.com/#a"
+   }
+  },
+  "fits_schema": true,
+  "accepted": true
+ },
+ {
+  "what": "a cider stopped sweet",
+  "base": "orchard-gate-medium-cider",
+  "change": {
+   "calculated": {
+    "og": 1.0544,
+    "fg": 1,
+    "abv_percent": 5.56
+   },
+   "targets": {
+    "fg": 1.012
+   }
+  },
+  "fits_schema": true,
+  "accepted": true
+ },
+ {
+  "what": "html",
+  "base": "backyard-pale-ale",
+  "change": {
+   "description": "Nice <script>alert(1)</script>"
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "html in an ingredient",
+  "base": "backyard-pale-ale",
+  "change": {
+   "hops": [
+    {
+     "name": "<img src=x onerror=alert(1)>",
+     "amount_g": 15,
+     "alpha_percent": 10,
+     "form": "Pellet",
+     "use": "Boil",
+     "time_min": 60
+    }
+   ]
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "a script address",
+  "base": "backyard-pale-ale",
+  "change": {
+   "notes": "javascript:alert(1)"
+  },
+  "fits_schema": true,
+  "accepted": false
+ },
+ {
+  "what": "a data address",
+  "base": "backyard-pale-ale",
+  "change": {
+   "notes": "data:text/html;base64,PHNjcmlwdD4="
+  },
+  "fits_schema": true,
+  "accepted": false
+ },
+ {
+  "what": "a link",
+  "base": "backyard-pale-ale",
+  "change": {
+   "description": "See https://example.com/buy"
+  },
+  "fits_schema": true,
+  "accepted": false
+ },
+ {
+  "what": "a www link",
+  "base": "backyard-pale-ale",
+  "change": {
+   "description": "See www.example.com"
+  },
+  "fits_schema": true,
+  "accepted": false
+ },
+ {
+  "what": "a path in the slug",
+  "base": "backyard-pale-ale",
+  "change": {
+   "slug": "../../.github/workflows/evil"
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "a slash in the slug",
+  "base": "backyard-pale-ale",
+  "change": {
+   "slug": "a/b"
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "a dot in the slug",
+  "base": "backyard-pale-ale",
+  "change": {
+   "slug": "recipe.json"
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "a line break after the slug",
+  "base": "backyard-pale-ale",
+  "change": {
+   "slug": "backyard-pale-ale\n"
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "capitals in the slug",
+  "base": "backyard-pale-ale",
+  "change": {
+   "slug": "Backyard"
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "shell signs in the slug",
+  "base": "backyard-pale-ale",
+  "change": {
+   "slug": "$(touch x)"
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "another licence",
+  "base": "backyard-pale-ale",
+  "change": {
+   "licence": "All rights reserved"
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "a non-commercial licence",
+  "base": "backyard-pale-ale",
+  "change": {
+   "licence": "CC-BY-NC-4.0"
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "a licence in lower case",
+  "base": "backyard-pale-ale",
+  "change": {
+   "licence": "cc-by-4.0"
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "an unknown key",
+  "base": "backyard-pale-ale",
+  "change": {
+   "price": 3
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "an unknown key in a hop",
+  "base": "backyard-pale-ale",
+  "change": {
+   "hops": [
+    {
+     "name": "Centennial",
+     "amount_g": 15,
+     "alpha_percent": 10,
+     "form": "Pellet",
+     "use": "Boil",
+     "time_min": 60,
+     "supplier": "x"
+    }
+   ]
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "another version",
+  "base": "backyard-pale-ale",
+  "change": {
+   "format_version": 2
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "true for a number",
+  "base": "backyard-pale-ale",
+  "change": {
+   "batch_size_l": true
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "text for a number",
+  "base": "backyard-pale-ale",
+  "change": {
+   "batch_size_l": "20"
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "a negative amount",
+  "base": "backyard-pale-ale",
+  "change": {
+   "batch_size_l": -20
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "no yeast",
+  "base": "backyard-pale-ale",
+  "change": {
+   "yeasts": []
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "no fermentables",
+  "base": "backyard-pale-ale",
+  "change": {
+   "fermentables": []
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "a control character",
+  "base": "backyard-pale-ale",
+  "change": {
+   "name": "Bell\u0007"
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "a line break in a name",
+  "base": "backyard-pale-ale",
+  "change": {
+   "name": "Two\nlines"
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "text turned around",
+  "base": "backyard-pale-ale",
+  "change": {
+   "name": "Pale \u202eelA"
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "an invisible character",
+  "base": "backyard-pale-ale",
+  "change": {
+   "name": "Pale\u200b Ale"
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "a long name",
+  "base": "backyard-pale-ale",
+  "change": {
+   "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "a space at the end",
+  "base": "backyard-pale-ale",
+  "change": {
+   "name": "Pale Ale "
+  },
+  "fits_schema": true,
+  "accepted": false
+ },
+ {
+  "what": "a date that is none",
+  "base": "backyard-pale-ale",
+  "change": {
+   "date_added": "2026-02-31"
+  },
+  "fits_schema": true,
+  "accepted": false
+ },
+ {
+  "what": "a date in the future",
+  "base": "backyard-pale-ale",
+  "change": {
+   "date_added": "2031-01-01"
+  },
+  "fits_schema": true,
+  "accepted": false
+ },
+ {
+  "what": "juice in a beer",
+  "base": "backyard-pale-ale",
+  "change": {
+   "fermentables": [
+    {
+     "name": "Apple",
+     "type": "Juice",
+     "amount_l": 20,
+     "potential_sg": 1.05
+    }
+   ]
+  },
+  "fits_schema": true,
+  "accepted": false
+ },
+ {
+  "what": "two amounts",
+  "base": "backyard-pale-ale",
+  "change": {
+   "miscs": [
+    {
+     "name": "x",
+     "type": "Other",
+     "amount_g": 1,
+     "amount_ml": 1
+    }
+   ]
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "no amount",
+  "base": "backyard-pale-ale",
+  "change": {
+   "miscs": [
+    {
+     "name": "x",
+     "type": "Other"
+    }
+   ]
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "minutes for a dry hop",
+  "base": "backyard-pale-ale",
+  "change": {
+   "hops": [
+    {
+     "name": "x",
+     "amount_g": 1,
+     "use": "Dry Hop",
+     "time_min": 5
+    }
+   ]
+  },
+  "fits_schema": true,
+  "accepted": false
+ },
+ {
+  "what": "an ABV out of nowhere",
+  "base": "backyard-pale-ale",
+  "change": {
+   "calculated": {
+    "og": 1.049,
+    "fg": 1.0113,
+    "abv_percent": 12,
+    "ibu": 30.4,
+    "colour_ebc": 11.3
+   }
+  },
+  "fits_schema": true,
+  "accepted": false
+ },
+ {
+  "what": "an OG out of nowhere",
+  "base": "backyard-pale-ale",
+  "change": {
+   "calculated": {
+    "og": 1.12,
+    "fg": 1.012,
+    "abv_percent": 14.18
+   }
+  },
+  "fits_schema": true,
+  "accepted": false
+ },
+ {
+  "what": "a kilogram of hops",
+  "base": "backyard-pale-ale",
+  "change": {
+   "hops": [
+    {
+     "name": "x",
+     "amount_g": 5000,
+     "use": "Boil"
+    }
+   ]
+  },
+  "fits_schema": true,
+  "accepted": false
+ },
+ {
+  "what": "a script in the source's address",
+  "base": "backyard-pale-ale",
+  "change": {
+   "based_on": {
+    "name": "a",
+    "author": "b",
+    "licence": "CC-BY-4.0",
+    "url": "javascript:alert(1)"
+   }
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "an insecure source address",
+  "base": "backyard-pale-ale",
+  "change": {
+   "based_on": {
+    "name": "a",
+    "author": "b",
+    "licence": "CC-BY-4.0",
+    "url": "http://example.com/"
+   }
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "a list for the recipe's name",
+  "base": "backyard-pale-ale",
+  "change": {
+   "name": [
+    "x"
+   ]
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "null",
+  "base": "backyard-pale-ale",
+  "change": {
+   "style": null
+  },
+  "fits_schema": false,
+  "accepted": false
+ },
+ {
+  "what": "hops in a cider",
+  "base": "orchard-gate-medium-cider",
+  "change": {
+   "hops": [
+    {
+     "name": "Centennial",
+     "amount_g": 15,
+     "alpha_percent": 10,
+     "form": "Pellet",
+     "use": "Boil",
+     "time_min": 60
+    },
+    {
+     "name": "Cascade",
+     "amount_g": 25,
+     "alpha_percent": 6,
+     "form": "Pellet",
+     "use": "Boil",
+     "time_min": 10
+    },
+    {
+     "name": "Cascade",
+     "amount_g": 30,
+     "alpha_percent": 6,
+     "form": "Pellet",
+     "use": "Whirlpool",
+     "time_min": 15
+    },
+    {
+     "name": "Cascade",
+     "amount_g": 40,
+     "alpha_percent": 6,
+     "form": "Pellet",
+     "use": "Dry Hop",
+     "days": 4
+    }
+   ]
+  },
+  "fits_schema": true,
+  "accepted": false
+ },
+ {
+  "what": "a cider without juice",
+  "base": "orchard-gate-medium-cider",
+  "change": {
+   "fermentables": [
+    {
+     "name": "Sugar",
+     "type": "Sugar",
+     "amount_kg": 2,
+     "yield_percent": 100
+    }
+   ]
+  },
+  "fits_schema": true,
+  "accepted": false
+ }
+]
