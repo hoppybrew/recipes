@@ -6,8 +6,6 @@ on:
   pull_request:
   push:
     branches: [main]
-  # Started by accept.yml for the pull request it opens: GitHub does not start
-  # workflows for a pull request made with a workflow's own token.
   workflow_dispatch:
 
 permissions: {}

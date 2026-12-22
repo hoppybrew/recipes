@@ -7,8 +7,8 @@ The easy way is **Share** in HoppyBrew, or
 What happens then:
 
 1. A maintainer reads it.
-2. The maintainer adds the label **accepted**. The recipe is checked, and a
-   pull request that adds it is opened. If something is wrong, the answer on
+2. The maintainer adds the label **accepted**. The recipe is checked, and the
+   maintainer opens a pull request that adds it. If something is wrong, the answer on
    your issue says what: edit the issue to fix it.
 3. The maintainer merges the pull request, and the recipe is on the site a few
    minutes later.

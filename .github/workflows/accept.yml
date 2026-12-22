@@ -1,6 +1,9 @@
 # A maintainer adds the label "accepted" to a submission: the recipe in it is
-# checked and a pull request that adds it is opened. Nothing is published
-# until that pull request is merged.
+# checked, a branch that adds it is pushed, and a link that opens the pull
+# request is posted on the issue. Nothing is published until that pull request
+# is merged. The workflow does not open it itself: that needs an organisation
+# setting that would let every workflow open and approve pull requests, and a
+# pull request opened by a person starts the checks by itself.
 #
 # The issue is a stranger's text. None of it is written into this file's shell
 # commands: scripts/accept.py reads it from the event file, checks it, and
@@ -28,10 +31,7 @@ jobs:
     timeout-minutes: 5
     permissions:
       contents: write # push the branch
-      pull-requests: write # open the pull request
       issues: write # answer on the issue
-    outputs:
-      branch: ${{ steps.propose.outputs.branch }}
     env:
       ISSUE: ${{ github.event.issue.number }}
     steps:
@@ -64,8 +64,7 @@ jobs:
           python3 scripts/accept.py
           python3 scripts/validate.py
 
-      - name: Open the pull request
-        id: propose
+      - name: Push the branch and post the link
         env:
           GH_TOKEN: ${{ github.token }}
           SLUG: ${{ steps.read.outputs.slug }}
@@ -82,13 +81,10 @@ jobs:
           gh auth setup-git
           # The branch is this workflow's own; accepted again, it starts over.
           git push --force origin "HEAD:refs/heads/${branch}"
-          open=$(gh pr list --head "$branch" --state open --json number --jq length)
-          if [ "$open" = "0" ]; then
-            gh pr create --base main --head "$branch" \
-              --title "Add recipe: ${SLUG}" \
-              --body "Closes #${ISSUE}. Read the recipe before you merge: no brand names, no copied text, plain language. Merging publishes it."
-          fi
-          echo "branch=${branch}" >> "$GITHUB_OUTPUT"
+          link="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/compare/main...${branch}?quick_pull=1"
+          link="${link}&title=Add+recipe:+${SLUG}&body=Closes+%23${ISSUE}"
+          gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" \
+            --body "Thank you. The recipe passed the checks. Maintainers: [open the pull request](${link}), read the recipe, and merge it when the check is green. Merging publishes it."
 
       - name: Say why not
         if: failure() && steps.read.outcome == 'failure'
@@ -100,17 +96,3 @@ jobs:
           [ -s "$REPORT" ] || echo "This recipe could not be read. See the workflow run." > "$REPORT"
           gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body-file "$REPORT"
           gh issue edit "$ISSUE" --repo "$GITHUB_REPOSITORY" --remove-label accepted
-
-  # Runs validate.yml on the branch, so the pull request shows its result.
-  check:
-    needs: accept
-    runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    permissions:
-      actions: write
-    steps:
-      - name: Start the checks
-        env:
-          GH_TOKEN: ${{ github.token }}
-          BRANCH: ${{ needs.accept.outputs.branch }}
-        run: gh workflow run validate.yml --repo "$GITHUB_REPOSITORY" --ref "$BRANCH"
