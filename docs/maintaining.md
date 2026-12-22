@@ -7,8 +7,9 @@
    sorbate and Campden before it?
 2. Add the label **accepted**. Only somebody with write access can do this; the
    workflow checks it.
-3. A pull request appears. Read the file in it once more, wait for the green
-   check, and merge. Merging publishes.
+3. A comment appears on the issue with a link. Open it, press **Create pull
+   request**, read the file once more, wait for the green check, and merge.
+   Merging publishes.
 
 If the recipe is refused, the workflow says why on the issue and takes the label
 off. Ask the author to edit the issue, then add the label again.
@@ -27,8 +28,7 @@ claim, not for a change of mind.
 ## Settings this repository needs
 
 - **Pages:** Settings, Pages, Source: GitHub Actions.
-- **Actions, General, Workflow permissions:** "Read repository contents", and
-  tick "Allow GitHub Actions to create and approve pull requests". The
+- **Actions, General, Workflow permissions:** "Read repository contents". The
   workflows ask for what they need themselves.
 - **Labels:** `submission`, `accepted`, `removal`.
 - **A rule for `main`:** changes through a pull request, the check `validate`
@@ -42,5 +42,6 @@ claim, not for a change of mind.
   and hyphens. A slug in the submission is ignored.
 - The checks refuse anything but the keys of the format, plain text and
   plausible numbers.
-- The result is a pull request, not a commit on `main`.
+- The result is a branch, and a pull request that a person opens. It is never a
+  commit on `main`.
 - HoppyBrew does not trust this site either: it checks every file again.
