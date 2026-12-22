@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "slug": "cloudy-window-hefeweizen",
+  "name": "Cloudy Window Hefeweizen",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "South German-Style Hefeweizen",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Banana and clove over soft wheat, lively and hazy.",
+  "notes": "Use strong bottles: the carbonation is high. Drink it fresh, and swirl the yeast into the glass.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "wheat",
+    "refreshing"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Wheat malt",
+      "type": "Grain",
+      "amount_kg": 2.55,
+      "colour_ebc": 4,
+      "yield_percent": 82
+    },
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 1.95,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.15,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    }
+  ],
+  "hops": [
+    {
+      "name": "Hallertauer Mittelfrüh",
+      "amount_g": 24,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Hefeweizen",
+      "type": "Wheat",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 74,
+      "min_temperature_c": 17,
+      "max_temperature_c": 24
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Protein rest",
+        "type": "Infusion",
+        "temperature_c": 45,
+        "time_min": 15
+      },
+      {
+        "name": "Maltose rest",
+        "type": "Temperature",
+        "temperature_c": 63,
+        "time_min": 30
+      },
+      {
+        "name": "Saccharification rest",
+        "type": "Temperature",
+        "temperature_c": 72,
+        "time_min": 30
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 8,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 10,
+      "temperature_c": 10
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 3.3
+  },
+  "calculated": {
+    "og": 1.0524,
+    "fg": 1.0136,
+    "abv_percent": 5.09,
+    "ibu": 11.9,
+    "colour_ebc": 7.7
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "format_version": 1,
+  "slug": "backyard-pale-ale",
+  "name": "Backyard Pale Ale",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "American-Style Pale Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "A plain, bright pale ale with orange peel and a little pine on a light malt base. A good first all-grain beer.",
+  "notes": "Keep the whirlpool short and cool the wort quickly after it. Add the dry hops when the bubbling has almost stopped.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "pale ale",
+    "hoppy",
+    "everyday"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pale ale malt",
+      "type": "Grain",
+      "amount_kg": 4.1,
+      "colour_ebc": 6,
+      "yield_percent": 80
+    },
+    {
+      "name": "Crystal malt 50 EBC",
+      "type": "Grain",
+      "amount_kg": 0.25,
+      "colour_ebc": 50,
+      "yield_percent": 75
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.1,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    }
+  ],
+  "hops": [
+    {
+      "name": "Centennial",
+      "amount_g": 15,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Cascade",
+      "amount_g": 25,
+      "alpha_percent": 6,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 10
+    },
+    {
+      "name": "Cascade",
+      "amount_g": 30,
+      "alpha_percent": 6,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 15
+    },
+    {
+      "name": "Cascade",
+      "amount_g": 40,
+      "alpha_percent": 6,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 4
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Clean American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 77,
+      "min_temperature_c": 15,
+      "max_temperature_c": 22
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 66,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 100,
+    "magnesium_ppm": 10,
+    "sodium_ppm": 15,
+    "chloride_ppm": 50,
+    "sulfate_ppm": 200,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 10,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 14,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.5
+  },
+  "calculated": {
+    "og": 1.049,
+    "fg": 1.0113,
+    "abv_percent": 4.95,
+    "ibu": 30.4,
+    "colour_ebc": 11.3
+  }
+}

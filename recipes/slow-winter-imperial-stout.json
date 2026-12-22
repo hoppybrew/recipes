@@ -1,0 +1,160 @@
+{
+  "format_version": 1,
+  "slug": "slow-winter-imperial-stout",
+  "name": "Slow Winter Imperial Stout",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "American-Style Imperial Stout",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Thick and warming, with dark chocolate, espresso and plums.",
+  "notes": "Pitch plenty of yeast and give the wort a lot of air. It needs three months, and gets better for a year or more.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "stout",
+    "dark",
+    "strong"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 28,
+  "boil_time_min": 90,
+  "efficiency_percent": 65,
+  "fermentables": [
+    {
+      "name": "Pale ale malt",
+      "type": "Grain",
+      "amount_kg": 7.4,
+      "colour_ebc": 6,
+      "yield_percent": 80
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.55,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Crystal malt 160 EBC",
+      "type": "Grain",
+      "amount_kg": 0.35,
+      "colour_ebc": 160,
+      "yield_percent": 73
+    },
+    {
+      "name": "Chocolate malt",
+      "type": "Grain",
+      "amount_kg": 0.35,
+      "colour_ebc": 900,
+      "yield_percent": 70
+    },
+    {
+      "name": "Roasted barley",
+      "type": "Grain",
+      "amount_kg": 0.35,
+      "colour_ebc": 1150,
+      "yield_percent": 70
+    },
+    {
+      "name": "Flaked oats",
+      "type": "Adjunct",
+      "amount_kg": 0.2,
+      "colour_ebc": 3,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "Hallertauer Magnum",
+      "amount_g": 50,
+      "alpha_percent": 13.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Centennial",
+      "amount_g": 25,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    },
+    {
+      "name": "Yeast nutrient",
+      "type": "Nutrient",
+      "use": "Boil",
+      "amount_g": 2,
+      "time_min": 10
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Clean American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 3,
+      "attenuation_percent": 77,
+      "min_temperature_c": 15,
+      "max_temperature_c": 22
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 67,
+        "time_min": 75
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 80,
+    "magnesium_ppm": 8,
+    "sodium_ppm": 30,
+    "chloride_ppm": 80,
+    "sulfate_ppm": 60,
+    "bicarbonate_ppm": 150
+  },
+  "fermentation": {
+    "primary": {
+      "days": 21,
+      "temperature_c": 18
+    },
+    "conditioning": {
+      "days": 90,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.2
+  },
+  "calculated": {
+    "og": 1.0903,
+    "fg": 1.0208,
+    "abv_percent": 9.12,
+    "ibu": 70.6,
+    "colour_ebc": 83.5
+  }
+}

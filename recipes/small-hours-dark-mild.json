@@ -1,0 +1,131 @@
+{
+  "format_version": 1,
+  "slug": "small-hours-dark-mild",
+  "name": "Small Hours Dark Mild",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "English-Style Dark Mild Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Small and dark, with raisin, light cocoa and a soft body for its strength.",
+  "notes": "A quick beer: it can be in the glass two weeks after brew day.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "mild",
+    "low alcohol",
+    "session"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "English pale ale malt",
+      "type": "Grain",
+      "amount_kg": 2.55,
+      "colour_ebc": 6,
+      "yield_percent": 81
+    },
+    {
+      "name": "Crystal malt 160 EBC",
+      "type": "Grain",
+      "amount_kg": 0.3,
+      "colour_ebc": 160,
+      "yield_percent": 73
+    },
+    {
+      "name": "Chocolate malt",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 900,
+      "yield_percent": 70
+    },
+    {
+      "name": "Flaked barley",
+      "type": "Adjunct",
+      "amount_kg": 0.15,
+      "colour_ebc": 4,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "Fuggle",
+      "amount_g": 24,
+      "alpha_percent": 4.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Dry English ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 78,
+      "min_temperature_c": 17,
+      "max_temperature_c": 21
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 66,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 80,
+    "magnesium_ppm": 8,
+    "sodium_ppm": 30,
+    "chloride_ppm": 80,
+    "sulfate_ppm": 60,
+    "bicarbonate_ppm": 150
+  },
+  "fermentation": {
+    "primary": {
+      "days": 6,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 10,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 1.8
+  },
+  "calculated": {
+    "og": 1.035,
+    "fg": 1.0077,
+    "abv_percent": 3.58,
+    "ibu": 15.7,
+    "colour_ebc": 36.2
+  }
+}

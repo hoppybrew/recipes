@@ -1,0 +1,111 @@
+{
+  "format_version": 1,
+  "slug": "warm-scarf-ginger-cider",
+  "name": "Warm Scarf Ginger Cider",
+  "beverage_type": "cider",
+  "style": {
+    "name": "Spiced Cider",
+    "code": "C3B",
+    "guide": "BJCP Cider 2025"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Dry cider with honey, a clear bite of ginger and just a touch of sweetness that stays.",
+  "notes": "Stir the honey into a little warm juice first. Add the spices when the cider is dry, and take them out when you like the taste. At bottling, stir in the erythritol and 6 g of sugar per litre.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "spiced",
+    "honey",
+    "sparkling"
+  ],
+  "batch_size_l": 20,
+  "fermentables": [
+    {
+      "name": "Apple juice (shop, pasteurised)",
+      "type": "Juice",
+      "amount_l": 20,
+      "potential_sg": 1.047,
+      "pasteurised": true,
+      "contains_preservatives": false
+    },
+    {
+      "name": "Honey",
+      "type": "Sugar",
+      "amount_kg": 0.5,
+      "yield_percent": 76
+    },
+    {
+      "name": "Erythritol",
+      "type": "Sugar",
+      "amount_kg": 0.25,
+      "not_fermentable": true,
+      "notes": "At bottling, to taste. The yeast leaves it alone, so the bottles still carbonate safely."
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Pectic enzyme",
+      "type": "Enzyme",
+      "use": "Must",
+      "amount_g": 2,
+      "purpose": "Clearer cider"
+    },
+    {
+      "name": "Yeast nutrient (for juice)",
+      "type": "Nutrient",
+      "use": "Must",
+      "amount_g": 7,
+      "purpose": "Honey and juice have little food for the yeast",
+      "notes": "Half with the yeast, half three days later."
+    },
+    {
+      "name": "Fresh ginger root",
+      "type": "Spice",
+      "use": "Secondary",
+      "amount_g": 150,
+      "purpose": "Heat and aroma",
+      "notes": "Sliced thin, in a boiled bag, for 5 to 7 days. Taste it every day."
+    },
+    {
+      "name": "Cinnamon stick",
+      "type": "Spice",
+      "use": "Secondary",
+      "amount_items": 1,
+      "notes": "For the last 2 days only."
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Wine / cider",
+      "type": "Wine",
+      "form": "Dry",
+      "amount_g": 5,
+      "attenuation_percent": 95,
+      "min_temperature_c": 12,
+      "max_temperature_c": 30
+    }
+  ],
+  "fermentation": {
+    "primary": {
+      "days": 14,
+      "temperature_c": 17
+    },
+    "secondary": {
+      "days": 7,
+      "temperature_c": 16
+    },
+    "conditioning": {
+      "days": 28,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.7
+  },
+  "calculated": {
+    "og": 1.0533,
+    "fg": 1,
+    "abv_percent": 7
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "format_version": 1,
+  "slug": "pine-shadow-black-lager",
+  "name": "Pine Shadow Black Lager",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "German-Style Schwarzbier",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Black but light, a clean lager with a whisper of roast and dark chocolate.",
+  "notes": "Add the black malt for the last 15 minutes of the mash if you want it even smoother.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "lager",
+    "dark",
+    "session"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 2.4,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 1.4,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Debittered black malt",
+      "type": "Grain",
+      "amount_kg": 0.3,
+      "colour_ebc": 1300,
+      "yield_percent": 70
+    },
+    {
+      "name": "Crystal malt 105 EBC",
+      "type": "Grain",
+      "amount_kg": 0.1,
+      "colour_ebc": 105,
+      "yield_percent": 74
+    }
+  ],
+  "hops": [
+    {
+      "name": "Perle",
+      "amount_g": 22,
+      "alpha_percent": 7,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Hallertauer Mittelfrüh",
+      "amount_g": 15,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "German lager",
+      "type": "Lager",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 77,
+      "min_temperature_c": 9,
+      "max_temperature_c": 14
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 68,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 80,
+    "magnesium_ppm": 8,
+    "sodium_ppm": 30,
+    "chloride_ppm": 80,
+    "sulfate_ppm": 60,
+    "bicarbonate_ppm": 150
+  },
+  "fermentation": {
+    "primary": {
+      "days": 14,
+      "temperature_c": 11
+    },
+    "secondary": {
+      "days": 3,
+      "temperature_c": 16
+    },
+    "conditioning": {
+      "days": 35,
+      "temperature_c": 2
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.4
+  },
+  "calculated": {
+    "og": 1.0461,
+    "fg": 1.0106,
+    "abv_percent": 4.66,
+    "ibu": 24.1,
+    "colour_ebc": 53.2
+  }
+}

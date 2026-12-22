@@ -1,0 +1,101 @@
+{
+  "format_version": 1,
+  "slug": "meadow-blonde-ale",
+  "name": "Meadow Blonde Ale",
+  "beverage_type": "beer",
+  "method": "Extract",
+  "style": {
+    "name": "Golden or Blonde Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Light, clean and easy, with a little honey and flowers. Brewed with malt extract, so there is no mash.",
+  "notes": "Steep the crystal malt in a bag at 65 C for 20 minutes, take it out, then stir in the extract with the heat off. Boil as usual.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "blonde",
+    "extract",
+    "beginner"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Light dry malt extract",
+      "type": "Dry Extract",
+      "amount_kg": 2.4,
+      "colour_ebc": 8,
+      "yield_percent": 95
+    },
+    {
+      "name": "Crystal malt 50 EBC",
+      "type": "Grain",
+      "amount_kg": 0.25,
+      "colour_ebc": 50,
+      "yield_percent": 75
+    }
+  ],
+  "hops": [
+    {
+      "name": "Willamette",
+      "amount_g": 26,
+      "alpha_percent": 5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Willamette",
+      "amount_g": 15,
+      "alpha_percent": 5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 10
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Clean American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 77,
+      "min_temperature_c": 15,
+      "max_temperature_c": 22
+    }
+  ],
+  "fermentation": {
+    "primary": {
+      "days": 8,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 14,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.5
+  },
+  "calculated": {
+    "og": 1.0464,
+    "fg": 1.0107,
+    "abv_percent": 4.69,
+    "ibu": 20.6,
+    "colour_ebc": 9.6
+  }
+}

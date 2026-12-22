@@ -1,0 +1,155 @@
+{
+  "format_version": 1,
+  "slug": "soft-cloud-hazy-pale-ale",
+  "name": "Soft Cloud Hazy Pale Ale",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Juicy or Hazy Pale Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Cloudy, soft and full, with orange and floral hops and hardly any bitterness.",
+  "notes": "Keep air away from it once the dry hops are in: this kind of beer goes brown and dull quickly.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "pale ale",
+    "hazy",
+    "low bitterness"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pale ale malt",
+      "type": "Grain",
+      "amount_kg": 3.25,
+      "colour_ebc": 6,
+      "yield_percent": 80
+    },
+    {
+      "name": "Flaked oats",
+      "type": "Adjunct",
+      "amount_kg": 0.7,
+      "colour_ebc": 3,
+      "yield_percent": 70
+    },
+    {
+      "name": "Wheat malt",
+      "type": "Grain",
+      "amount_kg": 0.55,
+      "colour_ebc": 4,
+      "yield_percent": 82
+    }
+  ],
+  "hops": [
+    {
+      "name": "Centennial",
+      "amount_g": 6,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Centennial",
+      "amount_g": 35,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 20
+    },
+    {
+      "name": "Cascade",
+      "amount_g": 40,
+      "alpha_percent": 6,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 20
+    },
+    {
+      "name": "Cascade",
+      "amount_g": 60,
+      "alpha_percent": 6,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 4
+    },
+    {
+      "name": "Centennial",
+      "amount_g": 50,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 4
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Yeast nutrient",
+      "type": "Nutrient",
+      "use": "Boil",
+      "amount_g": 2,
+      "time_min": 10
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Clean American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 77,
+      "min_temperature_c": 15,
+      "max_temperature_c": 22
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 67,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 100,
+    "magnesium_ppm": 8,
+    "sodium_ppm": 20,
+    "chloride_ppm": 150,
+    "sulfate_ppm": 75,
+    "bicarbonate_ppm": 50
+  },
+  "fermentation": {
+    "primary": {
+      "days": 8,
+      "temperature_c": 20
+    },
+    "conditioning": {
+      "days": 10,
+      "temperature_c": 8
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.4
+  },
+  "calculated": {
+    "og": 1.0489,
+    "fg": 1.0112,
+    "abv_percent": 4.95,
+    "ibu": 18.3,
+    "colour_ebc": 8.6
+  }
+}

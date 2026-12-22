@@ -1,0 +1,112 @@
+{
+  "format_version": 1,
+  "slug": "orchard-gate-medium-cider",
+  "name": "Orchard Gate Medium Cider",
+  "beverage_type": "cider",
+  "style": {
+    "name": "Common Cider",
+    "code": "C1A",
+    "guide": "BJCP Cider 2025"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Fresh juice fermented dry, then sweetened back with a little of the same juice. Soft, round and full of apple.",
+  "notes": "Keep 1.5 L of the juice in the freezer. When the cider is dry and has cleared, move it off the yeast and stir in the sorbate and the second dose of Campden. Wait 24 hours, then add the juice you kept. The order matters: sweetened without sorbate and Campden, it starts to ferment again and bottles can burst. Carbonate it in a keg, not with priming sugar: the sorbate stops the yeast from doing it. The figures are for the cider before sweetening.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "medium",
+    "fresh juice",
+    "keg"
+  ],
+  "batch_size_l": 20,
+  "fermentables": [
+    {
+      "name": "Apple juice (fresh pressed)",
+      "type": "Juice",
+      "amount_l": 20,
+      "potential_sg": 1.05,
+      "pasteurised": false,
+      "contains_preservatives": false
+    },
+    {
+      "name": "Table sugar (sucrose)",
+      "type": "Sugar",
+      "amount_kg": 0.25,
+      "yield_percent": 100
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Campden (potassium metabisulphite, E224)",
+      "type": "Stabiliser",
+      "use": "Must",
+      "amount_g": 2,
+      "purpose": "Knocks back wild yeast",
+      "notes": "Wait 24 hours before the yeast goes in."
+    },
+    {
+      "name": "Pectic enzyme",
+      "type": "Enzyme",
+      "use": "Must",
+      "amount_g": 2,
+      "purpose": "Clearer cider",
+      "notes": "12 hours after the Campden."
+    },
+    {
+      "name": "Yeast nutrient (for juice)",
+      "type": "Nutrient",
+      "use": "Must",
+      "amount_g": 5,
+      "purpose": "Food for the yeast",
+      "notes": "Half with the yeast, half three days later."
+    },
+    {
+      "name": "Potassium sorbate (E202)",
+      "type": "Stabiliser",
+      "use": "Stabilise",
+      "amount_g": 4,
+      "purpose": "Stops the yeast from starting again"
+    },
+    {
+      "name": "Campden (potassium metabisulphite, E224)",
+      "type": "Stabiliser",
+      "use": "Stabilise",
+      "amount_g": 2,
+      "purpose": "Goes with the sorbate"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Wine / cider",
+      "type": "Wine",
+      "form": "Dry",
+      "amount_g": 5,
+      "attenuation_percent": 95,
+      "min_temperature_c": 12,
+      "max_temperature_c": 30
+    }
+  ],
+  "fermentation": {
+    "primary": {
+      "days": 18,
+      "temperature_c": 16
+    },
+    "secondary": {
+      "days": 7,
+      "temperature_c": 12
+    },
+    "conditioning": {
+      "days": 21,
+      "temperature_c": 4
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.3
+  },
+  "calculated": {
+    "og": 1.0544,
+    "fg": 1,
+    "abv_percent": 7.14
+  }
+}

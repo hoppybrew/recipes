@@ -1,0 +1,137 @@
+{
+  "format_version": 1,
+  "slug": "river-walk-kolsch",
+  "name": "River Walk Kölsch",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "German-Style Koelsch",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Pale and delicate, somewhere between an ale and a lager, with a soft bread note and a dry end.",
+  "notes": "Ferment it cool and lager it for four weeks. It repays the wait.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "light",
+    "crisp"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 3.85,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Wheat malt",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 4,
+      "yield_percent": 82
+    },
+    {
+      "name": "Vienna malt",
+      "type": "Grain",
+      "amount_kg": 0.15,
+      "colour_ebc": 7.5,
+      "yield_percent": 80
+    }
+  ],
+  "hops": [
+    {
+      "name": "Perle",
+      "amount_g": 20,
+      "alpha_percent": 7,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Tettnanger",
+      "amount_g": 20,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Kölsch / altbier",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 79,
+      "min_temperature_c": 13,
+      "max_temperature_c": 20
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Maltose rest",
+        "type": "Infusion",
+        "temperature_c": 63,
+        "time_min": 40
+      },
+      {
+        "name": "Saccharification rest",
+        "type": "Temperature",
+        "temperature_c": 72,
+        "time_min": 20
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 10,
+      "temperature_c": 16
+    },
+    "conditioning": {
+      "days": 28,
+      "temperature_c": 3
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.5
+  },
+  "calculated": {
+    "og": 1.047,
+    "fg": 1.0099,
+    "abv_percent": 4.87,
+    "ibu": 23.4,
+    "colour_ebc": 6.8
+  }
+}

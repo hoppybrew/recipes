@@ -1,0 +1,155 @@
+{
+  "format_version": 1,
+  "slug": "mill-pond-pale-lager",
+  "name": "Mill Pond Pale Lager",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Czech-Style Pale Lager",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Golden and round, bread crust and spicy hops in equal measure.",
+  "notes": "Boiling a third of the mash for ten minutes and putting it back deepens the malt. It is optional.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "lager",
+    "balanced"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 28,
+  "boil_time_min": 90,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 4,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Crystal malt 50 EBC",
+      "type": "Grain",
+      "amount_kg": 0.1,
+      "colour_ebc": 50,
+      "yield_percent": 75
+    }
+  ],
+  "hops": [
+    {
+      "name": "Saaz",
+      "amount_g": 40,
+      "alpha_percent": 3.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 80
+    },
+    {
+      "name": "Saaz",
+      "amount_g": 35,
+      "alpha_percent": 3.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 30
+    },
+    {
+      "name": "Saaz",
+      "amount_g": 30,
+      "alpha_percent": 3.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 10
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "German lager",
+      "type": "Lager",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 77,
+      "min_temperature_c": 9,
+      "max_temperature_c": 14
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Protein rest",
+        "type": "Infusion",
+        "temperature_c": 52,
+        "time_min": 10
+      },
+      {
+        "name": "Maltose rest",
+        "type": "Temperature",
+        "temperature_c": 63,
+        "time_min": 30
+      },
+      {
+        "name": "Saccharification rest",
+        "type": "Temperature",
+        "temperature_c": 72,
+        "time_min": 30
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 20,
+    "magnesium_ppm": 3,
+    "sodium_ppm": 5,
+    "chloride_ppm": 20,
+    "sulfate_ppm": 15,
+    "bicarbonate_ppm": 20
+  },
+  "fermentation": {
+    "primary": {
+      "days": 14,
+      "temperature_c": 11
+    },
+    "secondary": {
+      "days": 3,
+      "temperature_c": 16
+    },
+    "conditioning": {
+      "days": 35,
+      "temperature_c": 2
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.3
+  },
+  "calculated": {
+    "og": 1.048,
+    "fg": 1.011,
+    "abv_percent": 4.86,
+    "ibu": 36.2,
+    "colour_ebc": 8.2
+  }
+}

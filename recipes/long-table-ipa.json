@@ -1,0 +1,163 @@
+{
+  "format_version": 1,
+  "slug": "long-table-ipa",
+  "name": "Long Table IPA",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "American-Style India Pale Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Firmly bitter, with grapefruit, pine and just enough caramel to hold it together.",
+  "notes": "Drink it young: the hop aroma is at its best in the first two months.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "ipa",
+    "hoppy"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pale ale malt",
+      "type": "Grain",
+      "amount_kg": 5.25,
+      "colour_ebc": 6,
+      "yield_percent": 80
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.35,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Crystal malt 105 EBC",
+      "type": "Grain",
+      "amount_kg": 0.25,
+      "colour_ebc": 105,
+      "yield_percent": 74
+    }
+  ],
+  "hops": [
+    {
+      "name": "Columbus",
+      "amount_g": 24,
+      "alpha_percent": 15.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Centennial",
+      "amount_g": 20,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 10
+    },
+    {
+      "name": "Chinook",
+      "amount_g": 20,
+      "alpha_percent": 13,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 20
+    },
+    {
+      "name": "Centennial",
+      "amount_g": 30,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 20
+    },
+    {
+      "name": "Cascade",
+      "amount_g": 50,
+      "alpha_percent": 6,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 4
+    },
+    {
+      "name": "Centennial",
+      "amount_g": 40,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 4
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Clean American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 77,
+      "min_temperature_c": 15,
+      "max_temperature_c": 22
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 66,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 100,
+    "magnesium_ppm": 10,
+    "sodium_ppm": 15,
+    "chloride_ppm": 50,
+    "sulfate_ppm": 200,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 10,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 14,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.5
+  },
+  "calculated": {
+    "og": 1.0644,
+    "fg": 1.0148,
+    "abv_percent": 6.51,
+    "ibu": 60.8,
+    "colour_ebc": 15.4
+  }
+}

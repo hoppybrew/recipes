@@ -1,0 +1,146 @@
+{
+  "format_version": 1,
+  "slug": "dry-field-saison",
+  "name": "Dry Field Saison",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Classic French & Belgian-Style Saison",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Peppery, lemony and bone dry, with a lively fizz.",
+  "notes": "Start at 21 C and let it climb to 26 C over the first days. Be patient: this yeast often pauses before it finishes.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "farmhouse",
+    "dry"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 3.55,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Wheat malt",
+      "type": "Grain",
+      "amount_kg": 0.4,
+      "colour_ebc": 4,
+      "yield_percent": 82
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Table sugar (sucrose)",
+      "type": "Sugar",
+      "amount_kg": 0.15,
+      "colour_ebc": 0,
+      "yield_percent": 100
+    }
+  ],
+  "hops": [
+    {
+      "name": "Styrian Golding (Savinjski)",
+      "amount_g": 36,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Saaz",
+      "amount_g": 20,
+      "alpha_percent": 3.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    },
+    {
+      "name": "Styrian Golding (Savinjski)",
+      "amount_g": 20,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 10
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Saison",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 87,
+      "min_temperature_c": 20,
+      "max_temperature_c": 32
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 64,
+        "time_min": 75
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 14,
+      "temperature_c": 24
+    },
+    "conditioning": {
+      "days": 21,
+      "temperature_c": 14
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.9
+  },
+  "calculated": {
+    "og": 1.0493,
+    "fg": 1.0064,
+    "abv_percent": 5.63,
+    "ibu": 24.2,
+    "colour_ebc": 7.1
+  }
+}

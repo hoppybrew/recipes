@@ -1,0 +1,139 @@
+{
+  "format_version": 1,
+  "slug": "sunday-cream-stout",
+  "name": "Sunday Cream Stout",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Sweet Stout or Cream Stout",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Coffee with milk: soft, dark and lightly sweet.",
+  "notes": "Contains lactose, so tell your guests. Stir it in during the last ten minutes of the boil. The yeast does not ferment it, so expect a slightly higher FG than the estimate.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "stout",
+    "dark",
+    "sweet"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "English pale ale malt",
+      "type": "Grain",
+      "amount_kg": 3.55,
+      "colour_ebc": 6,
+      "yield_percent": 81
+    },
+    {
+      "name": "Crystal malt 160 EBC",
+      "type": "Grain",
+      "amount_kg": 0.35,
+      "colour_ebc": 160,
+      "yield_percent": 73
+    },
+    {
+      "name": "Lactose (milk sugar)",
+      "type": "Sugar",
+      "amount_kg": 0.35,
+      "colour_ebc": 0,
+      "yield_percent": 76,
+      "not_fermentable": true
+    },
+    {
+      "name": "Chocolate malt",
+      "type": "Grain",
+      "amount_kg": 0.35,
+      "colour_ebc": 900,
+      "yield_percent": 70
+    },
+    {
+      "name": "Roasted barley",
+      "type": "Grain",
+      "amount_kg": 0.35,
+      "colour_ebc": 1150,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "East Kent Goldings",
+      "amount_g": 34,
+      "alpha_percent": 5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "English ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 69,
+      "min_temperature_c": 16,
+      "max_temperature_c": 22
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 67,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 80,
+    "magnesium_ppm": 8,
+    "sodium_ppm": 30,
+    "chloride_ppm": 80,
+    "sulfate_ppm": 60,
+    "bicarbonate_ppm": 150
+  },
+  "fermentation": {
+    "primary": {
+      "days": 10,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 14,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2
+  },
+  "calculated": {
+    "og": 1.0551,
+    "fg": 1.0171,
+    "abv_percent": 4.99,
+    "ibu": 20.6,
+    "colour_ebc": 80.8
+  }
+}

@@ -1,0 +1,33 @@
+name: Share a recipe
+description: Add your beer or cider recipe to the collection.
+title: "Recipe: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The easy way: in HoppyBrew, open your recipe and choose **Share**. It fills in this form for you.
+
+        Everything you write here is public, and stays in the history of this repository.
+  - type: textarea
+    id: recipe
+    attributes:
+      label: Recipe
+      description: The recipe as text, as HoppyBrew gives it to you. It starts with { and ends with }.
+      render: json
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Name to credit
+      description: Your name, a nickname or your brewery. It is shown with the recipe. Left empty, the name inside the recipe is used.
+    validations:
+      required: false
+  - type: checkboxes
+    id: licence
+    attributes:
+      label: Licence
+      options:
+        - label: I wrote this recipe or may share it, and anyone may use it under CC BY 4.0 if they credit me.
+          required: true

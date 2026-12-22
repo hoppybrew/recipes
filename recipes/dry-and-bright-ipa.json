@@ -1,0 +1,160 @@
+{
+  "format_version": 1,
+  "slug": "dry-and-bright-ipa",
+  "name": "Dry and Bright IPA",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "West Coast-Style India Pale Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Pale straw, very dry and crisp, with resin and citrus right to the end.",
+  "notes": "Mash low and let it finish completely before the dry hop. Chill it to 4 C for a few days so it drops clear.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "ipa",
+    "dry",
+    "hoppy"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 5.1,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Table sugar (sucrose)",
+      "type": "Sugar",
+      "amount_kg": 0.2,
+      "colour_ebc": 0,
+      "yield_percent": 100
+    },
+    {
+      "name": "Acidulated malt",
+      "type": "Grain",
+      "amount_kg": 0.1,
+      "colour_ebc": 4,
+      "yield_percent": 58
+    }
+  ],
+  "hops": [
+    {
+      "name": "Hallertauer Magnum",
+      "amount_g": 28,
+      "alpha_percent": 13.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Chinook",
+      "amount_g": 20,
+      "alpha_percent": 13,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 10
+    },
+    {
+      "name": "Centennial",
+      "amount_g": 40,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 15
+    },
+    {
+      "name": "Columbus",
+      "amount_g": 30,
+      "alpha_percent": 15.5,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 3
+    },
+    {
+      "name": "Cascade",
+      "amount_g": 60,
+      "alpha_percent": 6,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 3
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Dry American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 82,
+      "min_temperature_c": 16,
+      "max_temperature_c": 22
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 64,
+        "time_min": 75
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 100,
+    "magnesium_ppm": 10,
+    "sodium_ppm": 15,
+    "chloride_ppm": 50,
+    "sulfate_ppm": 200,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 10,
+      "temperature_c": 18
+    },
+    "secondary": {
+      "days": 2,
+      "temperature_c": 20
+    },
+    "conditioning": {
+      "days": 14,
+      "temperature_c": 4
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.6
+  },
+  "calculated": {
+    "og": 1.0617,
+    "fg": 1.0111,
+    "abv_percent": 6.64,
+    "ibu": 61.8,
+    "colour_ebc": 7.7
+  }
+}

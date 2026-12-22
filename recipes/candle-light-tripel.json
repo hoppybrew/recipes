@@ -1,0 +1,152 @@
+{
+  "format_version": 1,
+  "slug": "candle-light-tripel",
+  "name": "Candle Light Tripel",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Belgian-Style Tripel",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Gold and strong but light on its feet, with pear, pepper and a dry, warm finish.",
+  "notes": "Add the sugar in the last ten minutes of the boil. Let the temperature rise to 24 C towards the end.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "strong",
+    "golden"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 28,
+  "boil_time_min": 90,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 5.4,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Table sugar (sucrose)",
+      "type": "Sugar",
+      "amount_kg": 0.75,
+      "colour_ebc": 0,
+      "yield_percent": 100
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.25,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    }
+  ],
+  "hops": [
+    {
+      "name": "Hallertauer Magnum",
+      "amount_g": 15,
+      "alpha_percent": 13.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Saaz",
+      "amount_g": 30,
+      "alpha_percent": 3.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    },
+    {
+      "name": "Styrian Golding (Savinjski)",
+      "amount_g": 20,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 5
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    },
+    {
+      "name": "Yeast nutrient",
+      "type": "Nutrient",
+      "use": "Boil",
+      "amount_g": 2,
+      "time_min": 10
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Belgian strong ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 85,
+      "min_temperature_c": 18,
+      "max_temperature_c": 27
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Maltose rest",
+        "type": "Infusion",
+        "temperature_c": 63,
+        "time_min": 60
+      },
+      {
+        "name": "Saccharification rest",
+        "type": "Temperature",
+        "temperature_c": 72,
+        "time_min": 15
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 14,
+      "temperature_c": 20
+    },
+    "conditioning": {
+      "days": 42,
+      "temperature_c": 14
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 3
+  },
+  "calculated": {
+    "og": 1.0776,
+    "fg": 1.0116,
+    "abv_percent": 8.66,
+    "ibu": 26.8,
+    "colour_ebc": 8.7
+  }
+}

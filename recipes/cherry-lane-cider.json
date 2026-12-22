@@ -1,0 +1,97 @@
+{
+  "format_version": 1,
+  "slug": "cherry-lane-cider",
+  "name": "Cherry Lane Cider",
+  "beverage_type": "cider",
+  "style": {
+    "name": "Fruit Cider",
+    "code": "C3A",
+    "guide": "BJCP Cider 2025"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Pink and dry, with sour cherry on top of the apple.",
+  "notes": "Buy cherry juice without preservatives, not a nectar. Put the first litres of apple juice in the fermenter with the enzyme, then add the rest. Prime the bottles with 6 g of sugar per litre.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "fruit",
+    "dry",
+    "sparkling"
+  ],
+  "batch_size_l": 20,
+  "fermentables": [
+    {
+      "name": "Apple juice (shop, pasteurised)",
+      "type": "Juice",
+      "amount_l": 17,
+      "potential_sg": 1.047,
+      "pasteurised": true,
+      "contains_preservatives": false
+    },
+    {
+      "name": "Tart cherry juice (pasteurised)",
+      "type": "Juice",
+      "amount_l": 3,
+      "potential_sg": 1.056,
+      "pasteurised": true,
+      "contains_preservatives": false
+    },
+    {
+      "name": "Table sugar (sucrose)",
+      "type": "Sugar",
+      "amount_kg": 0.25,
+      "yield_percent": 100
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Pectic enzyme",
+      "type": "Enzyme",
+      "use": "Must",
+      "amount_g": 3,
+      "purpose": "Fruit juice brings more pectin"
+    },
+    {
+      "name": "Yeast nutrient (for juice)",
+      "type": "Nutrient",
+      "use": "Must",
+      "amount_g": 6,
+      "purpose": "Food for the yeast",
+      "notes": "Half with the yeast, half three days later."
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Wine / cider",
+      "type": "Wine",
+      "form": "Dry",
+      "amount_g": 5,
+      "attenuation_percent": 95,
+      "min_temperature_c": 12,
+      "max_temperature_c": 30
+    }
+  ],
+  "fermentation": {
+    "primary": {
+      "days": 14,
+      "temperature_c": 17
+    },
+    "secondary": {
+      "days": 14,
+      "temperature_c": 14
+    },
+    "conditioning": {
+      "days": 28,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.5
+  },
+  "calculated": {
+    "og": 1.0527,
+    "fg": 1,
+    "abv_percent": 6.92
+  }
+}

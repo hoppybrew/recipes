@@ -1,0 +1,136 @@
+{
+  "format_version": 1,
+  "slug": "linen-shirt-witbier",
+  "name": "Linen Shirt Witbier",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Belgian-Style Witbier",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Nearly white, with orange, coriander and a wheaty tartness. A summer beer.",
+  "notes": "Crush the coriander just before it goes in. Peel only the orange part of the skin: the white is bitter.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "wheat",
+    "spiced",
+    "refreshing"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 2.2,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Flaked wheat",
+      "type": "Adjunct",
+      "amount_kg": 1.8,
+      "colour_ebc": 3,
+      "yield_percent": 77
+    },
+    {
+      "name": "Flaked oats",
+      "type": "Adjunct",
+      "amount_kg": 0.25,
+      "colour_ebc": 3,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "Saaz",
+      "amount_g": 26,
+      "alpha_percent": 3.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Coriander seed",
+      "type": "Spice",
+      "use": "Boil",
+      "amount_g": 15,
+      "time_min": 5
+    },
+    {
+      "name": "Fresh orange peel",
+      "type": "Flavor",
+      "use": "Boil",
+      "amount_g": 25,
+      "time_min": 5
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Witbier",
+      "type": "Wheat",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 76,
+      "min_temperature_c": 18,
+      "max_temperature_c": 24
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Protein rest",
+        "type": "Infusion",
+        "temperature_c": 50,
+        "time_min": 15
+      },
+      {
+        "name": "Saccharification rest",
+        "type": "Temperature",
+        "temperature_c": 66,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 8,
+      "temperature_c": 20
+    },
+    "conditioning": {
+      "days": 14,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.8
+  },
+  "calculated": {
+    "og": 1.0462,
+    "fg": 1.0111,
+    "abv_percent": 4.61,
+    "ibu": 11.9,
+    "colour_ebc": 6.5
+  }
+}

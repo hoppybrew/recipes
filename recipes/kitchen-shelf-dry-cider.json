@@ -1,0 +1,99 @@
+{
+  "format_version": 1,
+  "slug": "kitchen-shelf-dry-cider",
+  "name": "Kitchen Shelf Dry Cider",
+  "beverage_type": "cider",
+  "style": {
+    "name": "Common Cider",
+    "code": "C1A",
+    "guide": "BJCP Cider 2025"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "A dry, sparkling cider from cartons of shop juice. The easiest place to start.",
+  "notes": "Check the label: juice with sorbate or benzoate in it will not ferment. Pour everything into a clean fermenter, sprinkle the yeast on top and wait. Bottle it with 6 g of sugar per litre when the gravity has not moved for three days.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "dry",
+    "beginner",
+    "sparkling"
+  ],
+  "batch_size_l": 20,
+  "fermentables": [
+    {
+      "name": "Apple juice (shop, pasteurised)",
+      "type": "Juice",
+      "amount_l": 20,
+      "potential_sg": 1.047,
+      "pasteurised": true,
+      "contains_preservatives": false
+    },
+    {
+      "name": "Table sugar (sucrose)",
+      "type": "Sugar",
+      "amount_kg": 0.2,
+      "yield_percent": 100
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Pectic enzyme",
+      "type": "Enzyme",
+      "use": "Must",
+      "amount_g": 2,
+      "purpose": "Clearer cider"
+    },
+    {
+      "name": "Yeast nutrient (for juice)",
+      "type": "Nutrient",
+      "use": "Must",
+      "amount_g": 6,
+      "purpose": "Shop juice has little food for the yeast"
+    },
+    {
+      "name": "Acid blend",
+      "type": "Acid",
+      "use": "Must",
+      "amount_g": 8,
+      "purpose": "Freshness",
+      "notes": "To taste: juice from dessert apples is often flat."
+    },
+    {
+      "name": "Wine tannin",
+      "type": "Tannin",
+      "use": "Must",
+      "amount_g": 2,
+      "purpose": "A little bite"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Wine / cider",
+      "type": "Wine",
+      "form": "Dry",
+      "amount_g": 5,
+      "attenuation_percent": 95,
+      "min_temperature_c": 12,
+      "max_temperature_c": 30
+    }
+  ],
+  "fermentation": {
+    "primary": {
+      "days": 14,
+      "temperature_c": 17
+    },
+    "conditioning": {
+      "days": 28,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.6
+  },
+  "calculated": {
+    "og": 1.0505,
+    "fg": 1,
+    "abv_percent": 6.63
+  }
+}

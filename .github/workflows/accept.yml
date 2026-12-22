@@ -1,0 +1,116 @@
+# A maintainer adds the label "accepted" to a submission: the recipe in it is
+# checked and a pull request that adds it is opened. Nothing is published
+# until that pull request is merged.
+#
+# The issue is a stranger's text. None of it is written into this file's shell
+# commands: scripts/accept.py reads it from the event file, checks it, and
+# makes the file name itself. Only the slug it made (a-z, 0-9 and hyphens)
+# comes back out, and that is passed on through the environment.
+#
+# "issues" events run the workflow and the scripts of the default branch, so a
+# submission cannot bring its own.
+name: Accept a submission
+
+on:
+  issues:
+    types: [labeled]
+
+permissions: {}
+
+concurrency:
+  group: accept-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  accept:
+    if: github.event.label.name == 'accepted' && !github.event.issue.pull_request
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write # push the branch
+      pull-requests: write # open the pull request
+      issues: write # answer on the issue
+    outputs:
+      branch: ${{ steps.propose.outputs.branch }}
+    env:
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      # GitHub lets the triage role add labels too. Adding a recipe is for
+      # somebody who can write to the repository.
+      - name: Check who added the label
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WHO: ${{ github.event.sender.login }}
+        run: |
+          set -euo pipefail
+          [[ "$WHO" =~ ^[A-Za-z0-9_-]{1,64}$ ]] || { echo "::error::Not a person's account."; exit 1; }
+          permission=$(gh api "repos/${GITHUB_REPOSITORY}/collaborators/${WHO}/permission" --jq .permission)
+          case "$permission" in
+            admin|write) echo "Added by somebody with write access." ;;
+            *) echo "::error::Only somebody with write access can accept a recipe."; exit 1 ;;
+          esac
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # No token in this step: it is the one that reads the submission.
+      - name: Read and check the recipe
+        id: read
+        env:
+          ACCEPT_REPORT: ${{ runner.temp }}/report.md
+        run: |
+          set -euo pipefail
+          python3 scripts/accept.py
+          python3 scripts/validate.py
+
+      - name: Open the pull request
+        id: propose
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SLUG: ${{ steps.read.outputs.slug }}
+        run: |
+          set -euo pipefail
+          [[ "$SLUG" =~ ^[a-z0-9]+(-[a-z0-9]+)*$ ]]
+          [[ "$ISSUE" =~ ^[0-9]+$ ]]
+          branch="submission/issue-${ISSUE}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add -- "recipes/${SLUG}.json"
+          git commit -m "Add recipe ${SLUG} (#${ISSUE})"
+          gh auth setup-git
+          # The branch is this workflow's own; accepted again, it starts over.
+          git push --force origin "HEAD:refs/heads/${branch}"
+          open=$(gh pr list --head "$branch" --state open --json number --jq length)
+          if [ "$open" = "0" ]; then
+            gh pr create --base main --head "$branch" \
+              --title "Add recipe: ${SLUG}" \
+              --body "Closes #${ISSUE}. Read the recipe before you merge: no brand names, no copied text, plain language. Merging publishes it."
+          fi
+          echo "branch=${branch}" >> "$GITHUB_OUTPUT"
+
+      - name: Say why not
+        if: failure() && steps.read.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPORT: ${{ runner.temp }}/report.md
+        run: |
+          set -euo pipefail
+          [ -s "$REPORT" ] || echo "This recipe could not be read. See the workflow run." > "$REPORT"
+          gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body-file "$REPORT"
+          gh issue edit "$ISSUE" --repo "$GITHUB_REPOSITORY" --remove-label accepted
+
+  # Runs validate.yml on the branch, so the pull request shows its result.
+  check:
+    needs: accept
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Start the checks
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ needs.accept.outputs.branch }}
+        run: gh workflow run validate.yml --repo "$GITHUB_REPOSITORY" --ref "$BRANCH"

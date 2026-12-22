@@ -1,0 +1,34 @@
+# Checks every recipe, the scripts and the page they build. Read-only: it runs
+# on pull requests from anybody, with no secret and no write token.
+name: Validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  # Started by accept.yml for the pull request it opens: GitHub does not start
+  # workflows for a pull request made with a workflow's own token.
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Test the scripts
+        run: python3 -m unittest discover -s tests
+      - name: Check the recipes
+        run: python3 scripts/validate.py
+      - name: Build the site
+        run: python3 scripts/build.py _site

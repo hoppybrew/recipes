@@ -1,0 +1,31 @@
+name: Remove or correct a recipe
+description: Ask for a recipe to be taken down, or for another name to be credited.
+title: "Remove: "
+labels: ["removal"]
+body:
+  - type: input
+    id: which
+    attributes:
+      label: Which recipe
+      description: Its name, or a link to it.
+    validations:
+      required: true
+  - type: dropdown
+    id: why
+    attributes:
+      label: Why
+      options:
+        - It is mine and I want it removed
+        - It is mine and somebody else shared it
+        - It was copied from a book, a site or a product
+        - The wrong person is credited
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else we should know
+      description: This is public. Do not write private details here.
+    validations:
+      required: false
