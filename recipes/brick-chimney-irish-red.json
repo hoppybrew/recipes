@@ -1,0 +1,101 @@
+{
+  "format_version": 1,
+  "slug": "brick-chimney-irish-red",
+  "name": "Brick Chimney Irish Red",
+  "beverage_type": "beer",
+  "method": "Extract",
+  "style": {
+    "name": "Irish-Style Red Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Chestnut red and mild, with caramel first and a dry, lightly roasted end. Brewed with malt extract.",
+  "notes": "Steep all the grains together in a bag at 65 C for 30 minutes and let the bag drip; do not squeeze it. Then stir in the extract with the heat off and boil as usual. The roasted barley is there for the red colour and the dry finish, so weigh it on a small scale.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "amber",
+    "extract",
+    "beginner",
+    "balanced"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Light dry malt extract",
+      "type": "Dry Extract",
+      "amount_kg": 2.25,
+      "colour_ebc": 8,
+      "yield_percent": 95
+    },
+    {
+      "name": "Crystal malt 105 EBC",
+      "type": "Grain",
+      "amount_kg": 0.3,
+      "colour_ebc": 105,
+      "yield_percent": 74
+    },
+    {
+      "name": "Roasted barley",
+      "type": "Grain",
+      "amount_kg": 0.07,
+      "colour_ebc": 1150,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "East Kent Goldings",
+      "amount_g": 35,
+      "alpha_percent": 5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Clean American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 77,
+      "min_temperature_c": 15,
+      "max_temperature_c": 22
+    }
+  ],
+  "fermentation": {
+    "primary": {
+      "days": 8,
+      "temperature_c": 18
+    },
+    "conditioning": {
+      "days": 14,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.2
+  },
+  "calculated": {
+    "og": 1.0448,
+    "fg": 1.0103,
+    "abv_percent": 4.53,
+    "ibu": 23.3,
+    "colour_ebc": 23.7
+  }
+}

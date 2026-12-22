@@ -1,0 +1,156 @@
+{
+  "format_version": 1,
+  "slug": "grandfather-clock-barley-wine",
+  "name": "Grandfather Clock Barley Wine",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "British-Style Barley Wine Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "A small batch of a very big ale: toffee, dried apricot, orange peel and a slow warmth. It keeps for years.",
+  "notes": "This makes 12 L, because a normal mash tun is full at that point. Start with the English ale yeast for the flavour and add the drier one on day three to finish the job. The FG here is worked out from the average of the two. When you bottle it after the long rest, stir in 2 g of fresh dry yeast with the priming sugar, or it may stay flat. Wait nine months if you can.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "strong",
+    "malty"
+  ],
+  "batch_size_l": 12,
+  "boil_size_l": 20,
+  "boil_time_min": 90,
+  "efficiency_percent": 62,
+  "fermentables": [
+    {
+      "name": "English pale ale malt",
+      "type": "Grain",
+      "amount_kg": 5.35,
+      "colour_ebc": 6,
+      "yield_percent": 81
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.3,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Crystal malt 105 EBC",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 105,
+      "yield_percent": 74
+    },
+    {
+      "name": "Crystal malt 160 EBC",
+      "type": "Grain",
+      "amount_kg": 0.1,
+      "colour_ebc": 160,
+      "yield_percent": 73
+    }
+  ],
+  "hops": [
+    {
+      "name": "Target",
+      "amount_g": 30,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "East Kent Goldings",
+      "amount_g": 30,
+      "alpha_percent": 5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    },
+    {
+      "name": "Yeast nutrient",
+      "type": "Nutrient",
+      "use": "Boil",
+      "amount_g": 2,
+      "time_min": 10
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "English ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 69,
+      "min_temperature_c": 16,
+      "max_temperature_c": 22,
+      "notes": "On brew day."
+    },
+    {
+      "name": "Dry English ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 78,
+      "min_temperature_c": 17,
+      "max_temperature_c": 21,
+      "notes": "On day three."
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 66,
+        "time_min": 90
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 60,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 15,
+    "chloride_ppm": 70,
+    "sulfate_ppm": 40,
+    "bicarbonate_ppm": 80
+  },
+  "fermentation": {
+    "primary": {
+      "days": 21,
+      "temperature_c": 18
+    },
+    "conditioning": {
+      "days": 180,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 1.9
+  },
+  "calculated": {
+    "og": 1.095,
+    "fg": 1.0252,
+    "abv_percent": 9.16,
+    "ibu": 52.8,
+    "colour_ebc": 24.1
+  }
+}

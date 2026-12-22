@@ -1,0 +1,166 @@
+{
+  "format_version": 1,
+  "slug": "snow-boots-india-pale-lager",
+  "name": "Snow Boots India Pale Lager",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "American-Style India Pale Lager",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "An IPA fermented cold: white grape and grapefruit hops on a clean, snappy lager.",
+  "notes": "Let the temperature rise to 16 C when about three quarters of the sugar is gone, and put the dry hops in then. They go in warm and come out before the cold weeks begin. Three packs of yeast are not too many for this gravity at 11 C.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "lager",
+    "hoppy",
+    "crisp"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 28,
+  "boil_time_min": 90,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 4.9,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.3,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Dextrin malt",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 3,
+      "yield_percent": 72
+    }
+  ],
+  "hops": [
+    {
+      "name": "Hallertauer Magnum",
+      "amount_g": 25,
+      "alpha_percent": 13.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Centennial",
+      "amount_g": 30,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 10
+    },
+    {
+      "name": "Hallertau Blanc",
+      "amount_g": 40,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 15
+    },
+    {
+      "name": "Hallertau Blanc",
+      "amount_g": 50,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 4
+    },
+    {
+      "name": "Cascade",
+      "amount_g": 40,
+      "alpha_percent": 6,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 4
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "German lager",
+      "type": "Lager",
+      "form": "Dry",
+      "amount_packages": 3,
+      "attenuation_percent": 77,
+      "min_temperature_c": 9,
+      "max_temperature_c": 14
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Maltose rest",
+        "type": "Infusion",
+        "temperature_c": 64,
+        "time_min": 45
+      },
+      {
+        "name": "Saccharification rest",
+        "type": "Temperature",
+        "temperature_c": 72,
+        "time_min": 20
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 8,
+    "chloride_ppm": 35,
+    "sulfate_ppm": 80,
+    "bicarbonate_ppm": 30
+  },
+  "fermentation": {
+    "primary": {
+      "days": 12,
+      "temperature_c": 11
+    },
+    "secondary": {
+      "days": 5,
+      "temperature_c": 16
+    },
+    "conditioning": {
+      "days": 21,
+      "temperature_c": 2
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.6
+  },
+  "calculated": {
+    "og": 1.0601,
+    "fg": 1.0138,
+    "abv_percent": 6.08,
+    "ibu": 60,
+    "colour_ebc": 8.6
+  }
+}

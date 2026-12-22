@@ -1,0 +1,140 @@
+{
+  "format_version": 1,
+  "slug": "leather-armchair-strong-bitter",
+  "name": "Leather Armchair Strong Bitter",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Extra Special Bitter",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Dark copper, with toffee, dried orange and enough bitterness to keep it honest. A bitter for sitting down with.",
+  "notes": "Stay under 20 C for the first days. This yeast gives pear and orange at 19 C and nail varnish at 24 C.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "bitter",
+    "malty",
+    "amber"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "English pale ale malt",
+      "type": "Grain",
+      "amount_kg": 4.4,
+      "colour_ebc": 6,
+      "yield_percent": 81
+    },
+    {
+      "name": "Crystal malt 160 EBC",
+      "type": "Grain",
+      "amount_kg": 0.25,
+      "colour_ebc": 160,
+      "yield_percent": 73
+    },
+    {
+      "name": "Biscuit malt",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 50,
+      "yield_percent": 77
+    }
+  ],
+  "hops": [
+    {
+      "name": "Target",
+      "amount_g": 20,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "East Kent Goldings",
+      "amount_g": 30,
+      "alpha_percent": 5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    },
+    {
+      "name": "East Kent Goldings",
+      "amount_g": 25,
+      "alpha_percent": 5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 5
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Dry English ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 78,
+      "min_temperature_c": 17,
+      "max_temperature_c": 21
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 67,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 110,
+    "magnesium_ppm": 10,
+    "sodium_ppm": 20,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 200,
+    "bicarbonate_ppm": 60
+  },
+  "fermentation": {
+    "primary": {
+      "days": 9,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 21,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2
+  },
+  "calculated": {
+    "og": 1.0539,
+    "fg": 1.0119,
+    "abv_percent": 5.51,
+    "ibu": 36.7,
+    "colour_ebc": 17.1
+  }
+}

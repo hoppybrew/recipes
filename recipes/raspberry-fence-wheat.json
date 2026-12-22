@@ -1,0 +1,129 @@
+{
+  "format_version": 1,
+  "slug": "raspberry-fence-wheat",
+  "name": "Raspberry Fence Wheat",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Fruit Wheat Beer",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Pink and tart at the edges, with real raspberries over a plain wheat ale.",
+  "notes": "Use frozen raspberries: freezing breaks them open. Heat them gently to 70 C, hold for ten minutes, cool, and pour them into the fermenter when the first fermentation is over. They hold sugar, so it starts to bubble again. Bottle only when the gravity has stood still for four days, or the bottles will be far too lively. The berries bring about as much water as sugar, so the strength hardly moves.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "wheat",
+    "fruit",
+    "refreshing"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Wheat malt",
+      "type": "Grain",
+      "amount_kg": 2.2,
+      "colour_ebc": 4,
+      "yield_percent": 82
+    },
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 2.05,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    }
+  ],
+  "hops": [
+    {
+      "name": "Hallertauer Mittelfrüh",
+      "amount_g": 28,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Rice hulls",
+      "type": "Other",
+      "use": "Mash",
+      "amount_g": 200,
+      "purpose": "Keeps the mash from setting",
+      "notes": "Rinse them first. They add no sugar and no taste."
+    },
+    {
+      "name": "Raspberries (frozen)",
+      "type": "Flavor",
+      "use": "Secondary",
+      "amount_g": 2000,
+      "purpose": "Fruit, colour and a little acid",
+      "notes": "Heated to 70 C for ten minutes and cooled first."
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Clean American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 77,
+      "min_temperature_c": 15,
+      "max_temperature_c": 22
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 66,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 7,
+      "temperature_c": 19
+    },
+    "secondary": {
+      "days": 8,
+      "temperature_c": 18
+    },
+    "conditioning": {
+      "days": 14,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.6
+  },
+  "calculated": {
+    "og": 1.0479,
+    "fg": 1.011,
+    "abv_percent": 4.84,
+    "ibu": 14.5,
+    "colour_ebc": 6.9
+  }
+}

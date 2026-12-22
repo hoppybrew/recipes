@@ -1,0 +1,148 @@
+{
+  "format_version": 1,
+  "slug": "half-past-four-small-pale",
+  "name": "Half Past Four Small Pale",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Session Beer",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "A tiny pale ale with lemon and mango hops and a rounder body than its strength suggests. It smells much bigger than it is.",
+  "notes": "Three things keep it from being thin: a hot mash, oats, and a yeast that leaves some sugar behind. Mash in 10 L and rinse with the rest of the water, no hotter than 75 C, so that the last runnings do not turn harsh. With so little alcohol it does not keep, so clean extra well, store it cold and drink it within two months.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "low alcohol",
+    "session",
+    "hoppy"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pale ale malt",
+      "type": "Grain",
+      "amount_kg": 1.55,
+      "colour_ebc": 6,
+      "yield_percent": 80
+    },
+    {
+      "name": "Flaked oats",
+      "type": "Adjunct",
+      "amount_kg": 0.4,
+      "colour_ebc": 3,
+      "yield_percent": 70
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.3,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Crystal malt 50 EBC",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 50,
+      "yield_percent": 75
+    }
+  ],
+  "hops": [
+    {
+      "name": "Cascade",
+      "amount_g": 15,
+      "alpha_percent": 6,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Citra",
+      "amount_g": 20,
+      "alpha_percent": 13,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 15
+    },
+    {
+      "name": "Citra",
+      "amount_g": 30,
+      "alpha_percent": 13,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 3
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "English ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 65,
+      "min_temperature_c": 16,
+      "max_temperature_c": 22,
+      "notes": "Set lower than usual for this yeast, because of the hot mash."
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 71,
+        "time_min": 45
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 6,
+      "temperature_c": 18
+    },
+    "conditioning": {
+      "days": 14,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.4
+  },
+  "calculated": {
+    "og": 1.0264,
+    "fg": 1.0092,
+    "abv_percent": 2.26,
+    "ibu": 18.9,
+    "colour_ebc": 8.2
+  }
+}

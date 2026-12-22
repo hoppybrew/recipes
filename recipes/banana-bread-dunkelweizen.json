@@ -1,0 +1,122 @@
+{
+  "format_version": 1,
+  "slug": "banana-bread-dunkelweizen",
+  "name": "Banana Bread Dunkelweizen",
+  "beverage_type": "beer",
+  "method": "Partial Mash",
+  "style": {
+    "name": "South German-Style Dunkel Weizen",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Banana, clove and brown bread in a cloudy, chestnut wheat beer. Part mash, part wheat extract.",
+  "notes": "Mash the grains in 7 L in a pot, rinse the bag with 3 L of hot water, then add the extract. For more banana ferment at 21 C, for more clove at 17 C. Tip the yeast from the bottom of the bottle into the glass.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "wheat",
+    "dark",
+    "partial mash"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 70,
+  "fermentables": [
+    {
+      "name": "Munich malt (dark)",
+      "type": "Grain",
+      "amount_kg": 1.6,
+      "colour_ebc": 25,
+      "yield_percent": 78
+    },
+    {
+      "name": "Wheat dry malt extract",
+      "type": "Dry Extract",
+      "amount_kg": 1.5,
+      "colour_ebc": 8,
+      "yield_percent": 95
+    },
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 0.4,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Crystal malt 160 EBC",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 160,
+      "yield_percent": 73
+    },
+    {
+      "name": "Chocolate malt",
+      "type": "Grain",
+      "amount_kg": 0.06,
+      "colour_ebc": 900,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "Hallertauer Mittelfrüh",
+      "amount_g": 24,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Hefeweizen",
+      "type": "Wheat",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 74,
+      "min_temperature_c": 17,
+      "max_temperature_c": 24
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 67,
+        "time_min": 60
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 8,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 14,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.9
+  },
+  "calculated": {
+    "og": 1.051,
+    "fg": 1.0133,
+    "abv_percent": 4.95,
+    "ibu": 12.1,
+    "colour_ebc": 25
+  }
+}

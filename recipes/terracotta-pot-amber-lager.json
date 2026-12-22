@@ -1,0 +1,150 @@
+{
+  "format_version": 1,
+  "slug": "terracotta-pot-amber-lager",
+  "name": "Terracotta Pot Amber Lager",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Mexican-Style Amber Lager",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Amber and light bodied, with toast, a touch of caramel and a dry corn finish. Good beside anything with chilli.",
+  "notes": "The flaked maize keeps the toasted malts from getting heavy. Serve it at 5 C without the lime at first, and see whether you miss it.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "lager",
+    "amber",
+    "crisp"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 28,
+  "boil_time_min": 90,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Vienna malt",
+      "type": "Grain",
+      "amount_kg": 2.6,
+      "colour_ebc": 7.5,
+      "yield_percent": 80
+    },
+    {
+      "name": "Flaked maize",
+      "type": "Adjunct",
+      "amount_kg": 0.8,
+      "colour_ebc": 2,
+      "yield_percent": 80
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.8,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Crystal malt 105 EBC",
+      "type": "Grain",
+      "amount_kg": 0.15,
+      "colour_ebc": 105,
+      "yield_percent": 74
+    },
+    {
+      "name": "Debittered black malt",
+      "type": "Grain",
+      "amount_kg": 0.02,
+      "colour_ebc": 1300,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "Perle",
+      "amount_g": 18,
+      "alpha_percent": 7,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Tettnanger",
+      "amount_g": 10,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 10
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "German lager",
+      "type": "Lager",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 77,
+      "min_temperature_c": 9,
+      "max_temperature_c": 14
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 65,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 14,
+      "temperature_c": 11
+    },
+    "secondary": {
+      "days": 3,
+      "temperature_c": 16
+    },
+    "conditioning": {
+      "days": 28,
+      "temperature_c": 2
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.5
+  },
+  "calculated": {
+    "og": 1.0481,
+    "fg": 1.0111,
+    "abv_percent": 4.86,
+    "ibu": 18.1,
+    "colour_ebc": 16.8
+  }
+}

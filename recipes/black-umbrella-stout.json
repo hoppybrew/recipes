@@ -1,0 +1,130 @@
+{
+  "format_version": 1,
+  "slug": "black-umbrella-stout",
+  "name": "Black Umbrella Stout",
+  "beverage_type": "beer",
+  "method": "Extract",
+  "style": {
+    "name": "American-Style Stout",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Dark roast coffee, bitter chocolate and a clear stripe of citrus hops. A big stout made with malt extract.",
+  "notes": "Steep the grains in a bag at 65 C for 30 minutes in 5 L of water, take them out, and stir in the extract with the heat off. Add half of the extract at the start and half in the last ten minutes, so that it does not scorch on the bottom.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "stout",
+    "dark",
+    "extract"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Light dry malt extract",
+      "type": "Dry Extract",
+      "amount_kg": 2.9,
+      "colour_ebc": 8,
+      "yield_percent": 95
+    },
+    {
+      "name": "Roasted barley",
+      "type": "Grain",
+      "amount_kg": 0.43,
+      "colour_ebc": 1150,
+      "yield_percent": 70
+    },
+    {
+      "name": "Crystal malt 105 EBC",
+      "type": "Grain",
+      "amount_kg": 0.3,
+      "colour_ebc": 105,
+      "yield_percent": 74
+    },
+    {
+      "name": "Chocolate malt",
+      "type": "Grain",
+      "amount_kg": 0.27,
+      "colour_ebc": 900,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "Columbus",
+      "amount_g": 20,
+      "alpha_percent": 15.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Cascade",
+      "amount_g": 30,
+      "alpha_percent": 6,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    },
+    {
+      "name": "Cascade",
+      "amount_g": 30,
+      "alpha_percent": 6,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 5
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    },
+    {
+      "name": "Yeast nutrient",
+      "type": "Nutrient",
+      "use": "Boil",
+      "amount_g": 2,
+      "time_min": 10
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Clean American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 77,
+      "min_temperature_c": 15,
+      "max_temperature_c": 22
+    }
+  ],
+  "fermentation": {
+    "primary": {
+      "days": 10,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 28,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.4
+  },
+  "calculated": {
+    "og": 1.0627,
+    "fg": 1.0144,
+    "abv_percent": 6.34,
+    "ibu": 49.3,
+    "colour_ebc": 80.5
+  }
+}

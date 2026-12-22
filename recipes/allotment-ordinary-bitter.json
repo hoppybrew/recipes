@@ -1,0 +1,140 @@
+{
+  "format_version": 1,
+  "slug": "allotment-ordinary-bitter",
+  "name": "Allotment Ordinary Bitter",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Ordinary Bitter",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Small, copper and dry, with toast, a little orange and an earthy hop finish. The plainest of pub beers, and hard to tire of.",
+  "notes": "Quick and forgiving. It can be on the table in three weeks. Serve it at 11 to 13 C with little gas; cold and fizzy, it tastes of nothing.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "bitter",
+    "session",
+    "everyday"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "English pale ale malt",
+      "type": "Grain",
+      "amount_kg": 2.95,
+      "colour_ebc": 6,
+      "yield_percent": 81
+    },
+    {
+      "name": "Crystal malt 105 EBC",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 105,
+      "yield_percent": 74
+    },
+    {
+      "name": "Biscuit malt",
+      "type": "Grain",
+      "amount_kg": 0.1,
+      "colour_ebc": 50,
+      "yield_percent": 77
+    }
+  ],
+  "hops": [
+    {
+      "name": "First Gold",
+      "amount_g": 22,
+      "alpha_percent": 7.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Fuggle",
+      "amount_g": 20,
+      "alpha_percent": 4.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 10
+    },
+    {
+      "name": "East Kent Goldings",
+      "amount_g": 15,
+      "alpha_percent": 5,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 4
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Dry English ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 78,
+      "min_temperature_c": 17,
+      "max_temperature_c": 21
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 66,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 110,
+    "magnesium_ppm": 10,
+    "sodium_ppm": 20,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 200,
+    "bicarbonate_ppm": 60
+  },
+  "fermentation": {
+    "primary": {
+      "days": 7,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 14,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 1.8
+  },
+  "calculated": {
+    "og": 1.0361,
+    "fg": 1.0079,
+    "abv_percent": 3.7,
+    "ibu": 28.4,
+    "colour_ebc": 11.8
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "format_version": 1,
+  "slug": "iron-stove-barley-wine",
+  "name": "Iron Stove Barley Wine",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "American-Style Barley Wine Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "A half batch with double the malt: burnt sugar, orange marmalade and a wall of resinous hops.",
+  "notes": "This makes 10 L and uses as much grain as 20 L of ordinary beer. Shake the wort hard before pitching and again twelve hours later, and hold 18 C for the first four days. Bottle it with 2 g of fresh dry yeast and wait at least six months. The hops fade first, then the malt takes over; both ends are good.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "strong",
+    "hoppy",
+    "bitter"
+  ],
+  "batch_size_l": 10,
+  "boil_size_l": 18,
+  "boil_time_min": 90,
+  "efficiency_percent": 60,
+  "fermentables": [
+    {
+      "name": "Pale ale malt",
+      "type": "Grain",
+      "amount_kg": 5.25,
+      "colour_ebc": 6,
+      "yield_percent": 80
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.3,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Crystal malt 105 EBC",
+      "type": "Grain",
+      "amount_kg": 0.25,
+      "colour_ebc": 105,
+      "yield_percent": 74
+    }
+  ],
+  "hops": [
+    {
+      "name": "Hallertauer Magnum",
+      "amount_g": 32,
+      "alpha_percent": 13.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Centennial",
+      "amount_g": 25,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    },
+    {
+      "name": "Cascade",
+      "amount_g": 25,
+      "alpha_percent": 6,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 5
+    },
+    {
+      "name": "Centennial",
+      "amount_g": 30,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 5
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    },
+    {
+      "name": "Yeast nutrient",
+      "type": "Nutrient",
+      "use": "Boil",
+      "amount_g": 2,
+      "time_min": 10
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Clean American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 77,
+      "min_temperature_c": 15,
+      "max_temperature_c": 22
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 65,
+        "time_min": 90
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 21,
+      "temperature_c": 18
+    },
+    "conditioning": {
+      "days": 180,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.1
+  },
+  "calculated": {
+    "og": 1.1065,
+    "fg": 1.0245,
+    "abv_percent": 10.76,
+    "ibu": 89.5,
+    "colour_ebc": 24.6
+  }
+}

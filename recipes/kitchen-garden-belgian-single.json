@@ -1,0 +1,134 @@
+{
+  "format_version": 1,
+  "slug": "kitchen-garden-belgian-single",
+  "name": "Kitchen Garden Belgian Single",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Belgian Single",
+    "code": "26A",
+    "guide": "BJCP 2021"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Small, pale and hoppy, with the spice and fruit of a much stronger Belgian ale. The beer the brewer keeps for himself.",
+  "notes": "Everything sits on the yeast and the hops, so use fresh ones. It is dry and ready early: three to four weeks after brew day.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "dry",
+    "bitter",
+    "session"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 28,
+  "boil_time_min": 90,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 4,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Wheat malt",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 4,
+      "yield_percent": 82
+    }
+  ],
+  "hops": [
+    {
+      "name": "Perle",
+      "amount_g": 28,
+      "alpha_percent": 7,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Saaz",
+      "amount_g": 30,
+      "alpha_percent": 3.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    },
+    {
+      "name": "Saaz",
+      "amount_g": 25,
+      "alpha_percent": 3.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 5
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Belgian strong ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 85,
+      "min_temperature_c": 18,
+      "max_temperature_c": 27
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 65,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 10,
+      "temperature_c": 20
+    },
+    "conditioning": {
+      "days": 21,
+      "temperature_c": 14
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.8
+  },
+  "calculated": {
+    "og": 1.047,
+    "fg": 1.0071,
+    "abv_percent": 5.24,
+    "ibu": 34.6,
+    "colour_ebc": 6.7
+  }
+}

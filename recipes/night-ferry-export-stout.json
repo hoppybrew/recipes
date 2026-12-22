@@ -1,0 +1,153 @@
+{
+  "format_version": 1,
+  "slug": "night-ferry-export-stout",
+  "name": "Night Ferry Export Stout",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Export-Style Stout",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Stronger than a pub stout and just as dry: burnt toast, cocoa and dark fruit with a solid bitterness.",
+  "notes": "The flaked barley gives the thick head. Leave it for six weeks after bottling; the sharpness of the roasted barley fades and dark fruit takes its place.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "stout",
+    "dark",
+    "strong"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "English pale ale malt",
+      "type": "Grain",
+      "amount_kg": 4.55,
+      "colour_ebc": 6,
+      "yield_percent": 81
+    },
+    {
+      "name": "Roasted barley",
+      "type": "Grain",
+      "amount_kg": 0.52,
+      "colour_ebc": 1150,
+      "yield_percent": 70
+    },
+    {
+      "name": "Flaked barley",
+      "type": "Adjunct",
+      "amount_kg": 0.4,
+      "colour_ebc": 4,
+      "yield_percent": 70
+    },
+    {
+      "name": "Crystal malt 160 EBC",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 160,
+      "yield_percent": 73
+    },
+    {
+      "name": "Chocolate malt",
+      "type": "Grain",
+      "amount_kg": 0.15,
+      "colour_ebc": 900,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "Target",
+      "amount_g": 35,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Fuggle",
+      "amount_g": 25,
+      "alpha_percent": 4.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    },
+    {
+      "name": "Yeast nutrient",
+      "type": "Nutrient",
+      "use": "Boil",
+      "amount_g": 2,
+      "time_min": 10
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Clean American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 77,
+      "min_temperature_c": 15,
+      "max_temperature_c": 22
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 66,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 80,
+    "magnesium_ppm": 8,
+    "sodium_ppm": 30,
+    "chloride_ppm": 80,
+    "sulfate_ppm": 60,
+    "bicarbonate_ppm": 150
+  },
+  "fermentation": {
+    "primary": {
+      "days": 12,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 42,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.2
+  },
+  "calculated": {
+    "og": 1.0633,
+    "fg": 1.0146,
+    "abv_percent": 6.39,
+    "ibu": 45.7,
+    "colour_ebc": 80.9
+  }
+}

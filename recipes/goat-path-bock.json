@@ -1,0 +1,151 @@
+{
+  "format_version": 1,
+  "slug": "goat-path-bock",
+  "name": "Goat Path Bock",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Traditional German-Style Bock",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Dark brown and strong, with toasted bread, a little cocoa and a soft, malty finish without stickiness.",
+  "notes": "Pitch cold and pitch a lot. A bock that starts too warm smells of solvent for months. Give it at least seven weeks near freezing before you decide what you think of it.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "lager",
+    "dark",
+    "strong",
+    "malty"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 28,
+  "boil_time_min": 90,
+  "efficiency_percent": 70,
+  "fermentables": [
+    {
+      "name": "Munich malt (dark)",
+      "type": "Grain",
+      "amount_kg": 4.3,
+      "colour_ebc": 25,
+      "yield_percent": 78
+    },
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 2,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Crystal malt 160 EBC",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 160,
+      "yield_percent": 73
+    },
+    {
+      "name": "Debittered black malt",
+      "type": "Grain",
+      "amount_kg": 0.12,
+      "colour_ebc": 1300,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "Hallertauer Magnum",
+      "amount_g": 14,
+      "alpha_percent": 13.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Hallertauer Mittelfrüh",
+      "amount_g": 20,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    },
+    {
+      "name": "Yeast nutrient",
+      "type": "Nutrient",
+      "use": "Boil",
+      "amount_g": 2,
+      "time_min": 10
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Malty Bavarian lager",
+      "type": "Lager",
+      "form": "Dry",
+      "amount_packages": 3,
+      "attenuation_percent": 73,
+      "min_temperature_c": 8,
+      "max_temperature_c": 14
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 67,
+        "time_min": 75
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 60,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 15,
+    "chloride_ppm": 70,
+    "sulfate_ppm": 40,
+    "bicarbonate_ppm": 80
+  },
+  "fermentation": {
+    "primary": {
+      "days": 18,
+      "temperature_c": 9
+    },
+    "secondary": {
+      "days": 4,
+      "temperature_c": 15
+    },
+    "conditioning": {
+      "days": 50,
+      "temperature_c": 1
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.3
+  },
+  "calculated": {
+    "og": 1.0699,
+    "fg": 1.0189,
+    "abv_percent": 6.69,
+    "ibu": 24.3,
+    "colour_ebc": 42.3
+  }
+}

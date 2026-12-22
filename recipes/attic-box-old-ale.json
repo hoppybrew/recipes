@@ -1,0 +1,153 @@
+{
+  "format_version": 1,
+  "slug": "attic-box-old-ale",
+  "name": "Attic Box Old Ale",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Old Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Dark and slow, with raisin, treacle toffee and a sherry note that grows with the years.",
+  "notes": "Put half of it away for next winter and write the date on the box. Bottles stored at 10 to 12 C keep changing for at least two years. Stir the syrup in with the heat off so that it does not burn.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "strong",
+    "malty",
+    "dark"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 68,
+  "fermentables": [
+    {
+      "name": "English pale ale malt",
+      "type": "Grain",
+      "amount_kg": 5.9,
+      "colour_ebc": 6,
+      "yield_percent": 81
+    },
+    {
+      "name": "Crystal malt 160 EBC",
+      "type": "Grain",
+      "amount_kg": 0.35,
+      "colour_ebc": 160,
+      "yield_percent": 73
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.3,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Dark candi syrup",
+      "type": "Sugar",
+      "amount_kg": 0.3,
+      "colour_ebc": 180,
+      "yield_percent": 78
+    },
+    {
+      "name": "Chocolate malt",
+      "type": "Grain",
+      "amount_kg": 0.08,
+      "colour_ebc": 900,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "Target",
+      "amount_g": 30,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Fuggle",
+      "amount_g": 30,
+      "alpha_percent": 4.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    },
+    {
+      "name": "Yeast nutrient",
+      "type": "Nutrient",
+      "use": "Boil",
+      "amount_g": 2,
+      "time_min": 10
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "English ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 69,
+      "min_temperature_c": 16,
+      "max_temperature_c": 22
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 68,
+        "time_min": 75
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 60,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 15,
+    "chloride_ppm": 70,
+    "sulfate_ppm": 40,
+    "bicarbonate_ppm": 80
+  },
+  "fermentation": {
+    "primary": {
+      "days": 14,
+      "temperature_c": 18
+    },
+    "conditioning": {
+      "days": 120,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2
+  },
+  "calculated": {
+    "og": 1.074,
+    "fg": 1.0229,
+    "abv_percent": 6.71,
+    "ibu": 37.5,
+    "colour_ebc": 34.5
+  }
+}

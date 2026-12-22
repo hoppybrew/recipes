@@ -1,0 +1,138 @@
+{
+  "format_version": 1,
+  "slug": "white-bowl-rice-lager",
+  "name": "White Bowl Rice Lager",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Rice Lager",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Very pale and very dry, with steamed rice, a little melon and a neat, short finish.",
+  "notes": "Flaked rice goes straight into the mash. If you use ordinary rice, boil it to a soft porridge first, let it cool to 70 C and then add it. Good with salt, fried food and fish.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "lager",
+    "crisp",
+    "dry",
+    "refreshing"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 28,
+  "boil_time_min": 90,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 2.9,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Flaked rice",
+      "type": "Adjunct",
+      "amount_kg": 1,
+      "colour_ebc": 2,
+      "yield_percent": 82
+    }
+  ],
+  "hops": [
+    {
+      "name": "Hallertauer Magnum",
+      "amount_g": 9,
+      "alpha_percent": 13.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Tettnanger",
+      "amount_g": 20,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 10
+    },
+    {
+      "name": "Tettnanger",
+      "amount_g": 15,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 10
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Dry American lager",
+      "type": "Lager",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 82,
+      "min_temperature_c": 9,
+      "max_temperature_c": 15
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 64,
+        "time_min": 75
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 20,
+    "magnesium_ppm": 3,
+    "sodium_ppm": 5,
+    "chloride_ppm": 20,
+    "sulfate_ppm": 15,
+    "bicarbonate_ppm": 20
+  },
+  "fermentation": {
+    "primary": {
+      "days": 12,
+      "temperature_c": 11
+    },
+    "secondary": {
+      "days": 3,
+      "temperature_c": 16
+    },
+    "conditioning": {
+      "days": 28,
+      "temperature_c": 2
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.6
+  },
+  "calculated": {
+    "og": 1.0438,
+    "fg": 1.0079,
+    "abv_percent": 4.71,
+    "ibu": 21.6,
+    "colour_ebc": 6
+  }
+}

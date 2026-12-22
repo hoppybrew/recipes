@@ -1,0 +1,163 @@
+{
+  "format_version": 1,
+  "slug": "cellar-stairs-black-ipa",
+  "name": "Cellar Stairs Black IPA",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "American-Style Black Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Looks like a stout and smells like a pine forest. Firm bitterness, grapefruit peel and a trace of dark chocolate at the back.",
+  "notes": "Use the debittered black malt, not roasted barley, or it turns into a hoppy stout. For even less roast, stir the black malt into the mash for the last 15 minutes only.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "ipa",
+    "dark",
+    "hoppy"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pale ale malt",
+      "type": "Grain",
+      "amount_kg": 5.1,
+      "colour_ebc": 6,
+      "yield_percent": 80
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.3,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Debittered black malt",
+      "type": "Grain",
+      "amount_kg": 0.48,
+      "colour_ebc": 1300,
+      "yield_percent": 70
+    },
+    {
+      "name": "Crystal malt 105 EBC",
+      "type": "Grain",
+      "amount_kg": 0.1,
+      "colour_ebc": 105,
+      "yield_percent": 74
+    }
+  ],
+  "hops": [
+    {
+      "name": "Columbus",
+      "amount_g": 20,
+      "alpha_percent": 15.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Centennial",
+      "amount_g": 25,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    },
+    {
+      "name": "Chinook",
+      "amount_g": 25,
+      "alpha_percent": 13,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 15
+    },
+    {
+      "name": "Simcoe",
+      "amount_g": 40,
+      "alpha_percent": 13,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 4
+    },
+    {
+      "name": "Centennial",
+      "amount_g": 40,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 4
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Clean American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 77,
+      "min_temperature_c": 15,
+      "max_temperature_c": 22
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 66,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 10,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 14,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.5
+  },
+  "calculated": {
+    "og": 1.0653,
+    "fg": 1.015,
+    "abv_percent": 6.6,
+    "ibu": 54.2,
+    "colour_ebc": 72.1
+  }
+}

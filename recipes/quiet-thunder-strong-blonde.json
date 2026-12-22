@@ -1,0 +1,139 @@
+{
+  "format_version": 1,
+  "slug": "quiet-thunder-strong-blonde",
+  "name": "Quiet Thunder Strong Blonde",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Belgian-Style Strong Blonde Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Pale, sparkling and dangerous: pear and lemon, white pepper, a dry finish and more than eight percent hiding behind it.",
+  "notes": "Mash long and low, and let the yeast climb to 25 C towards the end so that it finishes. Be sure that it has: bottle only when the gravity has been the same for five days. Use sturdy bottles that were made for sparkling beer.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "strong",
+    "golden",
+    "dry"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 28,
+  "boil_time_min": 90,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 5.25,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Table sugar (sucrose)",
+      "type": "Sugar",
+      "amount_kg": 0.8,
+      "colour_ebc": 0,
+      "yield_percent": 100,
+      "notes": "In the last ten minutes of the boil."
+    }
+  ],
+  "hops": [
+    {
+      "name": "Hallertauer Magnum",
+      "amount_g": 17,
+      "alpha_percent": 13.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Saaz",
+      "amount_g": 35,
+      "alpha_percent": 3.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    },
+    {
+      "name": "Yeast nutrient",
+      "type": "Nutrient",
+      "use": "Boil",
+      "amount_g": 2,
+      "time_min": 10
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Belgian strong ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 85,
+      "min_temperature_c": 18,
+      "max_temperature_c": 27
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Maltose rest",
+        "type": "Infusion",
+        "temperature_c": 63,
+        "time_min": 75
+      },
+      {
+        "name": "Saccharification rest",
+        "type": "Temperature",
+        "temperature_c": 72,
+        "time_min": 10
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 16,
+      "temperature_c": 21
+    },
+    "conditioning": {
+      "days": 42,
+      "temperature_c": 14
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 3
+  },
+  "calculated": {
+    "og": 1.0741,
+    "fg": 1.0111,
+    "abv_percent": 8.27,
+    "ibu": 29.7,
+    "colour_ebc": 7.7
+  }
+}

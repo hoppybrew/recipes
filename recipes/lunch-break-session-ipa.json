@@ -1,0 +1,172 @@
+{
+  "format_version": 1,
+  "slug": "lunch-break-session-ipa",
+  "name": "Lunch Break Session IPA",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Session India Pale Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "All the grapefruit and apricot of an IPA at a strength that leaves the afternoon usable.",
+  "notes": "The high mash temperature is on purpose. It leaves some body behind, and without it a beer this small tastes like hop tea. Do not boil the late hops longer than written, for the same reason.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "ipa",
+    "session",
+    "hoppy"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pale ale malt",
+      "type": "Grain",
+      "amount_kg": 3.1,
+      "colour_ebc": 6,
+      "yield_percent": 80
+    },
+    {
+      "name": "Vienna malt",
+      "type": "Grain",
+      "amount_kg": 0.4,
+      "colour_ebc": 7.5,
+      "yield_percent": 80
+    },
+    {
+      "name": "Flaked oats",
+      "type": "Adjunct",
+      "amount_kg": 0.25,
+      "colour_ebc": 3,
+      "yield_percent": 70
+    },
+    {
+      "name": "Crystal malt 50 EBC",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 50,
+      "yield_percent": 75
+    }
+  ],
+  "hops": [
+    {
+      "name": "Centennial",
+      "amount_g": 12,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Cascade",
+      "amount_g": 20,
+      "alpha_percent": 6,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 10
+    },
+    {
+      "name": "Amarillo",
+      "amount_g": 35,
+      "alpha_percent": 8.5,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 15
+    },
+    {
+      "name": "Citra",
+      "amount_g": 20,
+      "alpha_percent": 13,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 15
+    },
+    {
+      "name": "Amarillo",
+      "amount_g": 45,
+      "alpha_percent": 8.5,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 3
+    },
+    {
+      "name": "Citra",
+      "amount_g": 45,
+      "alpha_percent": 13,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 3
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Clean American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 74,
+      "min_temperature_c": 15,
+      "max_temperature_c": 22,
+      "notes": "Set lower than usual for this yeast, because of the hot mash."
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 69,
+        "time_min": 45
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 100,
+    "magnesium_ppm": 10,
+    "sodium_ppm": 15,
+    "chloride_ppm": 50,
+    "sulfate_ppm": 200,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 8,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 14,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.4
+  },
+  "calculated": {
+    "og": 1.0432,
+    "fg": 1.0112,
+    "abv_percent": 4.2,
+    "ibu": 32,
+    "colour_ebc": 10
+  }
+}

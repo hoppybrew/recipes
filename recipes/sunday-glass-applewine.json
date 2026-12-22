@@ -1,0 +1,112 @@
+{
+  "format_version": 1,
+  "slug": "sunday-glass-applewine",
+  "name": "Sunday Glass Applewine",
+  "beverage_type": "cider",
+  "style": {
+    "name": "Applewine",
+    "code": "C2B",
+    "guide": "BJCP Cider 2025"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Clear, pale gold and as strong as a white wine, with green apple, honeydew and a trace of sweetness. Served still, in small glasses.",
+  "notes": "Add the sugar in three parts, on days one, three and five. When it is dry and clear, move it off the yeast and stir in the sorbate and the Campden. Wait 24 hours, and only then stir in up to 300 g of sugar, to taste. Without both of them it starts to ferment again and bottles can burst. Keep it still: with sorbate in it, priming sugar would do nothing but sweeten. The figures are for the wine before sweetening. Contains sulphites.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "strong",
+    "still",
+    "medium"
+  ],
+  "batch_size_l": 20,
+  "fermentables": [
+    {
+      "name": "Apple juice (shop, pasteurised)",
+      "type": "Juice",
+      "amount_l": 18.5,
+      "potential_sg": 1.047,
+      "pasteurised": true,
+      "contains_preservatives": false
+    },
+    {
+      "name": "Table sugar (sucrose)",
+      "type": "Sugar",
+      "amount_kg": 1.9,
+      "yield_percent": 100,
+      "notes": "A third each on days one, three and five."
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Pectic enzyme",
+      "type": "Enzyme",
+      "use": "Must",
+      "amount_g": 2,
+      "purpose": "Clearer cider"
+    },
+    {
+      "name": "Acid blend",
+      "type": "Acid",
+      "use": "Must",
+      "amount_g": 10,
+      "purpose": "Brings back the bite that the sugar thins out",
+      "notes": "To taste."
+    },
+    {
+      "name": "Yeast nutrient (for juice)",
+      "type": "Nutrient",
+      "use": "Must",
+      "amount_g": 12,
+      "purpose": "Extra, for the strength",
+      "notes": "A third each on days one, three and five, with the sugar."
+    },
+    {
+      "name": "Potassium sorbate (E202)",
+      "type": "Stabiliser",
+      "use": "Stabilise",
+      "amount_g": 4,
+      "purpose": "Stops the yeast from starting again"
+    },
+    {
+      "name": "Campden (potassium metabisulphite, E224)",
+      "type": "Stabiliser",
+      "use": "Stabilise",
+      "amount_g": 2,
+      "purpose": "Goes with the sorbate"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Wine / cider",
+      "type": "Wine",
+      "form": "Dry",
+      "amount_g": 8,
+      "attenuation_percent": 95,
+      "min_temperature_c": 12,
+      "max_temperature_c": 30
+    }
+  ],
+  "fermentation": {
+    "primary": {
+      "days": 21,
+      "temperature_c": 17
+    },
+    "secondary": {
+      "days": 30,
+      "temperature_c": 13
+    },
+    "conditioning": {
+      "days": 120,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 0.9
+  },
+  "calculated": {
+    "og": 1.0813,
+    "fg": 1,
+    "abv_percent": 10.67
+  }
+}

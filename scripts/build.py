@@ -9,6 +9,7 @@ scripts, no pictures, every text escaped.
 """
 
 import json
+import re
 import shutil
 import sys
 from html import escape
@@ -69,10 +70,46 @@ def build_index(recipes: dict) -> dict:
 
 # -- the page -----------------------------------------------------------------
 
+#: The groups of the page, in its order, and the words in a style's name that
+#: put a recipe there. ``_MATCHING`` is the order they are tried in: a
+#: "Coffee Stout" is a stout, an "Amber Lager" is a lager and not an amber ale.
+FAMILIES = {
+    "Pale ale, blonde and bitter": r"pale ale|bitter|blonde|golden|summer ale|cream ale|koelsch|kölsch|session beer",
+    "IPA": r"india pale|\bipa\b|black ale|hoppy red",
+    "Amber, brown and mild ale": r"red ale|amber|brown ale|mild|scottish|altbier|california common",
+    "Porter and stout": r"porter|stout",
+    "Pale lager": r"lager|pils|helles|festbier|dortmunder|kellerbier|leichtbier",
+    "Amber and dark lager": r"(?:amber|dark|vienna).*lager|schwarzbier|dunkel|bock|maerzen|märzen|rotbier",
+    "Wheat beer": r"wheat|weizen|witbier|weissbier",
+    "Belgian and French ale": r"belgian|french|saison|dubbel|tripel|quadrupel|bière de garde",
+    "Strong ale": r"barley ?wine|wheat ?wine|old ale|strong ale|scotch ale|wee heavy",
+    "Smoked, rye and historical beer": r"smoke|rauch|grodziskie|rye|kentucky|sahti|gotland|kuit|historical",
+    "Sour beer": r"sour|weisse\b|gose|lambic|gueuze|flanders|brett|wild",
+    "Fruit, honey, coffee and spice": r"fruit|honey|coffee|chocolate|cocoa|pumpkin|spice|chili|field",
+}
+OTHER_BEER = "Other beer"
+CIDER = "Cider and perry"
+_MATCHING = (
+    "IPA", "Porter and stout", "Smoked, rye and historical beer", "Sour beer",
+    "Fruit, honey, coffee and spice", "Wheat beer", "Belgian and French ale", "Strong ale",
+    "Amber and dark lager", "Pale lager", "Amber, brown and mild ale", "Pale ale, blonde and bitter",
+)
+
+
+def family_of(recipe: dict) -> str:
+    """The group a recipe is shown in, from the name of its style."""
+    if recipe["beverage_type"] == "cider":
+        return CIDER
+    style = recipe.get("style", {}).get("name", "").casefold()
+    return next((name for name in _MATCHING if re.search(FAMILIES[name], style)), OTHER_BEER)
+
 STYLE = """
 body{font:16px/1.5 system-ui,sans-serif;margin:0 auto;max-width:46rem;padding:1.5rem;color:#1f2328;background:#fff}
 article{border-top:1px solid #d0d7de;padding:1rem 0}
-h2{margin:0;font-size:1.2rem}
+h2{margin:2.5rem 0 1rem;font-size:1.4rem}
+h3{margin:0;font-size:1.2rem}
+nav h2{margin:1.5rem 0 .5rem;font-size:1.2rem}
+nav p{margin:.6rem 0}
 p{margin:.4rem 0}
 table{border-collapse:collapse;width:100%;font-size:.92rem}
 td,th{text-align:left;padding:.15rem .5rem .15rem 0;vertical-align:top}
@@ -140,7 +177,7 @@ def _article(recipe: dict) -> str:
     brewed = "" if recipe["brewed"] == "yes" else " &middot; Not brewed yet"
     slug = _e(recipe["slug"])
     return (
-        f'<article id="{slug}"><h2>{_e(recipe["name"])}</h2>'
+        f'<article id="{slug}"><h3>{_e(recipe["name"])}</h3>'
         f'<p class="muted">{_e(kind)}{brewed}</p><p>{_figures(recipe)}</p>'
         f'<p class="pre">{_e(recipe["description"])}</p>'
         f"<details><summary>The recipe</summary><table>{rows}</table>{mash}{notes}</details>{based}"
@@ -150,8 +187,31 @@ def _article(recipe: dict) -> str:
     )
 
 
+def _contents(groups: dict) -> str:
+    """Every recipe's name as a link, by family."""
+    lines = "".join(
+        f'<p><a href="#{recipelib.slugify("family " + family)}"><strong>{_e(family)}</strong></a> '
+        f'<span class="muted">({len(group)})</span><br>'
+        + " &middot; ".join(f'<a href="#{_e(r["slug"])}">{_e(r["name"])}</a>' for r in group)
+        + "</p>"
+        for family, group in groups.items()
+    )
+    return f"<nav id=\"contents\"><h2>Contents</h2>{lines}</nav>"
+
+
 def build_page(recipes: dict) -> str:
     ordered = sorted(recipes.values(), key=lambda r: r["name"].casefold())
+    groups = {
+        family: group
+        for family in (*FAMILIES, OTHER_BEER, CIDER)
+        if (group := [r for r in ordered if family_of(r) == family])
+    }
+    sections = "".join(
+        f'<section><h2 id="{recipelib.slugify("family " + family)}">{_e(family)}</h2>'
+        + "".join(_article(recipe) for recipe in group)
+        + '<p><a href="#contents">Back to the contents</a></p></section>'
+        for family, group in groups.items()
+    )
     return (
         '<!doctype html><html lang="en"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width,initial-scale=1">'
@@ -162,7 +222,8 @@ def build_page(recipes: dict) -> str:
         "change and pass on if you credit the author.</p>"
         "<p>In HoppyBrew, open Shared Recipes to browse them and copy one to your own recipes. "
         '<a href="https://github.com/hoppybrew/recipes">How to share yours</a>.</p>'
-        + "".join(_article(recipe) for recipe in ordered)
+        + _contents(groups)
+        + sections
         + "</body></html>\n"
     )
 

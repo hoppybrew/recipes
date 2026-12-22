@@ -1,0 +1,140 @@
+{
+  "format_version": 1,
+  "slug": "beehive-lane-honey-ale",
+  "name": "Beehive Lane Honey Ale",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Specialty Honey Beer",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Golden and dry, with the smell of honey but not its sweetness, and a light floral bitterness.",
+  "notes": "Honey ferments away almost completely, so what stays is aroma. Stir it in with the heat off, once the wort is below 80 C, and pick a honey that smells strongly: forest or heather rather than a mild one. It is slow to finish, so give it the full twelve days before you think about bottling.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "honey",
+    "golden",
+    "dry"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pale ale malt",
+      "type": "Grain",
+      "amount_kg": 3.5,
+      "colour_ebc": 6,
+      "yield_percent": 80
+    },
+    {
+      "name": "Honey",
+      "type": "Sugar",
+      "amount_kg": 0.7,
+      "colour_ebc": 10,
+      "yield_percent": 76,
+      "notes": "After the boil, below 80 C."
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.3,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    }
+  ],
+  "hops": [
+    {
+      "name": "Willamette",
+      "amount_g": 28,
+      "alpha_percent": 5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Willamette",
+      "amount_g": 20,
+      "alpha_percent": 5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 10
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    },
+    {
+      "name": "Yeast nutrient",
+      "type": "Nutrient",
+      "use": "Boil",
+      "amount_g": 2,
+      "time_min": 10
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Clean American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 77,
+      "min_temperature_c": 15,
+      "max_temperature_c": 22
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 67,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 12,
+      "temperature_c": 18
+    },
+    "conditioning": {
+      "days": 21,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.5
+  },
+  "calculated": {
+    "og": 1.0522,
+    "fg": 1.012,
+    "abv_percent": 5.28,
+    "ibu": 21.9,
+    "colour_ebc": 10.2
+  }
+}

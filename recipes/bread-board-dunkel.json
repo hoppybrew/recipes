@@ -1,0 +1,143 @@
+{
+  "format_version": 1,
+  "slug": "bread-board-dunkel",
+  "name": "Bread Board Dunkel",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Munich-Style Dunkel",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Mahogany brown and all about bread: crust, malt loaf and a little hazelnut, with a clean end.",
+  "notes": "Nearly all of it is dark Munich malt, and that is the whole trick. The black malt is only for colour. If you own a second pot, boil a quarter of the thick mash for 15 minutes and put it back; it deepens the crust.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "lager",
+    "dark",
+    "malty"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 28,
+  "boil_time_min": 90,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Munich malt (dark)",
+      "type": "Grain",
+      "amount_kg": 3.5,
+      "colour_ebc": 25,
+      "yield_percent": 78
+    },
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 1.2,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Melanoidin malt",
+      "type": "Grain",
+      "amount_kg": 0.1,
+      "colour_ebc": 70,
+      "yield_percent": 77
+    },
+    {
+      "name": "Debittered black malt",
+      "type": "Grain",
+      "amount_kg": 0.08,
+      "colour_ebc": 1300,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "Hallertauer Mittelfrüh",
+      "amount_g": 35,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Hallertauer Mittelfrüh",
+      "amount_g": 15,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Malty Bavarian lager",
+      "type": "Lager",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 73,
+      "min_temperature_c": 8,
+      "max_temperature_c": 14
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 67,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 60,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 15,
+    "chloride_ppm": 70,
+    "sulfate_ppm": 40,
+    "bicarbonate_ppm": 80
+  },
+  "fermentation": {
+    "primary": {
+      "days": 14,
+      "temperature_c": 10
+    },
+    "secondary": {
+      "days": 3,
+      "temperature_c": 16
+    },
+    "conditioning": {
+      "days": 42,
+      "temperature_c": 2
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.4
+  },
+  "calculated": {
+    "og": 1.053,
+    "fg": 1.0143,
+    "abv_percent": 5.08,
+    "ibu": 21,
+    "colour_ebc": 32.2
+  }
+}

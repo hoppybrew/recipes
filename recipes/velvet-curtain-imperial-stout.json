@@ -1,0 +1,160 @@
+{
+  "format_version": 1,
+  "slug": "velvet-curtain-imperial-stout",
+  "name": "Velvet Curtain Imperial Stout",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "British-Style Imperial Stout",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Very dark brown and dense, with prune, cocoa and old leather. Rounder and less burnt than its American relatives.",
+  "notes": "This makes 15 L. The grist is heavy, so mash thick and rinse slowly. Fruity notes from the yeast belong here, but start at 18 C. Stir in fresh dry yeast when you bottle it, and do not open the first one before spring.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "stout",
+    "dark",
+    "strong"
+  ],
+  "batch_size_l": 15,
+  "boil_size_l": 23,
+  "boil_time_min": 90,
+  "efficiency_percent": 65,
+  "fermentables": [
+    {
+      "name": "English pale ale malt",
+      "type": "Grain",
+      "amount_kg": 5.7,
+      "colour_ebc": 6,
+      "yield_percent": 81
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.4,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Flaked oats",
+      "type": "Adjunct",
+      "amount_kg": 0.3,
+      "colour_ebc": 3,
+      "yield_percent": 70
+    },
+    {
+      "name": "Crystal malt 160 EBC",
+      "type": "Grain",
+      "amount_kg": 0.3,
+      "colour_ebc": 160,
+      "yield_percent": 73
+    },
+    {
+      "name": "Chocolate malt",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 900,
+      "yield_percent": 70
+    },
+    {
+      "name": "Roasted barley",
+      "type": "Grain",
+      "amount_kg": 0.15,
+      "colour_ebc": 1150,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "Target",
+      "amount_g": 40,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "East Kent Goldings",
+      "amount_g": 30,
+      "alpha_percent": 5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    },
+    {
+      "name": "Yeast nutrient",
+      "type": "Nutrient",
+      "use": "Boil",
+      "amount_g": 2,
+      "time_min": 10
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Dry English ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 78,
+      "min_temperature_c": 17,
+      "max_temperature_c": 21
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 67,
+        "time_min": 75
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 80,
+    "magnesium_ppm": 8,
+    "sodium_ppm": 30,
+    "chloride_ppm": 80,
+    "sulfate_ppm": 60,
+    "bicarbonate_ppm": 150
+  },
+  "fermentation": {
+    "primary": {
+      "days": 18,
+      "temperature_c": 18
+    },
+    "conditioning": {
+      "days": 120,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2
+  },
+  "calculated": {
+    "og": 1.0933,
+    "fg": 1.0205,
+    "abv_percent": 9.55,
+    "ibu": 54.4,
+    "colour_ebc": 66.5
+  }
+}

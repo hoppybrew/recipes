@@ -1,0 +1,143 @@
+{
+  "format_version": 1,
+  "slug": "oak-smoke-grodziskie",
+  "name": "Oak Smoke Grodziskie",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Grodziskie",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Pale, tiny and lively, with a dry whiff of oak smoke, herbal hops and a fine, fast sparkle. An old Polish favourite.",
+  "notes": "Every grain in it is smoked wheat, which has no husks, so the rice hulls are not optional. After the primary let it stand cold for a week: it should be clear, not cloudy like other wheat beers. It is lively, so use sound bottles and weigh the priming sugar.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "wheat",
+    "smoked",
+    "historical",
+    "low alcohol"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 28,
+  "boil_time_min": 90,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Oak-smoked wheat malt",
+      "type": "Grain",
+      "amount_kg": 2.95,
+      "colour_ebc": 5,
+      "yield_percent": 80
+    }
+  ],
+  "hops": [
+    {
+      "name": "Saaz",
+      "amount_g": 45,
+      "alpha_percent": 3.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Saaz",
+      "amount_g": 20,
+      "alpha_percent": 3.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Rice hulls",
+      "type": "Other",
+      "use": "Mash",
+      "amount_g": 400,
+      "purpose": "The only thing in this mash with husks",
+      "notes": "Rinse them first."
+    },
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "English ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 69,
+      "min_temperature_c": 16,
+      "max_temperature_c": 22
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Protein rest",
+        "type": "Infusion",
+        "temperature_c": 50,
+        "time_min": 15
+      },
+      {
+        "name": "Maltose rest",
+        "type": "Temperature",
+        "temperature_c": 64,
+        "time_min": 30
+      },
+      {
+        "name": "Saccharification rest",
+        "type": "Temperature",
+        "temperature_c": 72,
+        "time_min": 30
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 100,
+    "magnesium_ppm": 15,
+    "sodium_ppm": 15,
+    "chloride_ppm": 40,
+    "sulfate_ppm": 200,
+    "bicarbonate_ppm": 80
+  },
+  "fermentation": {
+    "primary": {
+      "days": 7,
+      "temperature_c": 18
+    },
+    "secondary": {
+      "days": 7,
+      "temperature_c": 4
+    },
+    "conditioning": {
+      "days": 21,
+      "temperature_c": 10
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 3
+  },
+  "calculated": {
+    "og": 1.0326,
+    "fg": 1.0101,
+    "abv_percent": 2.95,
+    "ibu": 28.5,
+    "colour_ebc": 6.2
+  }
+}

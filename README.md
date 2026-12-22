@@ -7,12 +7,12 @@ change and pass on, as long as you credit the author.
 
 - **In HoppyBrew:** open **Shared Recipes** in the menu. Search, filter, and
   copy a recipe to your own recipes with one button.
-- **In your browser:** <https://hoppybrew.github.io/recipes/>
+- **In your browser:** <https://hoppybrew.github.io/recipes/>, grouped by kind.
 - **As files:** one file for each recipe in [`recipes/`](recipes).
 
 A recipe marked **Not brewed yet** was written from general brewing knowledge
-and nobody has reported brewing it. The recipes this collection started with
-are all like that. Treat them as a good starting point, not as proven. If you
+and nobody has reported brewing it. All the recipes with HoppyBrew as the author
+are like that so far. Treat them as a good starting point, not as proven. If you
 brew one, tell us how it went.
 
 The OG, FG, ABV, IBU and colour are worked out by HoppyBrew from the

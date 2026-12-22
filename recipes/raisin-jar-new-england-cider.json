@@ -1,0 +1,103 @@
+{
+  "format_version": 1,
+  "slug": "raisin-jar-new-england-cider",
+  "name": "Raisin Jar New England Cider",
+  "beverage_type": "cider",
+  "style": {
+    "name": "New England Cider",
+    "code": "C2A",
+    "guide": "BJCP Cider 2025"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Strong and brown, with raisin, brown sugar and baked apple, and a warm, dry end. A winter cider from an old farmhouse habit.",
+  "notes": "Chop the raisins, pour a little boiling juice over them and add everything once it is cool. Lift them out after ten days. The sugar goes in two halves, on day one and day four, so that the yeast is not overwhelmed. Buy raisins without sorbate; some are treated with sulphite, so tell guests who react to it. Bottle it with 5 g of sugar per litre when the gravity has been the same for a week.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "strong",
+    "dry"
+  ],
+  "batch_size_l": 20,
+  "fermentables": [
+    {
+      "name": "Apple juice (shop, pasteurised)",
+      "type": "Juice",
+      "amount_l": 18.5,
+      "potential_sg": 1.047,
+      "pasteurised": true,
+      "contains_preservatives": false
+    },
+    {
+      "name": "Brown sugar",
+      "type": "Sugar",
+      "amount_kg": 1.3,
+      "yield_percent": 97,
+      "notes": "Half on day one, half on day four."
+    },
+    {
+      "name": "Raisins",
+      "type": "Sugar",
+      "amount_kg": 0.5,
+      "yield_percent": 65,
+      "notes": "Chopped. In a bag, for ten days."
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Pectic enzyme",
+      "type": "Enzyme",
+      "use": "Must",
+      "amount_g": 3,
+      "purpose": "Clearer cider"
+    },
+    {
+      "name": "Yeast nutrient (for juice)",
+      "type": "Nutrient",
+      "use": "Must",
+      "amount_g": 10,
+      "purpose": "Extra, for the strength",
+      "notes": "A third with the yeast, a third on day two and a third on day four."
+    },
+    {
+      "name": "Wine tannin",
+      "type": "Tannin",
+      "use": "Must",
+      "amount_g": 3,
+      "purpose": "Some grip against the raisins"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Wine / cider",
+      "type": "Wine",
+      "form": "Dry",
+      "amount_g": 8,
+      "attenuation_percent": 95,
+      "min_temperature_c": 12,
+      "max_temperature_c": 30
+    }
+  ],
+  "fermentation": {
+    "primary": {
+      "days": 21,
+      "temperature_c": 18
+    },
+    "secondary": {
+      "days": 21,
+      "temperature_c": 14
+    },
+    "conditioning": {
+      "days": 90,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.2
+  },
+  "calculated": {
+    "og": 1.0751,
+    "fg": 1,
+    "abv_percent": 9.86
+  }
+}
