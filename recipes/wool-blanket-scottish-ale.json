@@ -1,0 +1,131 @@
+{
+  "format_version": 1,
+  "slug": "wool-blanket-scottish-ale",
+  "name": "Wool Blanket Scottish Ale",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Scottish-Style Export Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Brown and rounded, with toffee, bread crust and hardly any hops. Easy on the tongue and warm in the stomach.",
+  "notes": "Ferment it at the cool end, 16 to 17 C: the malt should do the talking. There is no smoke in it, and it does not need any.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "malty",
+    "session",
+    "amber"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "English pale ale malt",
+      "type": "Grain",
+      "amount_kg": 3.65,
+      "colour_ebc": 6,
+      "yield_percent": 81
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.3,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Crystal malt 105 EBC",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 105,
+      "yield_percent": 74
+    },
+    {
+      "name": "Roasted barley",
+      "type": "Grain",
+      "amount_kg": 0.06,
+      "colour_ebc": 1150,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "East Kent Goldings",
+      "amount_g": 28,
+      "alpha_percent": 5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "English ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 69,
+      "min_temperature_c": 16,
+      "max_temperature_c": 22
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 68,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 60,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 15,
+    "chloride_ppm": 70,
+    "sulfate_ppm": 40,
+    "bicarbonate_ppm": 80
+  },
+  "fermentation": {
+    "primary": {
+      "days": 10,
+      "temperature_c": 17
+    },
+    "conditioning": {
+      "days": 21,
+      "temperature_c": 10
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2
+  },
+  "calculated": {
+    "og": 1.0468,
+    "fg": 1.0145,
+    "abv_percent": 4.24,
+    "ibu": 18.3,
+    "colour_ebc": 22.3
+  }
+}

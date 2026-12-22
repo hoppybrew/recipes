@@ -1,0 +1,147 @@
+{
+  "format_version": 1,
+  "slug": "farm-cellar-biere-de-garde",
+  "name": "Farm Cellar Bière de Garde",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "French-Style Bière de Garde",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Amber gold and quietly strong, with toasted bread, a little caramel and a cool cellar smell.",
+  "notes": "The yeast should stay in the background, so hold it at 16 C. The name means a beer to keep, and the six cool weeks are part of the recipe.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "farmhouse",
+    "malty",
+    "strong"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 28,
+  "boil_time_min": 90,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 2.6,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Vienna malt",
+      "type": "Grain",
+      "amount_kg": 1.6,
+      "colour_ebc": 7.5,
+      "yield_percent": 80
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.9,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Crystal malt 105 EBC",
+      "type": "Grain",
+      "amount_kg": 0.15,
+      "colour_ebc": 105,
+      "yield_percent": 74
+    },
+    {
+      "name": "Table sugar (sucrose)",
+      "type": "Sugar",
+      "amount_kg": 0.3,
+      "colour_ebc": 0,
+      "yield_percent": 100,
+      "notes": "In the last ten minutes of the boil."
+    }
+  ],
+  "hops": [
+    {
+      "name": "Perle",
+      "amount_g": 23,
+      "alpha_percent": 7,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Spalter",
+      "amount_g": 20,
+      "alpha_percent": 4.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Kölsch / altbier",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 79,
+      "min_temperature_c": 13,
+      "max_temperature_c": 20
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 65,
+        "time_min": 75
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 60,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 15,
+    "chloride_ppm": 70,
+    "sulfate_ppm": 40,
+    "bicarbonate_ppm": 80
+  },
+  "fermentation": {
+    "primary": {
+      "days": 14,
+      "temperature_c": 16
+    },
+    "conditioning": {
+      "days": 42,
+      "temperature_c": 4
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.6
+  },
+  "calculated": {
+    "og": 1.0639,
+    "fg": 1.0134,
+    "abv_percent": 6.63,
+    "ibu": 23,
+    "colour_ebc": 13.4
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "format_version": 1,
+  "slug": "candle-stub-doppelbock",
+  "name": "Candle Stub Doppelbock",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "German-Style Doppelbock",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Liquid bread with raisins in it: rich, dark amber and warming, but not heavy to finish.",
+  "notes": "Oxygen or a long shake before pitching makes the difference between this and a sweet, half fermented wort. Check that the gravity has stopped before the cold weeks, because a stuck doppelbock wakes up in the bottle.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "lager",
+    "strong",
+    "malty",
+    "dark"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 28,
+  "boil_time_min": 90,
+  "efficiency_percent": 68,
+  "fermentables": [
+    {
+      "name": "Munich malt (dark)",
+      "type": "Grain",
+      "amount_kg": 4.95,
+      "colour_ebc": 25,
+      "yield_percent": 78
+    },
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 2.2,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Crystal malt 160 EBC",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 160,
+      "yield_percent": 73
+    },
+    {
+      "name": "Melanoidin malt",
+      "type": "Grain",
+      "amount_kg": 0.1,
+      "colour_ebc": 70,
+      "yield_percent": 77
+    }
+  ],
+  "hops": [
+    {
+      "name": "Hallertauer Magnum",
+      "amount_g": 14,
+      "alpha_percent": 13.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Hallertauer Mittelfrüh",
+      "amount_g": 15,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 10
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    },
+    {
+      "name": "Yeast nutrient",
+      "type": "Nutrient",
+      "use": "Boil",
+      "amount_g": 2,
+      "time_min": 10
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "German lager",
+      "type": "Lager",
+      "form": "Dry",
+      "amount_packages": 4,
+      "attenuation_percent": 77,
+      "min_temperature_c": 9,
+      "max_temperature_c": 14
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Maltose rest",
+        "type": "Infusion",
+        "temperature_c": 64,
+        "time_min": 45
+      },
+      {
+        "name": "Saccharification rest",
+        "type": "Temperature",
+        "temperature_c": 71,
+        "time_min": 30
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 60,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 15,
+    "chloride_ppm": 70,
+    "sulfate_ppm": 40,
+    "bicarbonate_ppm": 80
+  },
+  "fermentation": {
+    "primary": {
+      "days": 21,
+      "temperature_c": 9
+    },
+    "secondary": {
+      "days": 5,
+      "temperature_c": 15
+    },
+    "conditioning": {
+      "days": 70,
+      "temperature_c": 1
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.3
+  },
+  "calculated": {
+    "og": 1.0766,
+    "fg": 1.0176,
+    "abv_percent": 7.74,
+    "ibu": 21.1,
+    "colour_ebc": 29.2
+  }
+}

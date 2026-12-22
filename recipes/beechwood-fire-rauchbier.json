@@ -1,0 +1,144 @@
+{
+  "format_version": 1,
+  "slug": "beechwood-fire-rauchbier",
+  "name": "Beechwood Fire Rauchbier",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Bamberg-Style Maerzen Rauchbier",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Amber lager with the smell of a campfire and smoked ham, and plain malty bread underneath.",
+  "notes": "Smoked malt fades in the sack, so buy it fresh. The first sip is a shock and the third is not: give people a small glass and time. If you want less smoke, swap 1 kg of it for Vienna malt.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "lager",
+    "smoked",
+    "amber",
+    "malty"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 28,
+  "boil_time_min": 90,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Smoked malt (beech)",
+      "type": "Grain",
+      "amount_kg": 3.3,
+      "colour_ebc": 6,
+      "yield_percent": 80
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 1.5,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Crystal malt 50 EBC",
+      "type": "Grain",
+      "amount_kg": 0.1,
+      "colour_ebc": 50,
+      "yield_percent": 75
+    },
+    {
+      "name": "Debittered black malt",
+      "type": "Grain",
+      "amount_kg": 0.03,
+      "colour_ebc": 1300,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "Perle",
+      "amount_g": 22,
+      "alpha_percent": 7,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Hallertauer Mittelfrüh",
+      "amount_g": 15,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 10
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Malty Bavarian lager",
+      "type": "Lager",
+      "form": "Dry",
+      "amount_packages": 3,
+      "attenuation_percent": 73,
+      "min_temperature_c": 8,
+      "max_temperature_c": 14
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 66,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 60,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 15,
+    "chloride_ppm": 70,
+    "sulfate_ppm": 40,
+    "bicarbonate_ppm": 80
+  },
+  "fermentation": {
+    "primary": {
+      "days": 14,
+      "temperature_c": 10
+    },
+    "secondary": {
+      "days": 3,
+      "temperature_c": 16
+    },
+    "conditioning": {
+      "days": 42,
+      "temperature_c": 2
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.4
+  },
+  "calculated": {
+    "og": 1.0542,
+    "fg": 1.0146,
+    "abv_percent": 5.2,
+    "ibu": 21.5,
+    "colour_ebc": 18.5
+  }
+}

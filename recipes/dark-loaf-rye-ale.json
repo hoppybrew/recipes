@@ -1,0 +1,150 @@
+{
+  "format_version": 1,
+  "slug": "dark-loaf-rye-ale",
+  "name": "Dark Loaf Rye Ale",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "German-Style Rye Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Rye bread in a glass: earthy, spicy and thick, with banana and clove from a wheat beer yeast.",
+  "notes": "Almost half of the grist is rye, and rye turns to glue. Use the rice hulls, keep the mash bed hot, and open the tap only a little. The oily, thick feel in the finished beer is right.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "rye",
+    "historical",
+    "dark"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Rye malt",
+      "type": "Grain",
+      "amount_kg": 2.35,
+      "colour_ebc": 7,
+      "yield_percent": 81
+    },
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 1.2,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 1,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Crystal malt 160 EBC",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 160,
+      "yield_percent": 73
+    },
+    {
+      "name": "Chocolate malt",
+      "type": "Grain",
+      "amount_kg": 0.03,
+      "colour_ebc": 900,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "Tettnanger",
+      "amount_g": 24,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Rice hulls",
+      "type": "Other",
+      "use": "Mash",
+      "amount_g": 350,
+      "purpose": "Keeps the mash from setting",
+      "notes": "More than usual, for the rye. Rinse them first."
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Hefeweizen",
+      "type": "Wheat",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 74,
+      "min_temperature_c": 17,
+      "max_temperature_c": 24
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Protein rest",
+        "type": "Infusion",
+        "temperature_c": 45,
+        "time_min": 15
+      },
+      {
+        "name": "Maltose rest",
+        "type": "Temperature",
+        "temperature_c": 63,
+        "time_min": 35
+      },
+      {
+        "name": "Saccharification rest",
+        "type": "Temperature",
+        "temperature_c": 72,
+        "time_min": 30
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 8,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 14,
+      "temperature_c": 10
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.8
+  },
+  "calculated": {
+    "og": 1.053,
+    "fg": 1.0138,
+    "abv_percent": 5.14,
+    "ibu": 11.9,
+    "colour_ebc": 19.6
+  }
+}

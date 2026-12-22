@@ -1,0 +1,105 @@
+{
+  "format_version": 1,
+  "slug": "hop-garden-dry-hopped-cider",
+  "name": "Hop Garden Dry-Hopped Cider",
+  "beverage_type": "cider",
+  "style": {
+    "name": "Experimental Cider",
+    "code": "C3C",
+    "guide": "BJCP Cider 2025"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Dry cider with a handful of hops in it: mango and grapefruit in the nose, apple on the tongue, no bitterness.",
+  "notes": "Hops give aroma but hardly any bitterness when nothing is boiled. Put them in a boiled bag with something heavy, taste after three days, and take them out at five. Drink it within three months, because the hop smell is the first thing to go. Prime the bottles with 6 g of sugar per litre.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "dry",
+    "hoppy",
+    "sparkling"
+  ],
+  "batch_size_l": 20,
+  "fermentables": [
+    {
+      "name": "Apple juice (shop, pasteurised)",
+      "type": "Juice",
+      "amount_l": 20,
+      "potential_sg": 1.047,
+      "pasteurised": true,
+      "contains_preservatives": false
+    },
+    {
+      "name": "Table sugar (sucrose)",
+      "type": "Sugar",
+      "amount_kg": 0.2,
+      "yield_percent": 100
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Pectic enzyme",
+      "type": "Enzyme",
+      "use": "Must",
+      "amount_g": 2,
+      "purpose": "Clearer cider"
+    },
+    {
+      "name": "Yeast nutrient (for juice)",
+      "type": "Nutrient",
+      "use": "Must",
+      "amount_g": 6,
+      "purpose": "Food for the yeast",
+      "notes": "Half with the yeast, half three days later."
+    },
+    {
+      "name": "Citra hops (pellets)",
+      "type": "Herb",
+      "use": "Secondary",
+      "amount_g": 30,
+      "purpose": "Mango and grapefruit",
+      "notes": "In a bag, for 3 to 5 days."
+    },
+    {
+      "name": "Cascade hops (pellets)",
+      "type": "Herb",
+      "use": "Secondary",
+      "amount_g": 30,
+      "purpose": "Flowers and citrus",
+      "notes": "In the same bag."
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Wine / cider",
+      "type": "Wine",
+      "form": "Dry",
+      "amount_g": 5,
+      "attenuation_percent": 95,
+      "min_temperature_c": 12,
+      "max_temperature_c": 30
+    }
+  ],
+  "fermentation": {
+    "primary": {
+      "days": 14,
+      "temperature_c": 17
+    },
+    "secondary": {
+      "days": 5,
+      "temperature_c": 16
+    },
+    "conditioning": {
+      "days": 21,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.5
+  },
+  "calculated": {
+    "og": 1.0505,
+    "fg": 1,
+    "abv_percent": 6.63
+  }
+}

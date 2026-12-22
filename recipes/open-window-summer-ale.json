@@ -1,0 +1,140 @@
+{
+  "format_version": 1,
+  "slug": "open-window-summer-ale",
+  "name": "Open Window Summer Ale",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "English-Style Summer Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Straw coloured and light, with lemon, blossom and a soft wheat edge. British hops in short sleeves.",
+  "notes": "Best fresh and a little cooler than other British ales, around 9 C. The whirlpool hops give the blossom, so do not skip them.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "light",
+    "refreshing",
+    "session"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "English pale ale malt",
+      "type": "Grain",
+      "amount_kg": 3,
+      "colour_ebc": 6,
+      "yield_percent": 81
+    },
+    {
+      "name": "Wheat malt",
+      "type": "Grain",
+      "amount_kg": 0.5,
+      "colour_ebc": 4,
+      "yield_percent": 82
+    },
+    {
+      "name": "Vienna malt",
+      "type": "Grain",
+      "amount_kg": 0.3,
+      "colour_ebc": 7.5,
+      "yield_percent": 80
+    }
+  ],
+  "hops": [
+    {
+      "name": "First Gold",
+      "amount_g": 16,
+      "alpha_percent": 7.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Styrian Golding (Savinjski)",
+      "amount_g": 25,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 10
+    },
+    {
+      "name": "Styrian Golding (Savinjski)",
+      "amount_g": 30,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 15
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Dry English ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 78,
+      "min_temperature_c": 17,
+      "max_temperature_c": 21
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 65,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 7,
+      "temperature_c": 18
+    },
+    "conditioning": {
+      "days": 14,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.3
+  },
+  "calculated": {
+    "og": 1.0426,
+    "fg": 1.0094,
+    "abv_percent": 4.36,
+    "ibu": 24.2,
+    "colour_ebc": 8.1
+  }
+}

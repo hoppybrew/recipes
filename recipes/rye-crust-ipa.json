@@ -1,0 +1,165 @@
+{
+  "format_version": 1,
+  "slug": "rye-crust-ipa",
+  "name": "Rye Crust IPA",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Specialty IPA",
+    "code": "21B",
+    "guide": "BJCP 2021"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Copper coloured and spicy, with the dry bite of rye bread under orange and pine.",
+  "notes": "Rye makes a sticky mash. Stir in the rinsed rice hulls, run off slowly, and stop to stir again if it gets stuck. The spice comes from the rye alone.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "ipa",
+    "rye",
+    "hoppy"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pale ale malt",
+      "type": "Grain",
+      "amount_kg": 4.3,
+      "colour_ebc": 6,
+      "yield_percent": 80
+    },
+    {
+      "name": "Rye malt",
+      "type": "Grain",
+      "amount_kg": 1.1,
+      "colour_ebc": 7,
+      "yield_percent": 81
+    },
+    {
+      "name": "Crystal malt 105 EBC",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 105,
+      "yield_percent": 74
+    }
+  ],
+  "hops": [
+    {
+      "name": "Chinook",
+      "amount_g": 22,
+      "alpha_percent": 13,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Centennial",
+      "amount_g": 25,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    },
+    {
+      "name": "Amarillo",
+      "amount_g": 40,
+      "alpha_percent": 8.5,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 15
+    },
+    {
+      "name": "Amarillo",
+      "amount_g": 40,
+      "alpha_percent": 8.5,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 4
+    },
+    {
+      "name": "Chinook",
+      "amount_g": 25,
+      "alpha_percent": 13,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 4
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Rice hulls",
+      "type": "Other",
+      "use": "Mash",
+      "amount_g": 200,
+      "purpose": "Keeps the mash from setting",
+      "notes": "Rinse them first. They add no sugar and no taste."
+    },
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Clean American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 77,
+      "min_temperature_c": 15,
+      "max_temperature_c": 22
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 66,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 100,
+    "magnesium_ppm": 10,
+    "sodium_ppm": 15,
+    "chloride_ppm": 50,
+    "sulfate_ppm": 200,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 10,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 14,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.5
+  },
+  "calculated": {
+    "og": 1.0619,
+    "fg": 1.0142,
+    "abv_percent": 6.26,
+    "ibu": 53.3,
+    "colour_ebc": 14.1
+  }
+}

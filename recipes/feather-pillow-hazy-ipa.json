@@ -1,0 +1,146 @@
+{
+  "format_version": 1,
+  "slug": "feather-pillow-hazy-ipa",
+  "name": "Feather Pillow Hazy IPA",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Juicy or Hazy India Pale Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Thick, cloudy and soft, with mango, orange and a little berry. The hops are all aroma: the bitterness only keeps it from being sweet.",
+  "notes": "Hold the whirlpool at about 80 C. Add the dry hops when the gravity is two or three points from the end, so that the last of the fermentation uses up the air that comes in with them. Fill bottles and kegs with as little splashing as you can, and drink it within six weeks.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "ipa",
+    "hazy",
+    "hoppy"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pale ale malt",
+      "type": "Grain",
+      "amount_kg": 4.2,
+      "colour_ebc": 6,
+      "yield_percent": 80
+    },
+    {
+      "name": "Wheat malt",
+      "type": "Grain",
+      "amount_kg": 0.9,
+      "colour_ebc": 4,
+      "yield_percent": 82
+    },
+    {
+      "name": "Flaked oats",
+      "type": "Adjunct",
+      "amount_kg": 0.85,
+      "colour_ebc": 3,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "Hallertauer Magnum",
+      "amount_g": 8,
+      "alpha_percent": 13.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Citra",
+      "amount_g": 45,
+      "alpha_percent": 13,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 20
+    },
+    {
+      "name": "Mosaic",
+      "amount_g": 45,
+      "alpha_percent": 12,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 20
+    },
+    {
+      "name": "Citra",
+      "amount_g": 80,
+      "alpha_percent": 13,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 3
+    },
+    {
+      "name": "Mosaic",
+      "amount_g": 80,
+      "alpha_percent": 12,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 3
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Fruity hazy ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 76,
+      "min_temperature_c": 18,
+      "max_temperature_c": 23
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 67,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 100,
+    "magnesium_ppm": 8,
+    "sodium_ppm": 20,
+    "chloride_ppm": 150,
+    "sulfate_ppm": 75,
+    "bicarbonate_ppm": 50
+  },
+  "fermentation": {
+    "primary": {
+      "days": 10,
+      "temperature_c": 20
+    },
+    "conditioning": {
+      "days": 10,
+      "temperature_c": 8
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.4
+  },
+  "calculated": {
+    "og": 1.0649,
+    "fg": 1.0156,
+    "abv_percent": 6.47,
+    "ibu": 29.4,
+    "colour_ebc": 10.4
+  }
+}

@@ -284,6 +284,31 @@ class TheSite(unittest.TestCase):
         self.assertFalse([a for _, attrs in tags for a in attrs if a.startswith("on")])
         self.assertIn("default-src 'none'", page)
 
+    def test_every_recipe_is_on_the_page_once_and_every_link_in_it_leads_somewhere(self):
+        page = (self.site / "index.html").read_text(encoding="utf-8")
+        ids = re.findall(r' id="([^"]+)"', page)
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertEqual(set(re.findall(r'<article id="([^"]+)"', page)),
+                         {r["slug"] for r in self.index["recipes"]})
+        self.assertLessEqual(set(re.findall(r'href="#([^"]+)"', page)), set(ids))
+
+    def test_the_family_comes_from_the_style(self):
+        for style, family in {
+            "American-Style India Pale Lager": "IPA",
+            "American-Style Stout": "Porter and stout",
+            "American-Style Amber Lager": "Amber and dark lager",
+            "German-Style Pilsener": "Pale lager",
+            "Scottish-Style Export Ale": "Amber, brown and mild ale",
+            "South German-Style Weizenbock": "Wheat beer",
+            "Berliner-Style Weisse": "Sour beer",
+            "Something New": build.OTHER_BEER,
+        }.items():
+            with self.subTest(style):
+                self.assertEqual(build.family_of(beer(style={"name": style})), family)
+        without = beer()
+        without.pop("style", None)
+        self.assertEqual(build.family_of(without), build.OTHER_BEER)
+
 
 class TheWorkflows(unittest.TestCase):
     files = {p.name: p.read_text() for p in (ROOT / ".github" / "workflows").glob("*.yml")}

@@ -1,0 +1,147 @@
+{
+  "format_version": 1,
+  "slug": "warm-cellar-california-common",
+  "name": "Warm Cellar California Common",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "California Common Beer",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Copper, toasty and firm, with a woody, minty hop that belongs to this beer. Lager yeast, cellar temperature.",
+  "notes": "The yeast is a lager strain that is happy at 16 to 18 C, so a cool room will do. Use Northern Brewer all the way through if you can: its rough, minty taste is what sets the beer apart.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "lager",
+    "amber",
+    "balanced"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pale ale malt",
+      "type": "Grain",
+      "amount_kg": 4.1,
+      "colour_ebc": 6,
+      "yield_percent": 80
+    },
+    {
+      "name": "Crystal malt 105 EBC",
+      "type": "Grain",
+      "amount_kg": 0.35,
+      "colour_ebc": 105,
+      "yield_percent": 74
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Biscuit malt",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 50,
+      "yield_percent": 77
+    }
+  ],
+  "hops": [
+    {
+      "name": "Northern Brewer",
+      "amount_g": 28,
+      "alpha_percent": 8,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Northern Brewer",
+      "amount_g": 20,
+      "alpha_percent": 8,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    },
+    {
+      "name": "Northern Brewer",
+      "amount_g": 20,
+      "alpha_percent": 8,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 10
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "California lager",
+      "type": "Lager",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 72,
+      "min_temperature_c": 14,
+      "max_temperature_c": 20
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 67,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 12,
+      "temperature_c": 17
+    },
+    "conditioning": {
+      "days": 21,
+      "temperature_c": 8
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.5
+  },
+  "calculated": {
+    "og": 1.0532,
+    "fg": 1.0149,
+    "abv_percent": 5.03,
+    "ibu": 40.1,
+    "colour_ebc": 16.9
+  }
+}

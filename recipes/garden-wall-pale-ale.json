@@ -1,0 +1,139 @@
+{
+  "format_version": 1,
+  "slug": "garden-wall-pale-ale",
+  "name": "Garden Wall Pale Ale",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Classic English-Style Pale Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Toasted malt, a little honey and earthy, flowery hops. The bottled cousin of a pint of bitter.",
+  "notes": "It needs a bit more fizz than a cask bitter, since it is meant for bottles. If you can keep it for five or six weeks, the malt comes forward.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "pale ale",
+    "balanced"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "English pale ale malt",
+      "type": "Grain",
+      "amount_kg": 3.9,
+      "colour_ebc": 6,
+      "yield_percent": 81
+    },
+    {
+      "name": "Crystal malt 105 EBC",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 105,
+      "yield_percent": 74
+    },
+    {
+      "name": "Wheat malt",
+      "type": "Grain",
+      "amount_kg": 0.15,
+      "colour_ebc": 4,
+      "yield_percent": 82
+    }
+  ],
+  "hops": [
+    {
+      "name": "Challenger",
+      "amount_g": 27,
+      "alpha_percent": 7,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "East Kent Goldings",
+      "amount_g": 25,
+      "alpha_percent": 5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 10
+    },
+    {
+      "name": "Styrian Golding (Savinjski)",
+      "amount_g": 20,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 5
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Dry English ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 78,
+      "min_temperature_c": 17,
+      "max_temperature_c": 21
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 66,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 110,
+    "magnesium_ppm": 10,
+    "sodium_ppm": 20,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 200,
+    "bicarbonate_ppm": 60
+  },
+  "fermentation": {
+    "primary": {
+      "days": 8,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 21,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.2
+  },
+  "calculated": {
+    "og": 1.0474,
+    "fg": 1.0104,
+    "abv_percent": 4.86,
+    "ibu": 30.4,
+    "colour_ebc": 12.3
+  }
+}

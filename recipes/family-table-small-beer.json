@@ -1,0 +1,140 @@
+{
+  "format_version": 1,
+  "slug": "family-table-small-beer",
+  "name": "Family Table Small Beer",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Belgian-Style Table Beer",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "The jug in the middle of the table: light amber, malty and under two percent.",
+  "notes": "The mash is hot and short so that much of the sugar stays unfermentable; a normal mash gives you brown water. Heat a clean pot and chill quickly, keep the bottles cold and drink them within six weeks, because there is little alcohol to protect it. Under two percent is not alcohol free.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "low alcohol",
+    "session",
+    "malty"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 0.85,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.5,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Crystal malt 160 EBC",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 160,
+      "yield_percent": 73
+    },
+    {
+      "name": "Flaked oats",
+      "type": "Adjunct",
+      "amount_kg": 0.2,
+      "colour_ebc": 3,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "Styrian Golding (Savinjski)",
+      "amount_g": 20,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Styrian Golding (Savinjski)",
+      "amount_g": 10,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 5
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Belgian ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 70,
+      "min_temperature_c": 18,
+      "max_temperature_c": 26,
+      "notes": "Set lower than usual for this yeast, because of the hot mash."
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 71,
+        "time_min": 30
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 5,
+      "temperature_c": 20
+    },
+    "conditioning": {
+      "days": 14,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.5
+  },
+  "calculated": {
+    "og": 1.0189,
+    "fg": 1.0057,
+    "abv_percent": 1.73,
+    "ibu": 14.8,
+    "colour_ebc": 11.3
+  }
+}

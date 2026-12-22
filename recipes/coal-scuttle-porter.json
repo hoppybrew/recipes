@@ -1,0 +1,147 @@
+{
+  "format_version": 1,
+  "slug": "coal-scuttle-porter",
+  "name": "Coal Scuttle Porter",
+  "beverage_type": "beer",
+  "method": "Partial Mash",
+  "style": {
+    "name": "Robust Porter",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Black, bitter chocolate and fresh coffee with a firm backbone. Half mash, half extract, so you can brew it without a mash tun.",
+  "notes": "Mash the grains in 9 L of water in a pot wrapped in towels, lift out the bag, and rinse it with 4 L at 75 C. Dissolve the extract in what you have and top up to the boil volume. A good way to try mashing before you buy more equipment.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "porter",
+    "dark",
+    "partial mash"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 70,
+  "fermentables": [
+    {
+      "name": "English pale ale malt",
+      "type": "Grain",
+      "amount_kg": 2,
+      "colour_ebc": 6,
+      "yield_percent": 81
+    },
+    {
+      "name": "Light dry malt extract",
+      "type": "Dry Extract",
+      "amount_kg": 1.25,
+      "colour_ebc": 8,
+      "yield_percent": 95
+    },
+    {
+      "name": "Chocolate malt",
+      "type": "Grain",
+      "amount_kg": 0.35,
+      "colour_ebc": 900,
+      "yield_percent": 70
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.3,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Crystal malt 160 EBC",
+      "type": "Grain",
+      "amount_kg": 0.3,
+      "colour_ebc": 160,
+      "yield_percent": 73
+    },
+    {
+      "name": "Debittered black malt",
+      "type": "Grain",
+      "amount_kg": 0.12,
+      "colour_ebc": 1300,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "Northern Brewer",
+      "amount_g": 28,
+      "alpha_percent": 8,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Fuggle",
+      "amount_g": 20,
+      "alpha_percent": 4.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 10
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Clean American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 77,
+      "min_temperature_c": 15,
+      "max_temperature_c": 22
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 67,
+        "time_min": 60
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 80,
+    "magnesium_ppm": 8,
+    "sodium_ppm": 30,
+    "chloride_ppm": 80,
+    "sulfate_ppm": 60,
+    "bicarbonate_ppm": 150
+  },
+  "fermentation": {
+    "primary": {
+      "days": 10,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 21,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.3
+  },
+  "calculated": {
+    "og": 1.0551,
+    "fg": 1.0127,
+    "abv_percent": 5.56,
+    "ibu": 31.1,
+    "colour_ebc": 62.6
+  }
+}

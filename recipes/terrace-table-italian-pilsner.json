@@ -1,0 +1,151 @@
+{
+  "format_version": 1,
+  "slug": "terrace-table-italian-pilsner",
+  "name": "Terrace Table Italian Pilsner",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Italian-Style Pilsener",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "A bone dry pilsner with a second helping of noble hops: fresh herbs, lemon and white pepper.",
+  "notes": "The dry hops go in during the last warm days, for three days and no more. Then lager it without disturbing it. It should end up brilliantly clear and smell like a meadow.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "lager",
+    "crisp",
+    "hoppy"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 28,
+  "boil_time_min": 90,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 4.25,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Acidulated malt",
+      "type": "Grain",
+      "amount_kg": 0.1,
+      "colour_ebc": 4,
+      "yield_percent": 58
+    }
+  ],
+  "hops": [
+    {
+      "name": "Perle",
+      "amount_g": 24,
+      "alpha_percent": 7,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Tettnanger",
+      "amount_g": 30,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 10
+    },
+    {
+      "name": "Saaz",
+      "amount_g": 40,
+      "alpha_percent": 3.5,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 15
+    },
+    {
+      "name": "Tettnanger",
+      "amount_g": 40,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 3
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "German lager",
+      "type": "Lager",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 77,
+      "min_temperature_c": 9,
+      "max_temperature_c": 14
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Maltose rest",
+        "type": "Infusion",
+        "temperature_c": 63,
+        "time_min": 50
+      },
+      {
+        "name": "Saccharification rest",
+        "type": "Temperature",
+        "temperature_c": 72,
+        "time_min": 15
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 8,
+    "chloride_ppm": 35,
+    "sulfate_ppm": 80,
+    "bicarbonate_ppm": 30
+  },
+  "fermentation": {
+    "primary": {
+      "days": 12,
+      "temperature_c": 11
+    },
+    "secondary": {
+      "days": 4,
+      "temperature_c": 15
+    },
+    "conditioning": {
+      "days": 28,
+      "temperature_c": 2
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.5
+  },
+  "calculated": {
+    "og": 1.0484,
+    "fg": 1.0111,
+    "abv_percent": 4.9,
+    "ibu": 30.7,
+    "colour_ebc": 6.8
+  }
+}

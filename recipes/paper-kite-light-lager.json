@@ -1,0 +1,121 @@
+{
+  "format_version": 1,
+  "slug": "paper-kite-light-lager",
+  "name": "Paper Kite Light Lager",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "American-Style Light Lager",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "As light as beer gets while still being beer: pale straw, dry, with a trace of grain.",
+  "notes": "The long, cool mash turns as much as possible into sugar the yeast can eat. A pint of this is mostly water, so good water matters: if yours smells of chlorine, stir half a Campden tablet into all of it before you start.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "lager",
+    "light",
+    "low bitterness"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 28,
+  "boil_time_min": 90,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 2.2,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Flaked rice",
+      "type": "Adjunct",
+      "amount_kg": 0.9,
+      "colour_ebc": 2,
+      "yield_percent": 82
+    }
+  ],
+  "hops": [
+    {
+      "name": "Hallertauer Mittelfrüh",
+      "amount_g": 14,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Dry American lager",
+      "type": "Lager",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 82,
+      "min_temperature_c": 9,
+      "max_temperature_c": 15
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 63,
+        "time_min": 90
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 20,
+    "magnesium_ppm": 3,
+    "sodium_ppm": 5,
+    "chloride_ppm": 20,
+    "sulfate_ppm": 15,
+    "bicarbonate_ppm": 20
+  },
+  "fermentation": {
+    "primary": {
+      "days": 12,
+      "temperature_c": 11
+    },
+    "secondary": {
+      "days": 3,
+      "temperature_c": 16
+    },
+    "conditioning": {
+      "days": 28,
+      "temperature_c": 2
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.7
+  },
+  "calculated": {
+    "og": 1.0348,
+    "fg": 1.0063,
+    "abv_percent": 3.74,
+    "ibu": 8.1,
+    "colour_ebc": 5.1
+  }
+}

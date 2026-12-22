@@ -1,0 +1,154 @@
+{
+  "format_version": 1,
+  "slug": "pier-walk-west-coast-pilsner",
+  "name": "Pier Walk West Coast Pilsner",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "West Coast-Style Pilsener",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Pilsner on the tongue, IPA in the nose: pale, dry and bright, with lime, resin and tangerine.",
+  "notes": "Keep the wort pale: no crystal malt, and a gentle boil. Dry hop it at 15 C for three days, then chill it as cold as you can. Clear beer shows these hops best.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "lager",
+    "hoppy",
+    "crisp",
+    "dry"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 28,
+  "boil_time_min": 90,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 4.65,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Acidulated malt",
+      "type": "Grain",
+      "amount_kg": 0.1,
+      "colour_ebc": 4,
+      "yield_percent": 58
+    }
+  ],
+  "hops": [
+    {
+      "name": "Hallertauer Magnum",
+      "amount_g": 18,
+      "alpha_percent": 13.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Simcoe",
+      "amount_g": 25,
+      "alpha_percent": 13,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 20
+    },
+    {
+      "name": "Citra",
+      "amount_g": 25,
+      "alpha_percent": 13,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 20
+    },
+    {
+      "name": "Citra",
+      "amount_g": 50,
+      "alpha_percent": 13,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 3
+    },
+    {
+      "name": "Motueka",
+      "amount_g": 50,
+      "alpha_percent": 7,
+      "form": "Pellet",
+      "use": "Dry Hop",
+      "days": 3
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Dry American lager",
+      "type": "Lager",
+      "form": "Dry",
+      "amount_packages": 3,
+      "attenuation_percent": 82,
+      "min_temperature_c": 9,
+      "max_temperature_c": 15
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 64,
+        "time_min": 75
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 8,
+    "chloride_ppm": 35,
+    "sulfate_ppm": 80,
+    "bicarbonate_ppm": 30
+  },
+  "fermentation": {
+    "primary": {
+      "days": 12,
+      "temperature_c": 11
+    },
+    "secondary": {
+      "days": 5,
+      "temperature_c": 15
+    },
+    "conditioning": {
+      "days": 21,
+      "temperature_c": 1
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.6
+  },
+  "calculated": {
+    "og": 1.0529,
+    "fg": 1.0095,
+    "abv_percent": 5.7,
+    "ibu": 41.6,
+    "colour_ebc": 7.2
+  }
+}

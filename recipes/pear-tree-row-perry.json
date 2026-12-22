@@ -1,0 +1,100 @@
+{
+  "format_version": 1,
+  "slug": "pear-tree-row-perry",
+  "name": "Pear Tree Row Perry",
+  "beverage_type": "cider",
+  "style": {
+    "name": "Common Perry",
+    "code": "C4A",
+    "guide": "BJCP Cider 2025"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Pale and soft, with pear skin, elderflower and a natural hint of sweetness that no yeast can remove.",
+  "notes": "Pears hold sorbitol, a sugar alcohol that yeast does not eat, so perry stops above 1.000 by itself. The FG here allows for it; yours may stop between 1.002 and 1.010. Wait until the gravity has been the same for a week before you prime with 5 g of sugar per litre. Sorbitol can upset the stomach of somebody who drinks a lot of it. Read the label: many pear juices are half apple, and some hold a preservative that stops the yeast.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "perry",
+    "sparkling",
+    "beginner"
+  ],
+  "batch_size_l": 20,
+  "targets": {
+    "fg": 1.006
+  },
+  "fermentables": [
+    {
+      "name": "Pear juice (shop, pasteurised)",
+      "type": "Juice",
+      "amount_l": 20,
+      "potential_sg": 1.05,
+      "pasteurised": true,
+      "contains_preservatives": false
+    },
+    {
+      "name": "Table sugar (sucrose)",
+      "type": "Sugar",
+      "amount_kg": 0.15,
+      "yield_percent": 100
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Pectic enzyme",
+      "type": "Enzyme",
+      "use": "Must",
+      "amount_g": 3,
+      "purpose": "Pear juice is slow to clear"
+    },
+    {
+      "name": "Acid blend",
+      "type": "Acid",
+      "use": "Must",
+      "amount_g": 15,
+      "purpose": "Pear juice is low in acid",
+      "notes": "Start with half, then taste."
+    },
+    {
+      "name": "Yeast nutrient (for juice)",
+      "type": "Nutrient",
+      "use": "Must",
+      "amount_g": 7,
+      "purpose": "Pear juice has little food for the yeast",
+      "notes": "Half with the yeast, half three days later."
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Wine / cider",
+      "type": "Wine",
+      "form": "Dry",
+      "amount_g": 5,
+      "attenuation_percent": 95,
+      "min_temperature_c": 12,
+      "max_temperature_c": 30
+    }
+  ],
+  "fermentation": {
+    "primary": {
+      "days": 16,
+      "temperature_c": 16
+    },
+    "secondary": {
+      "days": 14,
+      "temperature_c": 13
+    },
+    "conditioning": {
+      "days": 28,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.3
+  },
+  "calculated": {
+    "og": 1.0526,
+    "fg": 1,
+    "abv_percent": 6.12
+  }
+}

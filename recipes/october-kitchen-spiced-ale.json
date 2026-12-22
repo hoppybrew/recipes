@@ -1,0 +1,161 @@
+{
+  "format_version": 1,
+  "slug": "october-kitchen-spiced-ale",
+  "name": "October Kitchen Spiced Ale",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Pumpkin Spice Beer",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Gingerbread and brown sugar in a copper ale. All the spices of the pie, and no pumpkin.",
+  "notes": "Go easy: spice that seems shy on brew day is loud after two weeks. If you want more at the end, soak the same spices in a little vodka for three days and add it by the teaspoon. Take the cinnamon sticks out with the hops.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "spiced",
+    "amber",
+    "malty"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pale ale malt",
+      "type": "Grain",
+      "amount_kg": 3.6,
+      "colour_ebc": 6,
+      "yield_percent": 80
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.6,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Crystal malt 105 EBC",
+      "type": "Grain",
+      "amount_kg": 0.35,
+      "colour_ebc": 105,
+      "yield_percent": 74
+    },
+    {
+      "name": "Brown sugar",
+      "type": "Sugar",
+      "amount_kg": 0.3,
+      "colour_ebc": 60,
+      "yield_percent": 97
+    }
+  ],
+  "hops": [
+    {
+      "name": "Willamette",
+      "amount_g": 30,
+      "alpha_percent": 5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    },
+    {
+      "name": "Cinnamon stick",
+      "type": "Spice",
+      "use": "Boil",
+      "amount_items": 2,
+      "time_min": 10
+    },
+    {
+      "name": "Fresh ginger root",
+      "type": "Spice",
+      "use": "Boil",
+      "amount_g": 15,
+      "time_min": 10,
+      "notes": "Sliced thin."
+    },
+    {
+      "name": "Cloves (whole)",
+      "type": "Spice",
+      "use": "Boil",
+      "amount_items": 4,
+      "time_min": 5
+    },
+    {
+      "name": "Nutmeg (ground)",
+      "type": "Spice",
+      "use": "Boil",
+      "amount_g": 1,
+      "time_min": 5,
+      "notes": "No more than this. A little is plenty, and a lot is bad for you."
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Clean American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 77,
+      "min_temperature_c": 15,
+      "max_temperature_c": 22
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 67,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 60,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 15,
+    "chloride_ppm": 70,
+    "sulfate_ppm": 40,
+    "bicarbonate_ppm": 80
+  },
+  "fermentation": {
+    "primary": {
+      "days": 10,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 21,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.3
+  },
+  "calculated": {
+    "og": 1.0555,
+    "fg": 1.0128,
+    "abv_percent": 5.6,
+    "ibu": 18.1,
+    "colour_ebc": 18.4
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "format_version": 1,
+  "slug": "porch-step-cream-ale",
+  "name": "Porch Step Cream Ale",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "American-Style Cream Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "No cream in it: a pale, smooth ale with sweet corn, soft hops and a lager's manners.",
+  "notes": "It ferments at ordinary room temperature, so it is the closest thing to a lager you can make without a fridge. If you have room in one, a week cold at the end makes it brighter.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "light",
+    "crisp",
+    "everyday",
+    "room temperature"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 1.9,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Pale ale malt",
+      "type": "Grain",
+      "amount_kg": 1.2,
+      "colour_ebc": 6,
+      "yield_percent": 80
+    },
+    {
+      "name": "Flaked maize",
+      "type": "Adjunct",
+      "amount_kg": 0.8,
+      "colour_ebc": 2,
+      "yield_percent": 80
+    },
+    {
+      "name": "Table sugar (sucrose)",
+      "type": "Sugar",
+      "amount_kg": 0.15,
+      "colour_ebc": 0,
+      "yield_percent": 100
+    }
+  ],
+  "hops": [
+    {
+      "name": "Cluster",
+      "amount_g": 14,
+      "alpha_percent": 7,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Willamette",
+      "amount_g": 15,
+      "alpha_percent": 5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 10
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Dry American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 82,
+      "min_temperature_c": 16,
+      "max_temperature_c": 22
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 65,
+        "time_min": 75
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 10,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 21,
+      "temperature_c": 14
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.6
+  },
+  "calculated": {
+    "og": 1.0463,
+    "fg": 1.0083,
+    "abv_percent": 4.99,
+    "ibu": 16.4,
+    "colour_ebc": 6.7
+  }
+}

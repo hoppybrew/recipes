@@ -1,0 +1,92 @@
+{
+  "format_version": 1,
+  "slug": "hay-cart-english-cider",
+  "name": "Hay Cart English Cider",
+  "beverage_type": "cider",
+  "style": {
+    "name": "English Cider",
+    "code": "C1C",
+    "guide": "BJCP Cider 2025"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Dry and full, with tannin that grips like strong tea, leather and ripe apple skin. From real cider apples.",
+  "notes": "Ask a grower for bittersweet and bittersharp apples, or press your own. The pH of the juice should be 3.2 to 3.8; above that, add acid before anything else. Ferment it slowly in a cool room and leave it alone until spring. In the bottle it is meant to be gentle: 2 g of sugar per litre, and only once it has been dry and still for two weeks. Contains sulphites.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "dry",
+    "fresh juice"
+  ],
+  "batch_size_l": 20,
+  "fermentables": [
+    {
+      "name": "Apple juice (fresh pressed)",
+      "type": "Juice",
+      "amount_l": 20,
+      "potential_sg": 1.056,
+      "pasteurised": false,
+      "contains_preservatives": false,
+      "notes": "From bittersweet and bittersharp cider apples. With eating apples only, add 5 g of wine tannin."
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Campden (potassium metabisulphite, E224)",
+      "type": "Stabiliser",
+      "use": "Must",
+      "amount_g": 2,
+      "purpose": "Knocks back wild yeast",
+      "notes": "Wait 24 hours before the yeast goes in."
+    },
+    {
+      "name": "Pectic enzyme",
+      "type": "Enzyme",
+      "use": "Must",
+      "amount_g": 2,
+      "purpose": "Clearer cider",
+      "notes": "12 hours after the Campden."
+    },
+    {
+      "name": "Yeast nutrient (for juice)",
+      "type": "Nutrient",
+      "use": "Must",
+      "amount_g": 5,
+      "purpose": "Food for the yeast",
+      "notes": "Half with the yeast, half three days later."
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Wine / cider",
+      "type": "Wine",
+      "form": "Dry",
+      "amount_g": 5,
+      "attenuation_percent": 95,
+      "min_temperature_c": 12,
+      "max_temperature_c": 30
+    }
+  ],
+  "fermentation": {
+    "primary": {
+      "days": 28,
+      "temperature_c": 14
+    },
+    "secondary": {
+      "days": 30,
+      "temperature_c": 11
+    },
+    "conditioning": {
+      "days": 90,
+      "temperature_c": 11
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 1.6
+  },
+  "calculated": {
+    "og": 1.056,
+    "fg": 1,
+    "abv_percent": 7.35
+  }
+}

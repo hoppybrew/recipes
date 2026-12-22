@@ -1,0 +1,157 @@
+{
+  "format_version": 1,
+  "slug": "may-ribbon-pale-bock",
+  "name": "May Ribbon Pale Bock",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "German-Style Heller Bock/Maibock",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "A bock in a light jacket: golden, bready and strong, with more hops than its dark brothers.",
+  "notes": "Brew it in winter for the first warm evenings. Give it the full seven weeks in the cold: the pale malt shows every shortcut.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "lager",
+    "strong",
+    "golden"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 28,
+  "boil_time_min": 90,
+  "efficiency_percent": 70,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 4.8,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 1,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Vienna malt",
+      "type": "Grain",
+      "amount_kg": 0.45,
+      "colour_ebc": 7.5,
+      "yield_percent": 80
+    }
+  ],
+  "hops": [
+    {
+      "name": "Hallertauer Magnum",
+      "amount_g": 16,
+      "alpha_percent": 13.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Hallertauer Mittelfrüh",
+      "amount_g": 25,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    },
+    {
+      "name": "Hallertauer Mittelfrüh",
+      "amount_g": 20,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Whirlpool",
+      "time_min": 10
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    },
+    {
+      "name": "Yeast nutrient",
+      "type": "Nutrient",
+      "use": "Boil",
+      "amount_g": 2,
+      "time_min": 10
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "German lager",
+      "type": "Lager",
+      "form": "Dry",
+      "amount_packages": 3,
+      "attenuation_percent": 77,
+      "min_temperature_c": 9,
+      "max_temperature_c": 14
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Maltose rest",
+        "type": "Infusion",
+        "temperature_c": 63,
+        "time_min": 45
+      },
+      {
+        "name": "Saccharification rest",
+        "type": "Temperature",
+        "temperature_c": 72,
+        "time_min": 20
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 18,
+      "temperature_c": 10
+    },
+    "secondary": {
+      "days": 4,
+      "temperature_c": 15
+    },
+    "conditioning": {
+      "days": 49,
+      "temperature_c": 1
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.5
+  },
+  "calculated": {
+    "og": 1.0677,
+    "fg": 1.0156,
+    "abv_percent": 6.84,
+    "ibu": 30.1,
+    "colour_ebc": 11.1
+  }
+}

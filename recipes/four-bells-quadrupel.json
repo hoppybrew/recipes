@@ -1,0 +1,159 @@
+{
+  "format_version": 1,
+  "slug": "four-bells-quadrupel",
+  "name": "Four Bells Quadrupel",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Belgian-Style Quadrupel",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Dark, deep and slow, with fig, burnt sugar, clove and rum. A small batch for long evenings.",
+  "notes": "This makes 15 L. Add the syrup and the sugar with the heat off, then finish the last ten minutes of the boil. Start at 19 C and let it rise to 24 C over a week. Give the yeast three full weeks, and add a little fresh yeast with the priming sugar. It is good after four months and better after a year.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "strong",
+    "dark",
+    "malty"
+  ],
+  "batch_size_l": 15,
+  "boil_size_l": 23,
+  "boil_time_min": 90,
+  "efficiency_percent": 65,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 4.25,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Dark candi syrup",
+      "type": "Sugar",
+      "amount_kg": 0.9,
+      "colour_ebc": 180,
+      "yield_percent": 78
+    },
+    {
+      "name": "Munich malt (light)",
+      "type": "Grain",
+      "amount_kg": 0.8,
+      "colour_ebc": 15,
+      "yield_percent": 79
+    },
+    {
+      "name": "Table sugar (sucrose)",
+      "type": "Sugar",
+      "amount_kg": 0.35,
+      "colour_ebc": 0,
+      "yield_percent": 100
+    },
+    {
+      "name": "Crystal malt 160 EBC",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 160,
+      "yield_percent": 73
+    }
+  ],
+  "hops": [
+    {
+      "name": "Hallertauer Magnum",
+      "amount_g": 19,
+      "alpha_percent": 13.5,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Styrian Golding (Savinjski)",
+      "amount_g": 20,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 15
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    },
+    {
+      "name": "Yeast nutrient",
+      "type": "Nutrient",
+      "use": "Boil",
+      "amount_g": 2,
+      "time_min": 10
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Belgian strong ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 85,
+      "min_temperature_c": 18,
+      "max_temperature_c": 27
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Maltose rest",
+        "type": "Infusion",
+        "temperature_c": 64,
+        "time_min": 60
+      },
+      {
+        "name": "Saccharification rest",
+        "type": "Temperature",
+        "temperature_c": 72,
+        "time_min": 15
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 50,
+    "magnesium_ppm": 5,
+    "sodium_ppm": 10,
+    "chloride_ppm": 60,
+    "sulfate_ppm": 50,
+    "bicarbonate_ppm": 40
+  },
+  "fermentation": {
+    "primary": {
+      "days": 21,
+      "temperature_c": 21
+    },
+    "conditioning": {
+      "days": 120,
+      "temperature_c": 13
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.7
+  },
+  "calculated": {
+    "og": 1.0971,
+    "fg": 1.0146,
+    "abv_percent": 10.83,
+    "ibu": 32.8,
+    "colour_ebc": 41.8
+  }
+}

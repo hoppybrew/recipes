@@ -1,0 +1,135 @@
+{
+  "format_version": 1,
+  "slug": "city-canal-berliner-weisse",
+  "name": "City Canal Berliner Weisse",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Berliner-Style Weisse",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "Very pale, very light and properly sour, like lemon juice over fresh dough.",
+  "notes": "Kettle sour. After the mash, bring the wort to the boil for ten minutes and cool it to 37 C. Stir in lactic acid until the pH is about 4.5, add the culture, lay cling film on the surface and hold it at 35 to 38 C. Measure the pH after 24 hours and stop at 3.2 to 3.4, usually within 24 to 48 hours. If it is still above 4.0 after 72 hours, or smells of vomit or rot, throw it away. Then boil for the 60 minutes below with the hops, which kills the culture, cool and pitch. The yeast works in acid, so use both packs. No live bacteria reach your fermenter that way.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "sour",
+    "wheat",
+    "low alcohol",
+    "refreshing"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pilsner malt",
+      "type": "Grain",
+      "amount_kg": 1.6,
+      "colour_ebc": 3.5,
+      "yield_percent": 81
+    },
+    {
+      "name": "Wheat malt",
+      "type": "Grain",
+      "amount_kg": 1.3,
+      "colour_ebc": 4,
+      "yield_percent": 82
+    }
+  ],
+  "hops": [
+    {
+      "name": "Hallertauer Mittelfrüh",
+      "amount_g": 8,
+      "alpha_percent": 4,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Lactic acid 80%",
+      "type": "Acid",
+      "use": "Boil",
+      "amount_ml": 8,
+      "purpose": "Takes the wort to pH 4.5 before the culture goes in",
+      "notes": "Into the kettle after the mash and the short boil, a little at a time. Measure as you go."
+    },
+    {
+      "name": "Yeast nutrient",
+      "type": "Nutrient",
+      "use": "Boil",
+      "amount_g": 2,
+      "time_min": 10
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Lactobacillus culture (for souring)",
+      "type": "Other",
+      "form": "Dry",
+      "amount_g": 5,
+      "min_temperature_c": 30,
+      "max_temperature_c": 40,
+      "notes": "Into the kettle for the souring, before the hour's boil. Choose a culture grown without milk if anybody who will drink it is allergic."
+    },
+    {
+      "name": "Dry American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 2,
+      "attenuation_percent": 82,
+      "min_temperature_c": 16,
+      "max_temperature_c": 22,
+      "notes": "After the boil. Two packs, because the wort is sour."
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 65,
+        "time_min": 75
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 20,
+    "magnesium_ppm": 3,
+    "sodium_ppm": 5,
+    "chloride_ppm": 20,
+    "sulfate_ppm": 15,
+    "bicarbonate_ppm": 20
+  },
+  "fermentation": {
+    "primary": {
+      "days": 10,
+      "temperature_c": 19
+    },
+    "conditioning": {
+      "days": 21,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 3
+  },
+  "calculated": {
+    "og": 1.0326,
+    "fg": 1.0059,
+    "abv_percent": 3.5,
+    "ibu": 4.7,
+    "colour_ebc": 5.3
+  }
+}

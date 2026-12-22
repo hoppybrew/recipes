@@ -1,0 +1,117 @@
+{
+  "format_version": 1,
+  "slug": "hot-attic-pale-ale",
+  "name": "Hot Attic Pale Ale",
+  "beverage_type": "beer",
+  "method": "Extract",
+  "style": {
+    "name": "International-Style Pale Ale",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "An orange and pine pale ale made with malt extract and a farmhouse yeast that likes a hot room. No mash and no fridge.",
+  "notes": "Steep the crystal malt in a bag at 65 C for 20 minutes, take it out, and stir in the extract with the heat off. Cool the wort to 35 C and add the yeast. It is happiest between 28 and 37 C, wrapped in a blanket, and is often done in four days. At ordinary room temperature it works too, only slower and with less orange. Do not leave out the nutrient: this yeast sulks without it.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "pale ale",
+    "extract",
+    "beginner",
+    "room temperature"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Light dry malt extract",
+      "type": "Dry Extract",
+      "amount_kg": 2.5,
+      "colour_ebc": 8,
+      "yield_percent": 95
+    },
+    {
+      "name": "Crystal malt 50 EBC",
+      "type": "Grain",
+      "amount_kg": 0.3,
+      "colour_ebc": 50,
+      "yield_percent": 75
+    }
+  ],
+  "hops": [
+    {
+      "name": "Centennial",
+      "amount_g": 15,
+      "alpha_percent": 10,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    },
+    {
+      "name": "Cascade",
+      "amount_g": 25,
+      "alpha_percent": 6,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 10
+    },
+    {
+      "name": "Cascade",
+      "amount_g": 30,
+      "alpha_percent": 6,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 5
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    },
+    {
+      "name": "Yeast nutrient",
+      "type": "Nutrient",
+      "use": "Boil",
+      "amount_g": 2,
+      "time_min": 10
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Kveik (farmhouse ale)",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 78,
+      "min_temperature_c": 20,
+      "max_temperature_c": 37
+    }
+  ],
+  "fermentation": {
+    "primary": {
+      "days": 7,
+      "temperature_c": 30
+    },
+    "conditioning": {
+      "days": 14,
+      "temperature_c": 18
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.5
+  },
+  "calculated": {
+    "og": 1.0487,
+    "fg": 1.0107,
+    "abv_percent": 4.99,
+    "ibu": 30.8,
+    "colour_ebc": 10.2
+  }
+}

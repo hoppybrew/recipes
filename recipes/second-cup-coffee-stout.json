@@ -1,0 +1,157 @@
+{
+  "format_version": 1,
+  "slug": "second-cup-coffee-stout",
+  "name": "Second Cup Coffee Stout",
+  "beverage_type": "beer",
+  "method": "All Grain",
+  "style": {
+    "name": "Coffee Beer",
+    "guide": "Brewers Association 2026"
+  },
+  "author": "HoppyBrew",
+  "licence": "CC-BY-4.0",
+  "description": "A medium stout with real coffee in it, smooth as cold brew and only lightly roasted underneath.",
+  "notes": "Grind the coffee coarsely and leave it in 1 L of boiled, cooled water in the fridge for 16 to 20 hours. Strain it well and add the liquid, not the grounds, two days before you bottle. Taste a glass with a few drops first. It contains caffeine, so say so to your guests.",
+  "brewed": "not yet",
+  "date_added": "2026-12-22",
+  "tags": [
+    "stout",
+    "dark",
+    "coffee"
+  ],
+  "batch_size_l": 20,
+  "boil_size_l": 26,
+  "boil_time_min": 60,
+  "efficiency_percent": 72,
+  "fermentables": [
+    {
+      "name": "Pale ale malt",
+      "type": "Grain",
+      "amount_kg": 3.9,
+      "colour_ebc": 6,
+      "yield_percent": 80
+    },
+    {
+      "name": "Flaked oats",
+      "type": "Adjunct",
+      "amount_kg": 0.5,
+      "colour_ebc": 3,
+      "yield_percent": 70
+    },
+    {
+      "name": "Crystal malt 105 EBC",
+      "type": "Grain",
+      "amount_kg": 0.3,
+      "colour_ebc": 105,
+      "yield_percent": 74
+    },
+    {
+      "name": "Pale chocolate malt",
+      "type": "Grain",
+      "amount_kg": 0.25,
+      "colour_ebc": 550,
+      "yield_percent": 71
+    },
+    {
+      "name": "Chocolate malt",
+      "type": "Grain",
+      "amount_kg": 0.2,
+      "colour_ebc": 900,
+      "yield_percent": 70
+    },
+    {
+      "name": "Roasted barley",
+      "type": "Grain",
+      "amount_kg": 0.12,
+      "colour_ebc": 1150,
+      "yield_percent": 70
+    }
+  ],
+  "hops": [
+    {
+      "name": "Northern Brewer",
+      "amount_g": 26,
+      "alpha_percent": 8,
+      "form": "Pellet",
+      "use": "Boil",
+      "time_min": 60
+    }
+  ],
+  "miscs": [
+    {
+      "name": "Kettle finings (Irish moss / carrageenan)",
+      "type": "Fining",
+      "use": "Boil",
+      "amount_g": 4,
+      "time_min": 15,
+      "purpose": "Clearer beer"
+    },
+    {
+      "name": "Coffee beans (medium roast)",
+      "type": "Flavor",
+      "use": "Secondary",
+      "amount_g": 120,
+      "purpose": "Coffee aroma",
+      "notes": "Steeped cold for 16 to 20 hours in 1 L of water, then strained."
+    }
+  ],
+  "yeasts": [
+    {
+      "name": "Clean American ale",
+      "type": "Ale",
+      "form": "Dry",
+      "amount_packages": 1,
+      "attenuation_percent": 77,
+      "min_temperature_c": 15,
+      "max_temperature_c": 22
+    }
+  ],
+  "mash": {
+    "steps": [
+      {
+        "name": "Saccharification rest",
+        "type": "Infusion",
+        "temperature_c": 68,
+        "time_min": 60
+      },
+      {
+        "name": "Mash out",
+        "type": "Temperature",
+        "temperature_c": 76,
+        "time_min": 10
+      }
+    ]
+  },
+  "water": {
+    "calcium_ppm": 80,
+    "magnesium_ppm": 8,
+    "sodium_ppm": 30,
+    "chloride_ppm": 80,
+    "sulfate_ppm": 60,
+    "bicarbonate_ppm": 150
+  },
+  "fermentation": {
+    "primary": {
+      "days": 10,
+      "temperature_c": 19
+    },
+    "secondary": {
+      "days": 2,
+      "temperature_c": 18
+    },
+    "conditioning": {
+      "days": 21,
+      "temperature_c": 12
+    }
+  },
+  "carbonation": {
+    "co2_volumes": 2.2
+  },
+  "calculated": {
+    "og": 1.0566,
+    "fg": 1.013,
+    "abv_percent": 5.72,
+    "ibu": 24.9,
+    "colour_ebc": 60
+  }
+}
