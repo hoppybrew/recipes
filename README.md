@@ -13,7 +13,7 @@ change and pass on, as long as you credit the author.
 A recipe marked **Not brewed yet** was written from general brewing knowledge
 and nobody has reported brewing it. All the recipes with HoppyBrew as the author
 are like that so far. Treat them as a good starting point, not as proven. If you
-brew one, tell us how it went.
+brew one, [rate it](#rate-one-you-brewed).
 
 The OG, FG, ABV, IBU and colour are worked out by HoppyBrew from the
 ingredients. Your own malt, hops and equipment will move them a little.
@@ -32,6 +32,16 @@ with a recipe written by hand; [docs/format.md](docs/format.md) says how.
 
 What we do not take: recipes that carry a brand name or claim to copy a
 commercial beer, and text copied from a book, a site or a style guideline.
+
+## Rate one you brewed
+
+Open the shared recipe in HoppyBrew and choose **Rate it**, or use
+[the form](https://github.com/hoppybrew/recipes/issues/new?template=rate-recipe.yml).
+Give it a score from 1 to 5 and, if you like, a note about how it went.
+
+- You need a GitHub account, and your rating is public under its name.
+- The score counts at once. The note is shown after a person has read it.
+- One rating for each recipe. To change yours, edit it.
 
 ## Licence
 

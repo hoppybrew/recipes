@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Write the published site: index.json, the recipe files and a plain page.
 
-    python3 scripts/build.py _site
+    python3 scripts/build.py _site [ratings.json]
 
-What HoppyBrew reads is ``index.json`` (a summary of every recipe) and
-``recipes/<slug>.json``. ``index.html`` is for people without HoppyBrew: no
+What HoppyBrew reads is ``index.json`` (a summary of every recipe),
+``recipes/<slug>.json`` and, for a recipe that has been rated,
+``ratings/<slug>.json``. The ratings come from ``scripts/ratings.py``; without
+its file the site is built without them. ``index.html`` is for people without HoppyBrew: no
 scripts, no pictures, every text escaped.
 """
 
@@ -28,7 +30,7 @@ def summary_of(text: str) -> str:
     return line[: SUMMARY_LENGTH - 3].rsplit(" ", 1)[0].rstrip(",.;:") + "..."
 
 
-def index_entry(recipe: dict) -> dict:
+def index_entry(recipe: dict, rating: dict | None = None) -> dict:
     figures, targets = recipe["calculated"], recipe.get("targets", {})
     names = [
         row["name"]
@@ -55,16 +57,17 @@ def index_entry(recipe: dict) -> dict:
         "abv_percent": figures["abv_percent"],
         "ibu": figures.get("ibu"),
         "colour_ebc": figures.get("colour_ebc"),
+        "rating": rating and {key: rating[key] for key in ("average", "count", "newest")},
     }
     return {key: value for key, value in entry.items() if value is not None}
 
 
-def build_index(recipes: dict) -> dict:
+def build_index(recipes: dict, ratings: dict) -> dict:
     return {
         "format_version": recipelib.FORMAT_VERSION,
         "updated": max((r["date_added"] for r in recipes.values()), default=None),
         "count": len(recipes),
-        "recipes": [index_entry(recipes[slug]) for slug in sorted(recipes)],
+        "recipes": [index_entry(recipes[slug], ratings.get(slug)) for slug in sorted(recipes)],
     }
 
 
@@ -154,7 +157,26 @@ def _figures(recipe: dict) -> str:
     return " &middot; ".join(parts)
 
 
-def _article(recipe: dict) -> str:
+RATE_FORM = "https://github.com/hoppybrew/recipes/issues/new?template=rate-recipe.yml"
+
+
+def _rated(rating: dict) -> str:
+    brewers = "1 brewer" if rating["count"] == 1 else f"{rating['count']} brewers"
+    return f"Rated {rating['average']:.1f} of 5 by {brewers}"
+
+
+def _notes(rating: dict | None) -> str:
+    if not rating or not rating["notes"]:
+        return ""
+    rows = "".join(
+        f'<p class="pre">{_e(row["note"])}</p>'
+        f'<p class="muted">{_e(row["by"])}, {_e(row["score"])} of 5, {_e(row["date"])}</p>'
+        for row in rating["notes"]
+    )
+    return f"<details><summary>What brewers say</summary>{rows}</details>"
+
+
+def _article(recipe: dict, rating: dict | None = None) -> str:
     rows = "".join(
         f"<tr><td>{_e(_amount(row))}</td><td>{_e(row['name'])}</td><td>{_e(_when(row))}</td></tr>"
         for kind in ("fermentables", "hops", "miscs", "yeasts")
@@ -174,16 +196,20 @@ def _article(recipe: dict) -> str:
     if "based_on" in recipe:
         origin = recipe["based_on"]
         based = f'<p class="muted">Based on {_e(origin["name"])} by {_e(origin["author"])}, {_e(origin["licence"])}.</p>'
-    brewed = "" if recipe["brewed"] == "yes" else " &middot; Not brewed yet"
+    if rating:
+        brewed = f" &middot; {_rated(rating)}"
+    else:
+        brewed = "" if recipe["brewed"] == "yes" else " &middot; Not brewed yet"
     slug = _e(recipe["slug"])
     return (
         f'<article id="{slug}"><h3>{_e(recipe["name"])}</h3>'
         f'<p class="muted">{_e(kind)}{brewed}</p><p>{_figures(recipe)}</p>'
         f'<p class="pre">{_e(recipe["description"])}</p>'
-        f"<details><summary>The recipe</summary><table>{rows}</table>{mash}{notes}</details>{based}"
+        f"<details><summary>The recipe</summary><table>{rows}</table>{mash}{notes}</details>{_notes(rating)}{based}"
         f'<p class="muted">By {_e(recipe["author"])}, '
         '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. '
-        f'<a href="recipes/{slug}.json">File</a></p></article>'
+        f'<a href="recipes/{slug}.json">File</a> &middot; '
+        f'<a href="{_e(RATE_FORM)}&amp;recipe={slug}">Rate it</a></p></article>'
     )
 
 
@@ -199,7 +225,8 @@ def _contents(groups: dict) -> str:
     return f"<nav id=\"contents\"><h2>Contents</h2>{lines}</nav>"
 
 
-def build_page(recipes: dict) -> str:
+def build_page(recipes: dict, ratings: dict | None = None) -> str:
+    ratings = ratings or {}
     ordered = sorted(recipes.values(), key=lambda r: r["name"].casefold())
     groups = {
         family: group
@@ -208,7 +235,7 @@ def build_page(recipes: dict) -> str:
     }
     sections = "".join(
         f'<section><h2 id="{recipelib.slugify("family " + family)}">{_e(family)}</h2>'
-        + "".join(_article(recipe) for recipe in group)
+        + "".join(_article(recipe, ratings.get(recipe["slug"])) for recipe in group)
         + '<p><a href="#contents">Back to the contents</a></p></section>'
         for family, group in groups.items()
     )
@@ -228,10 +255,11 @@ def build_page(recipes: dict) -> str:
     )
 
 
-def build(target: Path) -> int:
+def build(target: Path, ratings: dict | None = None) -> int:
     recipes, problems = recipelib.read_all()
     if problems:
         raise SystemExit("Not built: run scripts/validate.py to see what is wrong.")
+    ratings = {slug: rating for slug, rating in (ratings or {}).items() if slug in recipes}
     if target.exists():
         shutil.rmtree(target)
     (target / "recipes").mkdir(parents=True)
@@ -239,14 +267,20 @@ def build(target: Path) -> int:
     for slug, recipe in recipes.items():
         # Written from what was checked, not copied from the file.
         (target / "recipes" / f"{slug}.json").write_text(recipelib.dump(recipe), encoding="utf-8")
-    index = json.dumps(build_index(recipes), ensure_ascii=False, separators=(",", ":"))
+    if ratings:
+        (target / "ratings").mkdir()
+    for slug, rating in ratings.items():
+        text = json.dumps({"slug": slug, **rating}, indent=2, ensure_ascii=False)
+        (target / "ratings" / f"{slug}.json").write_text(text + "\n", encoding="utf-8")
+    index = json.dumps(build_index(recipes, ratings), ensure_ascii=False, separators=(",", ":"))
     (target / "index.json").write_text(index + "\n", encoding="utf-8")
-    (target / "index.html").write_text(build_page(recipes), encoding="utf-8")
+    (target / "index.html").write_text(build_page(recipes, ratings), encoding="utf-8")
     shutil.copyfile(recipelib.SCHEMA_FILE, target / "schema" / "recipe.schema.json")
     return len(recipes)
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        raise SystemExit("Usage: python3 scripts/build.py <folder>")
-    print(f"{build(Path(sys.argv[1]))} recipes written.")
+    if len(sys.argv) not in (2, 3):
+        raise SystemExit("Usage: python3 scripts/build.py <folder> [ratings.json]")
+    found = json.loads(Path(sys.argv[2]).read_text(encoding="utf-8")) if len(sys.argv) == 3 else {}
+    print(f"{build(Path(sys.argv[1]), found)} recipes written.")

@@ -1,0 +1,39 @@
+name: Rate a recipe you brewed
+description: Give a recipe a score from 1 to 5, and say how it went.
+title: "Rating: "
+labels: ["rating"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The easy way: in HoppyBrew, open the shared recipe and choose **Rate it**. It fills in this form for you.
+
+        Your rating is public, with your GitHub name. One rating per person for each recipe: to change yours, edit it.
+  - type: input
+    id: recipe
+    attributes:
+      label: Recipe
+      description: The last part of its address, such as backyard-pale-ale.
+    validations:
+      required: true
+  - type: input
+    id: score
+    attributes:
+      label: Score
+      description: A whole number from 1 (would not brew it again) to 5 (excellent).
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: Note
+      description: How did it go, and what did you change? Plain text, without links, up to 500 characters. It is shown with the recipe after somebody has read it.
+    validations:
+      required: false
+  - type: checkboxes
+    id: brewed
+    attributes:
+      label: Brewed
+      options:
+        - label: I brewed this recipe, and this is my own opinion.
+          required: true

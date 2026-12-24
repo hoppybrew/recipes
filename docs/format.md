@@ -69,6 +69,12 @@ because it is not part of the OG: write it in `notes`.
 name, type, style, author, a short summary, tags, ingredient names, figures,
 and the `path` of each file. Do not edit it; it is not in this repository.
 
+A recipe that somebody has rated also has a `rating` there: the `average` (1 to
+5), the `count`, and the date of the `newest`. Its `ratings/<slug>.json` has how
+many gave each score, 1 to 5, and up to 20 notes. Both come from the rating
+issues; see [maintaining.md](maintaining.md#a-rating). A note belongs to the
+person who wrote it, and is not under the recipe's licence.
+
 ## Versions
 
 `format_version` goes up when a file would be misread by an older HoppyBrew. A

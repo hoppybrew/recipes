@@ -22,6 +22,7 @@ sys.dont_write_bytecode = True
 
 import accept  # noqa: E402
 import build  # noqa: E402
+import ratings  # noqa: E402
 import recipelib  # noqa: E402
 from recipelib import Refused  # noqa: E402
 
@@ -310,6 +311,125 @@ class TheSite(unittest.TestCase):
         self.assertEqual(build.family_of(without), build.OTHER_BEER)
 
 
+SLUGS = {"backyard-pale-ale", "orchard-gate-medium-cider"}
+
+
+def form(recipe="backyard-pale-ale", score="4", note="_No response_", tick="X", statement=ratings.STATEMENT):
+    return (f"### Recipe\n\n{recipe}\n\n### Score\n\n{score}\n\n### Note\n\n{note}\n\n"
+            f"### Brewed\n\n- [{tick}] {statement}\n")
+
+
+def rated(number, by="ann", created="2026-12-20T10:00:00Z", edited=None, approved=None,
+          labelled=True, reason=None, kind="User", **answers):
+    """An issue as GitHub returns it. ``approved``: when "note ok" was added."""
+    names = ["rating"] + (["note ok"] if approved and labelled else [])
+    return {
+        "number": number, "body": form(**answers), "createdAt": created, "lastEditedAt": edited,
+        "stateReason": reason, "author": by and {"__typename": kind, "login": by},
+        "labels": {"nodes": [{"name": name} for name in names]},
+        "timelineItems": {"nodes": [{"createdAt": created, "label": {"name": "rating"}}] + (
+            [{"createdAt": approved, "label": {"name": "note ok"}}] if approved else [])},
+    }
+
+
+class Ratings(unittest.TestCase):
+    def of(self, *issues):
+        return ratings.collect(issues, SLUGS).get("backyard-pale-ale")
+
+    def test_the_average_and_how_many_of_each(self):
+        found = self.of(rated(1, "ann", score="5"), rated(2, "bob", score="4"), rated(3, "cat", score="4"))
+        self.assertEqual((found["average"], found["count"], found["scores"]), (4.33, 3, [0, 0, 0, 2, 1]))
+        self.assertEqual(found["newest"], "2026-12-20")
+
+    def test_one_for_each_person_and_the_newest_counts(self):
+        first = rated(1, "Ann", score="1")
+        later = rated(2, "ann", created="2026-12-21T10:00:00Z", score="5")
+        self.assertEqual(self.of(later, first)["scores"], [0, 0, 0, 0, 1])
+        # The first one changed after the second was sent.
+        again = rated(1, "Ann", edited="2026-12-22T10:00:00Z", score="2")
+        self.assertEqual(self.of(again, later)["scores"], [0, 1, 0, 0, 0])
+
+    def test_what_does_not_count(self):
+        for what, one in {
+            "taken out": rated(1, reason="NOT_PLANNED"),
+            "a bot": rated(1, kind="Bot"),
+            "a deleted account": rated(1, by=None),
+            "no such recipe": rated(1, recipe="../../etc/passwd"),
+            "a half": rated(1, score="4.5"),
+            "six": rated(1, score="6"),
+            "two digits": rated(1, score="55"),
+            "another numeral": rated(1, score="\u0664"),
+            "not brewed": rated(1, tick=" "),
+            "another statement": rated(1, statement="Nice"),
+            "a heading in the note": rated(1, note="x\n### Score\n\n5"),
+            "a link": rated(1, note="see https://example.org"),
+            "html": rated(1, note="<img src=x>"),
+            "a hidden character": rated(1, note="a\u202eb"),
+            "a long note": rated(1, note="x" * 501),
+            "no form": {**rated(1), "body": "five stars"},
+            "no text": {**rated(1), "body": None},
+        }.items():
+            with self.subTest(what):
+                self.assertIsNone(self.of(one))
+        self.assertIsNotNone(self.of(rated(1, reason="COMPLETED")))
+
+    def test_a_note_is_shown_only_as_it_was_approved(self):
+        for what, one, shown in (
+            ("never read", rated(1, note="Good"), False),
+            ("read", rated(1, note="Good", approved="2026-12-20T12:00:00Z"), True),
+            ("label taken off", rated(1, note="Good", approved="2026-12-20T12:00:00Z", labelled=False), False),
+            ("changed since", rated(1, note="Bad", approved="2026-12-20T12:00:00Z", edited="2026-12-20T12:00:01Z"), False),
+            ("changed in the same second", rated(1, note="Bad", approved="2026-12-20T12:00:00Z",
+                                                 edited="2026-12-20T12:00:00Z"), False),
+            ("changed, and read again", rated(1, note="Good", approved="2026-12-20T13:00:00Z",
+                                              edited="2026-12-20T12:00:01Z"), True),
+        ):
+            with self.subTest(what):
+                found = self.of(one)
+                self.assertEqual(found["count"], 1)
+                self.assertEqual([n["note"] for n in found["notes"]], ["Good"] if shown else [])
+
+    def test_the_form_and_the_script_say_the_same(self):
+        text = (ROOT / ".github" / "ISSUE_TEMPLATE" / "rate-recipe.yml").read_text()
+        self.assertIn(f"- label: {ratings.STATEMENT}\n", text)
+        self.assertEqual(tuple(re.findall(r"^      label: (.+)$", text, re.M)), ratings.HEADINGS)
+        # HoppyBrew fills in the form by these.
+        self.assertEqual(re.findall(r"^    id: (.+)$", text, re.M), ["recipe", "score", "note", "brewed"])
+
+    def test_the_answer_repeats_nothing_of_the_issue(self):
+        for body, verdict in ((form(note="ZZMARKERZZ"), "counted"), (form(recipe="ZZMARKERZZ"), "refused")):
+            with self.subTest(verdict), tempfile.TemporaryDirectory() as folder:
+                run = Path(folder)
+                (run / "event").write_text(json.dumps({"issue": {"body": body}}))
+                done = subprocess.run(
+                    [sys.executable, "-B", str(ROOT / "scripts" / "ratings.py"), "check"],
+                    env={"GITHUB_EVENT_PATH": str(run / "event"), "GITHUB_OUTPUT": str(run / "out"),
+                         "RATING_ANSWER": str(run / "answer")},
+                    capture_output=True, text=True, timeout=60,
+                )
+                self.assertEqual(done.returncode, 0, done.stderr)
+                self.assertEqual((run / "out").read_text(), f"verdict={verdict}\n")
+                self.assertNotIn("ZZMARKERZZ", (run / "answer").read_text() + done.stdout)
+
+    def test_the_site_with_ratings(self):
+        found = ratings.collect([
+            rated(1, "ann", score="5", note='Bright & "dry"', approved="2026-12-20T12:00:00Z"),
+            rated(2, "bob", score="4", note="Unread"),
+        ], SLUGS)
+        with tempfile.TemporaryDirectory() as folder:
+            site = Path(folder) / "site"
+            build.build(site, {**found, "gone": found["backyard-pale-ale"]})
+            index = {r["slug"]: r for r in json.loads((site / "index.json").read_text())["recipes"]}
+            self.assertEqual(index["backyard-pale-ale"]["rating"],
+                             {"average": 4.5, "count": 2, "newest": "2026-12-20"})
+            self.assertNotIn("rating", index["orchard-gate-medium-cider"])
+            self.assertEqual([p.name for p in (site / "ratings").iterdir()], ["backyard-pale-ale.json"])
+            page = (site / "index.html").read_text()
+            self.assertIn("Rated 4.5 of 5 by 2 brewers", page)
+            self.assertIn("Bright &amp; &quot;dry&quot;", page)
+            self.assertNotIn("Unread", page)
+
+
 class TheWorkflows(unittest.TestCase):
     files = {p.name: p.read_text() for p in (ROOT / ".github" / "workflows").glob("*.yml")}
 
@@ -326,6 +446,10 @@ class TheWorkflows(unittest.TestCase):
             "github.ref", "github.token", "github.event.issue.number", "github.event.sender.login",
             "runner.temp", "steps.read.outputs.slug", "steps.propose.outputs.branch",
             "needs.accept.outputs.branch", "steps.deployment.outputs.page_url",
+            "github.event.issue.state", "steps.read.outputs.verdict",
+            # The group of publish.yml: compares labels, and comes out as "pages" or a number.
+            "(github.event_name != 'issues' || contains(github.event.issue.labels.*.name, 'rating') || "
+            "github.event.label.name == 'rating') && 'pages' || github.run_id",
         }
         for name, text in self.files.items():
             self.assertLessEqual(set(re.findall(r"\$\{\{\s*(.+?)\s*\}\}", text)), allowed, name)
