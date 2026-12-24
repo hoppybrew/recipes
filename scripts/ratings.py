@@ -36,6 +36,8 @@ NOTE_MAX = 500
 MAX_BODY = 20_000
 #: How many notes a recipe shows, newest first.
 MAX_NOTES = 20
+#: How many dates the index gives for a recipe: enough to see what is popular now.
+MAX_DATES = 50
 MAX_PAGES = 200
 
 QUERY = """
@@ -145,7 +147,7 @@ def collect(issues, slugs) -> dict:
         if key in newest and (newest[key]["at"], newest[key]["number"]) > (at, issue["number"]):
             continue
         newest[key] = {
-            **rating, "at": at, "number": issue["number"], "by": author["login"],
+            **rating, "at": at, "sent": issue["createdAt"][:10], "number": issue["number"], "by": author["login"],
             "note": rating["note"] if _note_approved(issue) else "",
         }
     result = {}
@@ -160,6 +162,9 @@ def collect(issues, slugs) -> dict:
             "count": len(scores),
             "scores": [scores.count(n) for n in range(1, 6)],
             "newest": mine[0]["at"][:10],
+            # When they were sent, not when they were changed: editing an old
+            # rating does not make a recipe popular again.
+            "dates": sorted((r["sent"] for r in mine), reverse=True)[:MAX_DATES],
             "notes": [
                 {"by": r["by"], "score": r["score"], "date": r["at"][:10], "note": r["note"]}
                 for r in mine if r["note"]

@@ -349,6 +349,15 @@ class Ratings(unittest.TestCase):
         again = rated(1, "Ann", edited="2026-12-22T10:00:00Z", score="2")
         self.assertEqual(self.of(again, later)["scores"], [0, 1, 0, 0, 0])
 
+    def test_the_dates_are_when_they_were_sent(self):
+        found = self.of(
+            rated(1, "ann", created="2026-10-01T10:00:00Z", edited="2026-12-22T10:00:00Z"),
+            rated(2, "bob", created="2026-12-05T10:00:00Z"),
+        )
+        self.assertEqual((found["dates"], found["newest"]), (["2026-12-05", "2026-10-01"], "2026-12-22"))
+        many = self.of(*(rated(n, f"brewer{n}") for n in range(60)))
+        self.assertEqual((many["count"], len(many["dates"])), (60, ratings.MAX_DATES))
+
     def test_what_does_not_count(self):
         for what, one in {
             "taken out": rated(1, reason="NOT_PLANNED"),
@@ -421,7 +430,8 @@ class Ratings(unittest.TestCase):
             build.build(site, {**found, "gone": found["backyard-pale-ale"]})
             index = {r["slug"]: r for r in json.loads((site / "index.json").read_text())["recipes"]}
             self.assertEqual(index["backyard-pale-ale"]["rating"],
-                             {"average": 4.5, "count": 2, "newest": "2026-12-20"})
+                             {"average": 4.5, "count": 2, "newest": "2026-12-20",
+                              "dates": ["2026-12-20", "2026-12-20"]})
             self.assertNotIn("rating", index["orchard-gate-medium-cider"])
             self.assertEqual([p.name for p in (site / "ratings").iterdir()], ["backyard-pale-ale.json"])
             page = (site / "index.html").read_text()

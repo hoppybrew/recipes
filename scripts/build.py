@@ -57,7 +57,7 @@ def index_entry(recipe: dict, rating: dict | None = None) -> dict:
         "abv_percent": figures["abv_percent"],
         "ibu": figures.get("ibu"),
         "colour_ebc": figures.get("colour_ebc"),
-        "rating": rating and {key: rating[key] for key in ("average", "count", "newest")},
+        "rating": rating and {key: rating[key] for key in ("average", "count", "newest", "dates")},
     }
     return {key: value for key, value in entry.items() if value is not None}
 
