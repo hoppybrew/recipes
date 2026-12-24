@@ -1,31 +1,43 @@
-# Publishes the recipes on GitHub Pages when main changes.
+# Publishes the recipes on GitHub Pages when main changes, and when a rating is
+# sent, changed, approved or taken out (scripts/ratings.py).
 name: Publish
 
 on:
   push:
     branches: [main]
+  issues:
+    types: [opened, edited, labeled, unlabeled, closed, reopened, deleted]
   workflow_dispatch:
 
 permissions: {}
 
+# One at a time; a waiting run is replaced by a newer one. An issue that is not
+# a rating gets a group of its own, so that it cannot replace one that waits.
 concurrency:
-  group: pages
+  group: ${{ (github.event_name != 'issues' || contains(github.event.issue.labels.*.name, 'rating') || github.event.label.name == 'rating') && 'pages' || github.run_id }}
   cancel-in-progress: false
 
 jobs:
   build:
+    # Every issue starts this workflow; only a rating changes the site.
+    if: github.event_name != 'issues' || contains(github.event.issue.labels.*.name, 'rating') || github.event.label.name == 'rating'
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions:
       contents: read
+      issues: read # the ratings
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - name: Check the recipes
         run: python3 scripts/validate.py
+      - name: Read the ratings
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/ratings.py fetch "$RUNNER_TEMP/ratings.json"
       - name: Build the site
-        run: python3 scripts/build.py _site
+        run: python3 scripts/build.py _site "$RUNNER_TEMP/ratings.json"
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site

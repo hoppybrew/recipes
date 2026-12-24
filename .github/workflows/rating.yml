@@ -1,0 +1,52 @@
+# Somebody filled in the rating form, or changed it: say whether it counts. The
+# issue is closed once it does, so that the open issues are the ones that need
+# a person. The ratings themselves are read by publish.yml.
+#
+# The issue is a stranger's text. It is read from the event file by a step
+# without a token, and nothing of it is repeated in the answer.
+name: Rating
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions: {}
+
+concurrency:
+  group: rating-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  answer:
+    if: contains(github.event.issue.labels.*.name, 'rating') && github.event.issue.state_reason != 'not_planned'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write # answer on the issue and close it
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Read the rating
+        id: read
+        env:
+          RATING_ANSWER: ${{ runner.temp }}/answer.md
+        run: python3 scripts/ratings.py check
+      - name: Answer
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+          STATE: ${{ github.event.issue.state }}
+          VERDICT: ${{ steps.read.outputs.verdict }}
+          RATING_ANSWER: ${{ runner.temp }}/answer.md
+        run: |
+          set -euo pipefail
+          # A counted rating that was changed needs no second thank you.
+          if [ "$VERDICT" = counted ] && [ "$STATE" = closed ]; then exit 0; fi
+          gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body-file "$RATING_ANSWER"
+          if [ "$VERDICT" = counted ]; then
+            gh issue close "$ISSUE" --repo "$GITHUB_REPOSITORY" --reason completed
+          elif [ "$STATE" = closed ]; then
+            gh issue reopen "$ISSUE" --repo "$GITHUB_REPOSITORY"
+          fi
