@@ -106,9 +106,15 @@ def family_of(recipe: dict) -> str:
     style = recipe.get("style", {}).get("name", "").casefold()
     return next((name for name in _MATCHING if re.search(FAMILIES[name], style)), OTHER_BEER)
 
+# The app's colours: foam in the light, stout in the dark (docs/colours.md in
+# hoppybrew/hoppybrew).
 STYLE = """
-body{font:16px/1.5 system-ui,sans-serif;margin:0 auto;max-width:46rem;padding:1.5rem;color:#1f2328;background:#fff}
-article{border-top:1px solid #d0d7de;padding:1rem 0}
+:root{--bg:#f6eed9;--text:#2a1d10;--muted:#645438;--line:#dccba6;--link:#735e25;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#130f0b;--text:#f4e8d4;--muted:#bfab8e;--line:#3e3225;--link:#e6c35c}}
+body{font:16px/1.5 system-ui,sans-serif;margin:0 auto;max-width:46rem;padding:1.5rem;color:var(--text);background:var(--bg)}
+a{color:var(--link)}
+a:hover{color:var(--text)}
+article{border-top:1px solid var(--line);padding:1rem 0}
 h2{margin:2.5rem 0 1rem;font-size:1.4rem}
 h3{margin:0;font-size:1.2rem}
 nav h2{margin:1.5rem 0 .5rem;font-size:1.2rem}
@@ -116,10 +122,8 @@ nav p{margin:.6rem 0}
 p{margin:.4rem 0}
 table{border-collapse:collapse;width:100%;font-size:.92rem}
 td,th{text-align:left;padding:.15rem .5rem .15rem 0;vertical-align:top}
-.muted{color:#57606a;font-size:.92rem}
+.muted{color:var(--muted);font-size:.92rem}
 .pre{white-space:pre-line}
-@media (prefers-color-scheme:dark){body{color:#e6edf3;background:#0d1117}a{color:#58a6ff}
-article{border-color:#30363d}.muted{color:#8b949e}}
 """
 
 
