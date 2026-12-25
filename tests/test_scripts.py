@@ -285,6 +285,22 @@ class TheSite(unittest.TestCase):
         self.assertFalse([a for _, attrs in tags for a in attrs if a.startswith("on")])
         self.assertIn("default-src 'none'", page)
 
+    def test_the_page_says_how_to_ferment_carbonate_and_treat_the_water(self):
+        page = build.build_page({"one": beer(
+            fermentation={"primary": {"days": 1, "temperature_c": 18.5}, "conditioning": {"days": 21}},
+            carbonation={"co2_volumes": 2.4},
+            water={"calcium_ppm": 60, "sulfate_ppm": 0},
+        )})
+        self.assertIn("<p>Fermentation: primary 1 day at 18.5 C; conditioning 21 days</p>", page)
+        self.assertIn("<p>Carbonation: 2.4 volumes of CO2</p>", page)
+        self.assertIn("<p>Water to aim for: calcium 60, sulfate 0 (ppm)</p>", page)
+
+    def test_the_page_leaves_out_what_a_recipe_does_not_say(self):
+        bare = {k: v for k, v in beer().items() if k not in ("mash", "fermentation", "carbonation", "water")}
+        page = build.build_page({"one": bare})
+        for word in ("Mash:", "Fermentation:", "Carbonation:", "Water to aim for:"):
+            self.assertNotIn(word, page)
+
     def test_every_recipe_is_on_the_page_once_and_every_link_in_it_leads_somewhere(self):
         page = (self.site / "index.html").read_text(encoding="utf-8")
         ids = re.findall(r' id="([^"]+)"', page)

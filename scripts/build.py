@@ -180,19 +180,40 @@ def _notes(rating: dict | None) -> str:
     return f"<details><summary>What brewers say</summary>{rows}</details>"
 
 
+def _process(recipe: dict) -> str:
+    """Mash, fermentation, carbonation and water: a line each, for what the recipe gives."""
+    lines = []
+    if "mash" in recipe:
+        lines.append(("Mash", "; ".join(
+            f"{step['name']} {step['temperature_c']:g} C, {step['time_min']} min"
+            for step in recipe["mash"]["steps"]
+        )))
+    phases = []
+    for phase in ("primary", "secondary", "conditioning"):
+        row = recipe.get("fermentation", {}).get(phase)
+        if row:
+            at = f" at {row['temperature_c']:g} C" if "temperature_c" in row else ""
+            phases.append(f"{phase} {row['days']} {'day' if row['days'] == 1 else 'days'}{at}")
+    if phases:
+        lines.append(("Fermentation", "; ".join(phases)))
+    if "carbonation" in recipe:
+        lines.append(("Carbonation", f"{recipe['carbonation']['co2_volumes']:g} volumes of CO2"))
+    ions = [
+        f"{ion} {recipe['water'][ion + '_ppm']:g}"
+        for ion in ("calcium", "magnesium", "sodium", "chloride", "sulfate", "bicarbonate")
+        if ion + "_ppm" in recipe.get("water", {})
+    ]
+    if ions:
+        lines.append(("Water to aim for", ", ".join(ions) + " (ppm)"))
+    return "".join(f"<p>{name}: {_e(text)}</p>" for name, text in lines)
+
+
 def _article(recipe: dict, rating: dict | None = None) -> str:
     rows = "".join(
         f"<tr><td>{_e(_amount(row))}</td><td>{_e(row['name'])}</td><td>{_e(_when(row))}</td></tr>"
         for kind in ("fermentables", "hops", "miscs", "yeasts")
         for row in recipe.get(kind, [])
     )
-    mash = ""
-    if "mash" in recipe:
-        steps = "; ".join(
-            f"{step['name']} {step['temperature_c']:g} C, {step['time_min']} min"
-            for step in recipe["mash"]["steps"]
-        )
-        mash = f"<p>Mash: {_e(steps)}</p>"
     notes = f'<p class="pre">{_e(recipe["notes"])}</p>' if "notes" in recipe else ""
     style = recipe.get("style", {}).get("name")
     kind = recipe["beverage_type"].capitalize() + (f", {style}" if style else "")
@@ -209,7 +230,7 @@ def _article(recipe: dict, rating: dict | None = None) -> str:
         f'<article id="{slug}"><h3>{_e(recipe["name"])}</h3>'
         f'<p class="muted">{_e(kind)}{brewed}</p><p>{_figures(recipe)}</p>'
         f'<p class="pre">{_e(recipe["description"])}</p>'
-        f"<details><summary>The recipe</summary><table>{rows}</table>{mash}{notes}</details>{_notes(rating)}{based}"
+        f"<details><summary>The recipe</summary><table>{rows}</table>{_process(recipe)}{notes}</details>{_notes(rating)}{based}"
         f'<p class="muted">By {_e(recipe["author"])}, '
         '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. '
         f'<a href="recipes/{slug}.json">File</a> &middot; '
