@@ -13,14 +13,8 @@ What happens then:
 3. The maintainer merges the pull request, and the recipe is on the site a few
    minutes later.
 
-If you know Git, open a pull request yourself: add `recipes/<slug>.json` and
-run the check first.
-
-```bash
-python3 scripts/validate.py
-```
-
-It needs Python 3.10 or newer and nothing else.
+Pull requests are only for the project itself: HoppyBrew has one maintainer, who
+checks everything that goes in. The form is all you need.
 
 ### What makes a recipe welcome
 
@@ -36,10 +30,9 @@ It needs Python 3.10 or newer and nothing else.
 
 ### Changing a recipe that is here
 
-Open a pull request, or say what is wrong on an issue. For a mistake, the
-recipe is corrected. If you would brew it differently, share yours as a new
-recipe. HoppyBrew keeps the credit to the first author when you share a changed
-copy.
+Say what is wrong in an issue. For a mistake, the recipe is corrected. If you
+would brew it differently, share yours as a new recipe. HoppyBrew keeps the credit
+to the first author when you share a changed copy.
 
 ## The scripts
 
@@ -49,4 +42,4 @@ python3 scripts/validate.py
 python3 scripts/build.py _site
 ```
 
-Standard library only: the workflows install nothing.
+They need Python 3.10 or newer and nothing else: the workflows install nothing.
