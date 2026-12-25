@@ -106,11 +106,11 @@ def family_of(recipe: dict) -> str:
     style = recipe.get("style", {}).get("name", "").casefold()
     return next((name for name in _MATCHING if re.search(FAMILIES[name], style)), OTHER_BEER)
 
-# The app's colours: foam in the light, stout in the dark (docs/colours.md in
+# The app's colours: a cool light blue in the light, a deep blue in the dark (docs/colours.md in
 # hoppybrew/hoppybrew).
 STYLE = """
-:root{--bg:#f6eed9;--text:#2a1d10;--muted:#645438;--line:#dccba6;--link:#735e25;color-scheme:light dark}
-@media (prefers-color-scheme:dark){:root{--bg:#130f0b;--text:#f4e8d4;--muted:#bfab8e;--line:#3e3225;--link:#e6c35c}}
+:root{--bg:#ebf3fa;--text:#0e1a27;--muted:#435669;--line:#c3d5e6;--link:#845c00;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0a1420;--text:#f3f8fd;--muted:#a9bdd0;--line:#294660;--link:#ffc933}}
 body{font:16px/1.5 system-ui,sans-serif;margin:0 auto;max-width:46rem;padding:1.5rem;color:var(--text);background:var(--bg)}
 a{color:var(--link)}
 a:hover{color:var(--text)}
